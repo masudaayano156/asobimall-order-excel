@@ -120,6 +120,21 @@ function headerValue(lines, label) {
   return null;
 }
 
+function orderCurrency(lines) {
+  const currencies = new Set();
+  const amountLabel = /^(?:Product\s*amount|subtotal|postage|shipping fee|Amount due)\s*[:：]?\s*(.*)$/i;
+  for (let i = 0; i < lines.length; i++) {
+    const match = lines[i].match(amountLabel);
+    if (!match) continue;
+    const value = match[1].trim() || lines.slice(i + 1).find(Boolean) || '';
+    // Currency evidence belongs to monetary fields, not product titles or URLs.
+    for (const token of value.matchAll(/[¥￥$€£]|(?<![a-z])(?:JPY|USD|EUR|GBP)(?![a-z])/gi)) {
+      currencies.add(({ '¥':'JPY', '￥':'JPY', '$':'USD', '€':'EUR', '£':'GBP' })[token[0]] ?? token[0].toUpperCase());
+    }
+  }
+  return currencies.size > 1 ? 'MIXED' : [...currencies][0] ?? 'JPY';
+}
+
 function imageLink(line) {
   const md = markdownLinks(line).find(link => link.image || /^(?:image|画像)$/i.test(link.label) || /\.(?:jpe?g|png|gif|webp)(?:[?#]|$)/i.test(link.url));
   if (md) return md.url;
@@ -137,13 +152,23 @@ function plainLinkText(line) {
   return (result + line.slice(cursor)).trim();
 }
 
+function bareProductUrl(line) {
+  if (!/^https?:\/\/\S+$/i.test(line)) return '';
+  try {
+    const url = new URL(line);
+    return url.protocol === 'https:' && ['asobisystem.shop','www.asobisystem.shop'].includes(url.hostname.toLowerCase())
+      && !url.username && !url.password && !url.port && /^\/products\/[^/]+\/?$/.test(url.pathname) ? line : '';
+  } catch { return ''; }
+}
+
 function namedOptions(lines) {
   const text = lines.map(plainLinkText).join('\n');
   const labels = [...text.matchAll(/(?:^|\n|[ \t]+)(Members?\s*(?:\([^)]*\))?|colou?r|size|style|type|option|カラー|色|サイズ|メンバー|種類)\s*[:：][ \t]*/gi)];
   const result = {};
   for (let i = 0; i < labels.length; i++) {
     const label = labels[i];
-    const field = /^(?:colou?r|カラー|色)$/i.test(label[1]) ? 'color' : /^(?:size|サイズ)$/i.test(label[1]) ? 'size' : '';
+    const field = /^(?:colou?r|カラー|色)$/i.test(label[1]) ? 'color' : /^(?:size|サイズ)$/i.test(label[1]) ? 'size'
+      : /^(?:Members?|メンバー)/i.test(label[1]) ? 'member' : '';
     if (!field) continue;
     const value = text.slice(label.index + label[0].length, labels[i + 1]?.index ?? text.length).replace(/\s+/g, ' ').trim();
     if (value) result[field] = result[field] ? `${result[field]} / ${value}` : value;
@@ -151,17 +176,44 @@ function namedOptions(lines) {
   return result;
 }
 
+/** Populate the forwarders' editable color/member and size columns from parsed options. */
+export function editableItemOptions(item) {
+  const fallback = item.size ? '' : (item.option ?? '').replace(/^[^:：]+[:：]\s*/, '');
+  return {color: item.color ?? item.member ?? fallback, size: item.size ?? ''};
+}
+
 function itemPrelude(lines) {
   let imageUrl = '';
   let start = 0;
+  let inAddress = false;
   for (let i = 0; i < lines.length; i++) {
-    const found = imageLink(lines[i]);
+    const line = lines[i];
+    if (/^(?:(?:change(?: of)?|edit)\s+(?:the\s+)?)?(?:shipping|delivery)\s+address(?:\s*[:：].*|\s*)$/i.test(plainLinkText(line))
+      || markdownLinks(line).some(link => /\/member_shipping_addresses(?:[/?#]|$)/i.test(link.url))) {
+      // Clipped shipments may lack a merchandise heading. Free text in an
+      // address block is not a product title or option.
+      inAddress = true;
+      imageUrl = '';
+      start = lines.length;
+      continue;
+    }
+    if (/^(?:merchandise|ordered items)\s*$/i.test(line)) {
+      start = i + 1;
+      imageUrl = '';
+      inAddress = false;
+      continue;
+    }
+    const found = imageLink(line);
     if (found) {
       imageUrl = found;
       start = i + 1;
+      inAddress = false;
+    } else if (inAddress && markdownLinks(line).some(link => link.start === 0 && link.end === line.length && link.label.trim() && bareProductUrl(link.url))) {
+      start = i;
+      inAddress = false;
     }
   }
-  const meaningful = lines.slice(start).filter(line => line && !/^(?:merchandise|ordered items|view details|hide details|shipping status\s*:|estimated delivery date\s*:|phone number\s*:|we are processing payments|payment methods|credit card payment|\[?change of\b|delivery address)/i.test(line));
+  const meaningful = lines.slice(start).filter(line => line && !/^(?:view details|hide details|shipping status\s*:|estimated delivery date\s*:|phone number\s*:|we are processing payments|payment methods|credit card payment)/i.test(line));
   const optionStart = meaningful.findIndex(line => OPTION_LABEL.test(line));
   let titleLines = optionStart < 0 ? meaningful : meaningful.slice(0, optionStart);
   const optionLines = optionStart < 0 ? [] : meaningful.slice(optionStart);
@@ -169,12 +221,13 @@ function itemPrelude(lines) {
   const lastQuantity = titleLines.findLastIndex(line => QUANTITY_LABEL.test(line));
   if (lastQuantity >= 0) titleLines = titleLines.slice(lastQuantity + 1).filter(line => !/^\d+$/.test(line));
   const titleLink = titleLines.flatMap(markdownLinks).find(Boolean);
+  const productUrl = titleLink?.url ?? titleLines.map(bareProductUrl).find(Boolean) ?? '';
   return {
-    name: titleLines.map(plainLinkText).join(' ').replace(/\s+/g, ' ').trim(),
+    name: titleLines.filter(line => !/^https?:\/\/\S+$/i.test(line)).map(plainLinkText).join(' ').replace(/\s+/g, ' ').trim(),
     option: optionLines.map(plainLinkText).join(' ').replace(/\s+/g, ' ').trim(),
     ...namedOptions(optionLines),
     imageUrl,
-    productUrl: titleLink?.url ?? '',
+    productUrl,
   };
 }
 
@@ -191,12 +244,13 @@ function parseOrder(block, orderNo, warnings) {
   const order = {
     orderNo,
     date,
-    currency: /[¥￥]|\bJPY\b/i.test(block) ? 'JPY' : /\$|\bUSD\b/i.test(block) ? 'USD' : 'JPY',
+    currency: orderCurrency(lines),
     subtotal: headerValue(header, /^subtotal\s*[:：]?\s*(.*)$/i),
     postage: headerValue(header, /^(?:postage|shipping fee)\s*[:：]?\s*(.*)$/i),
     total: headerValue(header, /^Amount due\s*[:：]?\s*(.*)$/i),
     items: [],
   };
+  if (order.currency !== 'JPY') warnings.push(`${orderNo || '주문번호 없음'}: ${order.currency === 'MIXED' ? '서로 다른 통화가 섞여 있습니다' : order.currency === 'UNKNOWN' ? '통화를 확인하지 못했습니다' : `${order.currency} 금액을 읽었습니다`}. 일본 엔화(JPY) 주문인지 확인해 주세요.`);
   const markers = [];
   lines.forEach((line, i) => { if (AMOUNT_LABEL.test(line)) markers.push(i); });
   let prefixStart = itemSection >= 0 ? itemSection + 1 : 0;

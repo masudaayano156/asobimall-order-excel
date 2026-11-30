@@ -175,8 +175,97 @@ test('inline color/size labels separate correctly and members-only options allow
   assert.equal(result.orders[0].items[0].size, 'L');
   const membersItem = parseOrders(sample).orders[0].items[0];
   assert.equal(membersItem.color, undefined);
+  assert.equal(membersItem.member, 'Ayano Masuda');
   assert.equal(membersItem.size, undefined);
   assert.equal(membersItem.option, 'Members (CUTIE STREET): Ayano Masuda');
+});
+
+test('repeated shipment merchandise boundaries discard address metadata without image links', () => {
+  const source = `Order No. SAMPLE-MULTI-SHIPMENT
+Ordered items
+Shipping status: Preparing for shipment
+SAMPLE FIRST RECIPIENT
+0000000 SAMPLE FIRST ADDRESS
+merchandise
+FIRST ACRYLIC STAND
+Product amount: ¥1000
+quantity: 1
+Shipping status: Preparing for shipment Estimated delivery date: next month
+[Change of](https://asobisystem.shop/members/baggage/SAMPLE/member_shipping_addresses) delivery address
+SAMPLE SECOND RECIPIENT
+0000000 SAMPLE SECOND ADDRESS
+Phone number: 0000000000
+merchandise
+SECOND ACRYLIC STAND
+Members (CUTIE STREET):
+Ayano Masuda
+Product amount: ¥2000
+quantity: 2`;
+  const result = parseOrders(source);
+  assert.deepEqual(result.warnings, []);
+  assert.deepEqual(result.orders[0].items.map(item => item.name), ['FIRST ACRYLIC STAND', 'SECOND ACRYLIC STAND']);
+  assert.deepEqual(result.orders[0].items.map(item => [item.amount,item.quantity]), [[1000,1],[2000,2]]);
+  assert.doesNotMatch(JSON.stringify(result.orders[0].items), /RECIPIENT|ADDRESS|members\/baggage/);
+});
+
+test('truncated delivery-address blocks retain amounts but never become product text', () => {
+  const privateLines = 'SAMPLE RECIPIENT\n123 SAMPLE STREET\nMember: SAMPLE PRIVATE NAME\nSize: SAMPLE PRIVATE UNIT';
+  const source = (heading, boundary) => `Order No. SAMPLE-CLIPPED\nOrdered items\n${heading}\n${privateLines}\n${boundary}\nProduct amount: ¥600\nquantity: 2`;
+  for (const heading of ['Shipping address:', 'Delivery address', '[Change of](https://asobisystem.shop/members/baggage/SAMPLE/member_shipping_addresses) delivery address']) {
+    const result = parseOrders(source(heading, '[SAMPLE PRIVATE LINK](https://example.test/record)'));
+    const [item] = result.orders[0].items;
+    assert.deepEqual([item.name,item.option,item.productUrl,item.amount,item.quantity], ['', '', '', 600, 2]);
+    assert.doesNotMatch(JSON.stringify(item), /RECIPIENT|STREET|PRIVATE/);
+    assert.match(result.warnings.join(' '), /상품명을 읽지 못/);
+  }
+  for (const boundary of ['merchandise\nSAMPLE T SHIRT', '[image](https://example.test/product.jpg)\nSAMPLE T SHIRT', '[SAMPLE T SHIRT](https://asobisystem.shop/products/SAMPLE)']) {
+    const result = parseOrders(source('Shipping address:', boundary + '\nSize: M'));
+    const [item] = result.orders[0].items;
+    assert.deepEqual(result.warnings, []);
+    assert.deepEqual([item.name,item.size], ['SAMPLE T SHIRT','M']);
+    assert.doesNotMatch(JSON.stringify(item), /RECIPIENT|STREET|PRIVATE/);
+  }
+  const hint = parseOrders('Order No. SAMPLE-HINT\nmerchandise\nDELIVERY ADDRESS LABEL SET\nEstimated delivery date: December\nProduct amount: ¥100\nquantity: 1');
+  assert.deepEqual(hint.warnings, []);
+  assert.equal(hint.orders[0].items[0].name, 'DELIVERY ADDRESS LABEL SET');
+});
+
+test('member values stop at size labels in either multiline or inline options', () => {
+  for (const options of ['Members (CUTIE STREET):\nAyano Masuda\nSize:\nL', 'Members (CUTIE STREET): Ayano Masuda Size: L', 'サイズ：L\nメンバー：増田彩乃']) {
+    const item = parseOrders(`Order No. SAMPLE-OPTIONS\nmerchandise\nSAMPLE T SHIRT\n${options}\nProduct amount: ¥1000\nquantity: 1`).orders[0].items[0];
+    assert.equal(item.member, options.includes('メンバー') ? '増田彩乃' : 'Ayano Masuda');
+    assert.equal(item.size, 'L');
+    assert.equal(item.color, undefined);
+    assert.doesNotMatch(item.member, /Size|サイズ/);
+  }
+});
+
+test('a standalone official product URL is extracted without becoming part of the title', () => {
+  const url = 'https://asobisystem.shop/products/CS-0293?source=clipboard#item';
+  const item = parseOrders(`Order No. SAMPLE-LINK\nmerchandise\nSAMPLE ACRYLIC STAND\n${url}\nProduct amount: ¥1500\nquantity: 1`).orders[0].items[0];
+  assert.equal(item.name, 'SAMPLE ACRYLIC STAND');
+  assert.equal(item.productUrl, url);
+  for (const unsupported of ['https://other.example/products/CS-0293','https://asobisystem.shop/members/SAMPLE']) {
+    const result = parseOrders(`Order No. SAMPLE-LINK\nmerchandise\nSAMPLE ACRYLIC STAND\n${unsupported}\nProduct amount: ¥1500\nquantity: 1`).orders[0].items[0];
+    assert.equal(result.name, 'SAMPLE ACRYLIC STAND');
+    assert.equal(result.productUrl, '');
+  }
+});
+
+test('explicit foreign and mixed monetary currencies cannot be silently treated as yen', () => {
+  for (const [amount,currency] of [['€10','EUR'],['EUR 10','EUR'],['EUR10','EUR'],['£10','GBP'],['GBP 10','GBP'],['GBP10','GBP'],['$10','USD'],['USD 10','USD'],['¥10','JPY'],['￥10','JPY'],['JPY 10','JPY'],['10','JPY']]) {
+    const result = parseOrders(`Order No. SAMPLE-CURRENCY\nmerchandise\nSAMPLE USD PRINT T SHIRT\nProduct amount: ${amount}\nquantity: 1`);
+    assert.equal(result.orders[0].currency, currency, amount);
+    assert.equal(result.orders[0].items[0].amount, 10);
+    assert.equal(result.warnings.length, currency === 'JPY' ? 0 : 1);
+  }
+  for (const [subtotal,amount] of [['¥10','€10'],['EUR 10','GBP 10'],['JPY 10','USD ¥10']]) {
+    const result = parseOrders(`Order No. SAMPLE-MIXED\nsubtotal: ${subtotal}\nOrdered items\nmerchandise\nSAMPLE PRODUCT\nProduct amount: ${amount}\nquantity: 1`);
+    assert.equal(result.orders[0].currency, 'MIXED');
+    assert.match(result.warnings.join(' '), /서로 다른 통화/);
+  }
+  const separate = parseOrders('Order No. SAMPLE-YEN\nmerchandise\nFIRST PRODUCT\nProduct amount: ¥10\nquantity: 1\nOrder No. SAMPLE-EURO\nmerchandise\nSECOND PRODUCT\nProduct amount: EUR 10\nquantity: 1');
+  assert.deepEqual(separate.orders.map(order => order.currency), ['JPY','EUR']);
 });
 
 const markdownImagePrefix = 'https://images.groobee.com/images/asobisystem/';

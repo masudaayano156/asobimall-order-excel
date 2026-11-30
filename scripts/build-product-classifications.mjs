@@ -63,8 +63,11 @@ const rows = catalog.products.map(product => {
 });
 const counts = {};
 for (const row of rows) counts[row.status] = (counts[row.status] ?? 0) + 1;
+const auditDate = new Intl.DateTimeFormat('en-CA', {
+  timeZone: dataset.reviewScope.timeZone, year: 'numeric', month: '2-digit', day: '2-digit',
+}).format(new Date(dataset.reviewScope.completedAt));
 const report = {schemaVersion: 1, generatedAt: dataset.reviewScope?.completedAt ?? null, catalogProducts: rows.length,
-  lastMappingAuditDate: '2026-10-31', publicMaterialEvidenceProducts: PRODUCT_MATERIALS.length,
+  lastMappingAuditDate: auditDate, publicMaterialEvidenceProducts: PRODUCT_MATERIALS.length,
   providerCoverage: {
     jimpass: {proposed: rows.filter(r => !r.nonPhysical && r.jimpassCode).length, pending: rows.filter(r => !r.nonPhysical && !r.jimpassCode).length},
     hoottown: {proposed: rows.filter(r => !r.nonPhysical && r.generalCode).length, pending: rows.filter(r => !r.nonPhysical && !r.generalCode).length},

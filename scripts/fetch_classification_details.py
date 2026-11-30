@@ -155,7 +155,8 @@ def valid_cache(path, product):
         cache = json.loads(path.read_text(encoding="utf-8"))
         if cache.get("id") != product["id"] or cache.get("slug") != product["slug"] or cache.get("productUrl") != product["productUrl"]:
             return None
-        identity(cache["detail"], product)
+        if not identity(cache["detail"], product)["catalogNameMatches"]:
+            return None
         html = cache["detail"].get("description") or ""
         if cache.get("source", {}).get("descriptionHtmlSha256") != digest(html.encode("utf-8")):
             return None
@@ -237,6 +238,7 @@ def main():
     parser.add_argument("--retries", type=int, default=2, choices=range(3))
     parser.add_argument("--max-retry-wait", type=float, default=30)
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--refresh", action="store_true", help="Refetch selected public details instead of reusing cached snapshots")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
@@ -255,7 +257,8 @@ def main():
               "input": str(args.input.resolve()), "inventorySha256": digest(args.input.read_bytes()),
               "catalogTotal": inventory.get("total"), "expectedCount": len(all_products), "selectedCount": len(products),
               "cacheDirectory": str(args.cache_dir.resolve()), "status": "running", "complete": False,
-              "summary": {}, "robots": [], "minimumRequestIntervalSeconds": max(1.05, args.delay), "records": []}
+              "summary": {}, "robots": [], "minimumRequestIntervalSeconds": max(1.05, args.delay),
+              "refreshSelectedDetails": args.refresh, "records": []}
     args.cache_dir.mkdir(parents=True, exist_ok=True)
 
     def checkpoint(status="running"):
@@ -286,7 +289,7 @@ def main():
         stopped = False
         for position, product in enumerate(products, 1):
             cache_path = args.cache_dir / f"{product['id']}.json"
-            cached = valid_cache(cache_path, product) if cache_path.exists() else None
+            cached = valid_cache(cache_path, product) if cache_path.exists() and not args.refresh else None
             record = {"position": position, "catalogIndex": product.get("index"), "id": product["id"],
                       "slug": product["slug"], "productUrl": product["productUrl"], "cachePath": str(cache_path.resolve())}
             if cached is not None:

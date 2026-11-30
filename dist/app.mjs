@@ -1,4 +1,4 @@
-import {parseOrders} from './parser.mjs';
+import {parseOrders,editableItemOptions} from './parser.mjs';
 import {findMatches, safeUrl} from './catalog-match.mjs';
 import {classifyProduct,classifyCatalogProduct} from './categories.mjs?v=3';
 import {exportWorkbook} from './exporter.mjs';
@@ -8,7 +8,7 @@ import {initPostcodeSearch} from './postcode.mjs';
 import {shortenHoottownName,shortenPostmallName} from './item-name.mjs';
 import {createProductPicker} from './product-picker.mjs';
 import {phoneDigits,formatPhone,isValidPhone} from './phone.mjs';
-import {createOrderSection,updateOrderSectionSummary} from './order-sections.mjs';
+import {createOrderSection,updateOrderSectionSummary,sumItemAmounts,sumKnownAmounts,formatOrderMoney} from './order-sections.mjs';
 import {formatJimpassName,isValidJimpassName,jimpassNameLength} from './jimpass-name.mjs';
 import {initDownloadReview} from './download-review.mjs';
 import {CARRIERS,resolveOrderShipping} from './order-shipping.mjs';
@@ -20,7 +20,7 @@ const dummy = {recipient:'홍길동', phone:'01000000000', postal:'00000', addre
 let config, fastConfig, postmallConfig, catalog = {products:[]}, orders = [], items = [], parsedText = '', busy = false, analyzing = false, demoActive = false;
 let productPickers = [], orderSections = [], thumbnailImages = new Map();
 let confirmDownloadReview, reviewPending = false, postcodeSearch, stateRevision = 0, activeDownloadRevision = null;
-const money = value => Number.isFinite(value) ? `¥${value.toLocaleString('ja-JP',{maximumFractionDigits:2})}` : '확인 필요';
+const money = (value,currency) => formatOrderMoney(value,currency??(orders.length&&new Set(orders.map(order=>order.currency)).size!==1?'MIXED':orders[0]?.currency??'JPY'));
 const template = () => document.querySelector('[name=template]:checked').value;
 const effectiveTemplate = () => template()==='general'&&$('hoottown-service')?.value==='fast'?'hoottown-fast':template();
 const catalogName = product => product.enName||product.nameEn||product.name_en||product.name;
@@ -74,7 +74,7 @@ function syncPhone(typing=false) {
 function profile() {
   const base={...Object.fromEntries(['recipient','phone','postal','customs','brand','tracking'].map(k=>[k,$(k).value.trim()])),
     phone:formatPhone($('phone').value,template()),
-    address:[$('address').value.trim(),$('address2').value.trim()].filter(Boolean).join(' '), shopUrl:$('shop-url').value.trim()};
+    baseAddress:$('address').value.trim(),address:[$('address').value.trim(),$('address2').value.trim()].filter(Boolean).join(' '), shopUrl:$('shop-url').value.trim()};
   if(template()==='postmall'){
     const selected=id=>$(id)?.checked?'T':'';
     return {...base,center:'일본',carrier:'',localCarrier:'',fixedShippingCode:'',
@@ -147,7 +147,7 @@ function renderItems() {
     const card=node('article',undefined,'item-card');
     const top=node('div',undefined,'item-top'), title=node('h4',`${String(index+1).padStart(2,'0')}  ${item.name||'상품명 확인 필요'}`,'item-title');
     top.append(title,node('span',item.orderNo,'badge')); card.append(top);
-    const matches=findMatches(item,catalog.products), exact=matches.find(m=>m.exact);
+    const matches=findMatches({name:item.name,productUrl:item.sourceProductUrl,imageUrl:item.sourceImageUrl},catalog.products), exact=matches.find(m=>m.exact);
     if(!item.matchChecked){
       if(exact){item.productUrl=exact.product.productUrl;item.imageUrl=safeUrl(item.imageUrl,'image')||exact.product.imageUrl; item.matchedId=String(exact.product.id);item.sourceMatchedId=String(exact.product.id);assignCategory(item,exact.product);}
       item.matchChecked=true;
@@ -183,7 +183,8 @@ function renderItems() {
     requireField(nameInput,template()==='jimpass'?'필수 입력 · 영문·숫자·공백으로 작성하고 영문·숫자를 10~100자 입력해 주세요.':'필수 입력 · 영문 상품명을 입력해 주세요.',()=>!unsupportedNameScript.test(rawEditableName(item))&&(template()==='jimpass'?isValidJimpassName(exportName(item)):!!exportName(item).trim()),()=>!isNonPhysical(),!isNonPhysical());
     inputField(fields,'색상 / 멤버 옵션',item.color,v=>{item.color=v;},'text');
     inputField(fields,'사이즈 (해당하는 경우)',item.size,v=>{item.size=v;},'text');
-    const amountInput=inputField(fields,'상품 1개당 단가 (JPY)',item.amount,v=>item.amount=v,'number');
+    const currency=orders[item.orderIndex].currency;
+    const amountInput=inputField(fields,`상품 1개당 단가 (${currency==='MIXED'?'혼합 통화':currency})`,item.amount,v=>item.amount=v,'number');
     requireField(amountInput,'필수 입력 · 0 이상의 단가를 입력해 주세요.',()=>Number.isFinite(item.amount)&&item.amount>=0,()=>!isNonPhysical(),!isNonPhysical());
     const quantityInput=inputField(fields,'수량',item.quantity,v=>item.quantity=v,'number');
     requireField(quantityInput,'필수 입력 · 수량은 1 이상의 정수로 입력해 주세요.',()=>Number.isInteger(item.quantity)&&item.quantity>0,()=>!isNonPhysical(),!isNonPhysical());
@@ -316,23 +317,26 @@ function renderOrderShipping() {
 function updateSummary() {
   const allRows=normalizedItems(true),rows=normalizedItems(),excluded=allRows.length-rows.length;
   refreshFixedShippingOptions(rows);
-  const sum=allRows.reduce((s,i)=>s+(Number.isFinite(i.unitPrice)&&Number.isFinite(i.quantity)?i.unitPrice*i.quantity:0),0), postage=orders.reduce((s,o)=>s+(o.postage??0),0);
+  const sum=sumItemAmounts(allRows), postage=sumKnownAmounts(orders.map(order=>order.postage));
   const categoriesMissing=rows.filter(i=>!currentCategory(i)).length, linksMissing=rows.filter(i=>!safeUrl(i.productUrl,'product')).length;
   $('order-summary').replaceChildren();
   const connected=items.filter(i=>safeUrl(i.productUrl,'product')&&safeUrl(i.imageUrl,'image')).length;
   for(const [label,value] of [['주문',`${orders.length}건`],['상품',`${items.length}종`],['상품 연결',`${connected}/${items.length}`],['상품 합계',money(sum)],['현지 배송비',money(postage)]]){
     const p=node('div');p.append(node('span',label),node('strong',value));$('order-summary').append(p);
   }
-  if(excluded){const info=node('div');info.append(node('span','배송 신청'),node('strong',`${rows.length}종 · ${money(rows.reduce((s,i)=>s+(Number.isFinite(i.unitPrice)?i.unitPrice*(i.quantity||0):0),0))}`));$('order-summary').append(info);}
+  if(excluded){const info=node('div');info.append(node('span','배송 신청'),node('strong',`${rows.length}종 · ${money(sumItemAmounts(rows))}`));$('order-summary').append(info);}
   orderSections.forEach((section,index)=>{
     const order=orders[index],orderRows=allRows.filter(item=>item.orderIndex===index),shippingRows=rows.filter(item=>item.orderIndex===index);
-    const subtotal=orderRows.every(item=>Number.isFinite(item.unitPrice)&&Number.isInteger(item.quantity)&&item.quantity>0)?orderRows.reduce((total,item)=>total+item.unitPrice*item.quantity,0):null;
+    const subtotal=sumItemAmounts(orderRows);
     const orderPostage=Number.isFinite(order.postage)?order.postage:null;
     const sourceTotal=Number.isFinite(order.total),total=sourceTotal?order.total:subtotal!==null&&orderPostage!==null?subtotal+orderPostage:null;
-    updateOrderSectionSummary(section.summaryContainer,{products:orderRows.length,connected:orderRows.filter(item=>safeUrl(item.productUrl,'product')&&safeUrl(item.imageUrl,'image')).length,subtotal,postage:orderPostage,total,totalLabel:sourceTotal?'원문 결제금액':'주문 합계',
-      ...(shippingRows.length!==orderRows.length?{shippingProducts:shippingRows.length,shippingSubtotal:shippingRows.every(item=>Number.isFinite(item.unitPrice)&&Number.isInteger(item.quantity)&&item.quantity>0)?shippingRows.reduce((sum,item)=>sum+item.unitPrice*item.quantity,0):null}:{})});
+    updateOrderSectionSummary(section.summaryContainer,{products:orderRows.length,connected:orderRows.filter(item=>safeUrl(item.productUrl,'product')&&safeUrl(item.imageUrl,'image')).length,subtotal,postage:orderPostage,total,totalLabel:sourceTotal?'원문 결제금액':'주문 합계',currency:order.currency,
+      ...(shippingRows.length!==orderRows.length?{shippingProducts:shippingRows.length,shippingSubtotal:sumItemAmounts(shippingRows)}:{})});
   });
   const notes=[];if(categoriesMissing)notes.push(`${template()==='postmall'?'HS 미확인':'품목코드 미확인'} ${categoriesMissing}개`);if(linksMissing)notes.push(`상품 URL 미확인 ${linksMissing}개`);
+  if(sum===null)notes.push('상품 금액·수량 확인 필요');if(postage===null)notes.push('현지 배송비 미확인');
+  const unsupportedCurrency=orders.some(order=>order.currency!=='JPY');
+  if(unsupportedCurrency)notes.push('일본 엔화(JPY) 주문만 지원합니다. 원문의 통화를 확인해 주세요.');
   if(template()==='postmall'){const invalidHs=rows.filter(item=>currentCategory(item)&&!isValidHsCode(item.postmallHsCode)).length;if(invalidHs)notes.push(`HS 형식 확인 ${invalidHs}개`);notes.push(...postmallOrderLimitErrors(rows));}
   const review=rows.filter(i=>i.classification?.requiresReview||(template()==='postmall'&&i.postmallHsSuggestion?.requiresReview)).length;if(review)notes.push(`${template()==='postmall'?'실물 구성·HS 확인 권장':'상품 분류 확인 권장'} ${review}개`);
   const shippingOrders=orders.filter((order,index)=>rows.some(item=>item.orderIndex===index));
@@ -341,12 +345,12 @@ function updateSummary() {
   if(enterNow.some(o=>!o.tracking?.trim()))notes.push('지금 입력할 운송장번호 미입력 · 현재 공란 초안');
   const quickMissing=effectiveTemplate()==='hoottown-fast'?[rows.some(item=>!item.tracking?.trim())?'운송장번호':'',rows.some(item=>!item.carrier?.trim())?'현지 운송사':''].filter(Boolean):[];
   if(quickMissing.length)notes.push(`THE빠른배송 실제 업로드 전 ${quickMissing.join('·')} 보완 필요 · 현재 공란 초안`);
-  for(const [index,order] of orders.entries()){const total=allRows.filter(i=>i.orderIndex===index).reduce((s,i)=>s+(Number.isFinite(i.unitPrice)?i.unitPrice*(i.quantity||0):0),0);if(order.subtotal!==null&&Math.abs(total-order.subtotal)>0.02)notes.push(`${order.orderNo}: 원문 소계 ${money(order.subtotal)}와 상품 합계가 다릅니다. 단가와 수량, 누락된 상품을 확인해 주세요.`);}
+  for(const [index,order] of orders.entries()){if(order.currency==='MIXED')continue;const total=sumItemAmounts(allRows.filter(i=>i.orderIndex===index));if(total!==null&&order.subtotal!==null&&Math.abs(total-order.subtotal)>0.02)notes.push(`${order.orderNo}: 원문 소계 ${money(order.subtotal,order.currency)}와 상품 합계가 다릅니다. 단가와 수량, 누락된 상품을 확인해 주세요.`);}
   const usesDummy=Object.entries(dummy).some(([id,v])=>id==='phone'?phoneDigits($(id).value)===phoneDigits(v):$(id).value===v);
   if(usesDummy)notes.push('수취인 예시 정보가 포함됩니다.');
   const laterInfo=!laterCount?'':template()==='general'?`추후 입력 ${laterCount}건은 운송장번호를 비우고 현지 운송사를 기타(ETC)로 자동 입력합니다. 실제 운송사를 확인한 뒤 배대지에서 수정해 주세요. `:`운송정보 ${laterCount}건은 추후 배대지에서 직접 입력하도록 ${template()==='postmall'?'운송장번호를':'운송장번호·현지 운송사를'} 공란으로 작성합니다. `;
   const shippingInfo=(excluded?`실물 없는 전자 참가권 ${excluded}개는 배송용 엑셀에서 제외합니다. `:'')+laterInfo+(template()==='postmall'&&categoriesMissing?'HS 공란은 코드가 확인되지 않은 초안입니다. 포스트몰 실제 업로드 전에 공식 HS 찾기에서 상품별 코드를 확인해 주세요. ':'');
-  status('export-status',shippingInfo+(notes.length?`${notes.join(' / ')} 확인이 필요한 값이 있어도 초안 엑셀은 내려받을 수 있습니다.`:'입력한 수취인 정보와 확인한 상품으로 엑셀을 만듭니다.'),!!notes.length);
+  status('export-status',shippingInfo+(notes.length?`${notes.join(' / ')}${unsupportedCurrency?' 지원하지 않는 통화가 있어 다운로드할 수 없습니다.':' 확인이 필요한 값이 있어도 초안 엑셀은 내려받을 수 있습니다.'}`:'입력한 수취인 정보와 확인한 상품으로 엑셀을 만듭니다.'),!!notes.length);
   const missing=refreshRequiredFields();if($('download-label'))$('download-label').textContent=missing||quickMissing.length?'초안 엑셀 다운로드':'엑셀 다운로드';
   syncDownloadButton();
 }
@@ -363,7 +367,7 @@ function setTemplate() {
 function analyze() {
   markStateChanged();
   const text=$('order-input').value.trim();if(!text){status('parse-status','먼저 주문 상세 내역을 붙여넣어 주세요.',true);return;}
-  const parsed=parseOrders(text);orders=parsed.orders.map(order=>({...order,shippingEntry:'later',tracking:order.tracking??'',carrierKey:order.carrierKey??''}));items=orders.flatMap((order,orderIndex)=>order.items.map(i=>({...i,orderIndex,orderNo:order.orderNo,sourceProductUrl:i.productUrl||'',sourceImageUrl:i.imageUrl||'',sourceMatchedId:'',productUrl:i.productUrl||'',imageUrl:i.imageUrl||'',color:i.color||(/^(?:Members?|メンバー)[^:：]*[:：]\s*(.*)/i.exec(i.option)?.[1]??(!i.size?i.option.replace(/^[^:：]+[:：]\s*/,''):'')),size:i.size??'',postmallHsCode:'',postmallHsCodeEdited:false,jimpassCategoryEdited:false,generalCategoryEdited:false})));
+  const parsed=parseOrders(text);orders=parsed.orders.map(order=>({...order,shippingEntry:'later',tracking:order.tracking??'',carrierKey:order.carrierKey??''}));items=orders.flatMap((order,orderIndex)=>order.items.map(i=>({...i,...editableItemOptions(i),orderIndex,orderNo:order.orderNo,sourceProductUrl:i.productUrl||'',sourceImageUrl:i.imageUrl||'',sourceMatchedId:'',productUrl:i.productUrl||'',imageUrl:i.imageUrl||'',postmallHsCode:'',postmallHsCodeEdited:false,jimpassCategoryEdited:false,generalCategoryEdited:false})));
   parsedText=$('order-input').value;
   items.forEach(item=>assignCategory(item));$('preview-section').hidden=!items.length;
   if(!items.length){status('parse-status','상품을 읽지 못했습니다. 아소비몰 상단에서 English를 선택한 뒤 주문 상세 내역을 다시 복사해 주세요. Order No., Product amount, quantity가 포함되어야 합니다.',true);$('download-btn').disabled=true;return;}
@@ -402,7 +406,7 @@ function validation(rows,p) {
   const errors=[];
   if(template()==='postmall'&&!postmallConfig)errors.push('포스트몰 양식을 불러오지 못했습니다. 새로고침하거나 다른 배대지를 선택해 주세요.');
   if(orders.some(o=>o.currency!=='JPY'))errors.push('이 사이트는 아소비몰의 일본 엔화(JPY) 주문만 지원합니다. 원문의 통화를 확인해 주세요.');
-  for(const [key,label] of [['recipient','수취인명'],['phone','연락처'],['postal','우편번호'],['address','주소'],['customs','개인통관고유부호']])if(!p[key])errors.push(`${label}를 입력해 주세요.`);
+  for(const [key,label] of [['recipient','수취인명'],['phone','연락처'],['postal','우편번호'],['baseAddress','기본주소'],['customs','개인통관고유부호']])if(!p[key])errors.push(`${label}를 입력해 주세요.`);
   if(!/^\d{5}$/.test(p.postal))errors.push('우편번호는 앞자리 0을 포함한 숫자 5자리로 입력해 주세요.');
   if(p.businessCustoms!=='Y'&&p.postmallBusiness!=='T'&&!/^P\d{12}$/i.test(p.customs))errors.push('개인통관고유부호는 P와 숫자 12자리로 입력해 주세요.');
   if(!isValidPhone(p.phone))errors.push('휴대폰 번호를 확인해 주세요.');
@@ -537,7 +541,8 @@ async function init() {
   buildPostmallFields();
   mode.addEventListener('change',setTemplate);
   $('tracking').parentElement.hidden=true;
-  document.querySelector('.catalog-note').textContent=`공개 상품 ${catalog.products.length.toLocaleString()}개와 이미지 주소·상품명을 대조합니다. 목록에 없거나 후보가 여러 개면 직접 확인해 주세요.${catalog.updatedAt?' 목록 수집: '+catalog.updatedAt.slice(0,10):''}`;
+  const collectedAt=new Date(catalog.updatedAt),collectedDate=Number.isFinite(collectedAt.getTime())?new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(collectedAt):'';
+  document.querySelector('.catalog-note').textContent=`공개 상품 ${catalog.products.length.toLocaleString()}개의 공식 상품 URL·이미지·이름을 대조합니다. 목록에 없거나 후보가 여러 개면 직접 확인해 주세요.${collectedDate?' 목록 수집: '+collectedDate:''}`;
   for(const n of document.querySelectorAll('.template-copy strong'))if(n.textContent==='General Excel')n.textContent='훗타운';
   document.querySelector('label[for=general-category]').textContent='훗타운 공통 품목코드 (상품별 자동 분류를 덮어쓸 때)';
   document.querySelector('label[for=jimpass-category]').textContent='짐패스 공통 품목코드 (상품별 자동 분류를 덮어쓸 때)';

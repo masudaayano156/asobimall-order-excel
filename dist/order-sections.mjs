@@ -1,4 +1,23 @@
-/** DOM-only order grouping. Amounts are supplied by the app, not recalculated here. */
+/** Shared amount checks and DOM-only order grouping. No source values are mutated. */
+export function sumItemAmounts(items) {
+  if (!items.every(item => Number.isFinite(item.unitPrice) && item.unitPrice >= 0
+    && Number.isSafeInteger(item.quantity) && item.quantity > 0)) return null;
+  const total = items.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0);
+  return Number.isFinite(total) ? total : null;
+}
+
+export function sumKnownAmounts(values) {
+  if (!values.every(value => Number.isFinite(value) && value >= 0)) return null;
+  const total = values.reduce((sum, value) => sum + value, 0);
+  return Number.isFinite(total) ? total : null;
+}
+
+export function formatOrderMoney(value, currency = 'JPY') {
+  if (!Number.isFinite(value)) return '확인 필요';
+  const symbol = {JPY:'¥', USD:'$', EUR:'€', GBP:'£'}[currency];
+  return symbol ? `${symbol}${value.toLocaleString('ja-JP', {maximumFractionDigits:2})}` : '통화 확인 필요';
+}
+
 function node(tag, text, className) {
   const element = document.createElement(tag);
   if (text !== undefined) element.textContent = text;
@@ -8,12 +27,6 @@ function node(tag, text, className) {
 
 function count(value, suffix = '') {
   return Number.isSafeInteger(value) && value >= 0 ? `${value.toLocaleString('ko-KR')}${suffix}` : '확인 필요';
-}
-
-function money(value) {
-  return Number.isFinite(value)
-    ? `¥${value.toLocaleString('ja-JP', {maximumFractionDigits: 2})}`
-    : '확인 필요';
 }
 
 function metric(label, value, className = '') {
@@ -65,7 +78,7 @@ export function createOrderSection({order = {}, index = 0} = {}) {
 }
 
 export function updateOrderSectionSummary(container, {
-  products, connected, subtotal, postage, total, totalLabel = '주문 합계', shippingProducts, shippingSubtotal,
+  products, connected, subtotal, postage, total, totalLabel = '주문 합계', shippingProducts, shippingSubtotal, currency = 'JPY',
 } = {}) {
   const main = node('dl', undefined, 'order-section-summary-main');
   const linked = Number.isSafeInteger(connected) && connected >= 0 && Number.isSafeInteger(products) && products >= 0
@@ -73,9 +86,9 @@ export function updateOrderSectionSummary(container, {
   main.append(
     metric('상품', count(products, '종')),
     metric('상품 연결', linked),
-    metric('상품 합계', money(subtotal)),
-    metric('현지 배송비', money(postage)),
-    metric(totalLabel, money(total), 'is-order-total'),
+    metric('상품 합계', formatOrderMoney(subtotal, currency)),
+    metric('현지 배송비', formatOrderMoney(postage, currency)),
+    metric(totalLabel, formatOrderMoney(total, currency), 'is-order-total'),
   );
   container.replaceChildren(main);
 
@@ -84,7 +97,7 @@ export function updateOrderSectionSummary(container, {
   if (shippingProducts !== undefined || shippingSubtotal !== undefined) {
     const shipping = node('dl', undefined, 'order-section-summary-extra');
     if (shippingProducts !== undefined) shipping.append(metric('배송 신청 상품', count(shippingProducts, '개')));
-    if (shippingSubtotal !== undefined) shipping.append(metric('배송 신청 금액', money(shippingSubtotal)));
+    if (shippingSubtotal !== undefined) shipping.append(metric('배송 신청 금액', formatOrderMoney(shippingSubtotal, currency)));
     container.append(shipping);
   }
 }

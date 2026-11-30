@@ -2,6 +2,1324 @@
 export const PRODUCT_MATERIALS = [
   {
     "identity": {
+      "id": 208591,
+      "code": "CS-0383",
+      "name": "梅田みゆ 生誕祭2026 チェキ帳",
+      "productUrl": "https://asobisystem.shop/products/CS-0383"
+    },
+    "material": "素材: PVC、圧紙、亜鉛合金、PU",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0383",
+    "checkedAt": "2026-11-30T15:42:08Z",
+    "descriptionSha256": "a0e4945260b6aae4479825da28a910b9b6438bc0dacc9b8e82a4b98e18d4d5bb",
+    "responseSha256": "ab7079dfcfcb04dd7ff43e947144207c24609422b0d4276b50af47879b82eccc"
+  },
+  {
+    "identity": {
+      "id": 208592,
+      "code": "CS-0382",
+      "name": "梅田みゆ 生誕祭2026 かわいちゅぎるシール",
+      "productUrl": "https://asobisystem.shop/products/CS-0382"
+    },
+    "material": "素材: PVC、樹脂、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0382",
+    "checkedAt": "2026-11-30T15:42:09Z",
+    "descriptionSha256": "832558c538dcacb45ef13a541e4216946aa58d4ec16993e3c422589427ffd10d",
+    "responseSha256": "481b5bd77a3801765e058c0f02840d382f77a5c04a5df4a4d66cb6581511269e"
+  },
+  {
+    "identity": {
+      "id": 208590,
+      "code": "CS-0384",
+      "name": "梅田みゆ 生誕祭2026 アクスタ- 解禁衣装 -",
+      "productUrl": "https://asobisystem.shop/products/CS-0384"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0384",
+    "checkedAt": "2026-11-30T15:42:07Z",
+    "descriptionSha256": "36907e0b0c0c093142abd05b1f1406316be682447a760a731e97e074b2c3ae5a",
+    "responseSha256": "989b4963362085041e7bd1ea6e227fe9dcd6798dd5a9d7d21e8d02a2eac348a0"
+  },
+  {
+    "identity": {
+      "id": 208588,
+      "code": "CS-0386",
+      "name": "梅田みゆ 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0386"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0386",
+    "checkedAt": "2026-11-30T15:42:05Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "ee9c1bdb10e18c776ce283b7f4abd34b8d2dc175885177d43ccdc7fc9d38eed5"
+  },
+  {
+    "identity": {
+      "id": 208635,
+      "code": "CS-0416",
+      "name": "梅田みゆ 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0416"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0416",
+    "checkedAt": "2026-11-30T15:42:27Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "c5e0a85e9948f0cad4ca959c85d632d6e292857fe21efd24a279e2368b4d6822"
+  },
+  {
+    "identity": {
+      "id": 208634,
+      "code": "CS-0417",
+      "name": "梅田みゆ 生誕祭2026 トレカ（梅田みゆ 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0417"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0417",
+    "checkedAt": "2026-11-30T15:42:26Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "144e841ed95277e93fb82f2456be54b4e2158a9794a7420aefbb53430269f3d4"
+  },
+  {
+    "identity": {
+      "id": 208632,
+      "code": "CS-0419",
+      "name": "梅田みゆ 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0419"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0419",
+    "checkedAt": "2026-11-30T15:42:24Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "0b9d9918e6b04b15d18484b92d33286701367494037243144946f27ee484ee4e"
+  },
+  {
+    "identity": {
+      "id": 208633,
+      "code": "CS-0418",
+      "name": "梅田みゆ 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0418"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0418",
+    "checkedAt": "2026-11-30T15:42:25Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "766e222e10681049065db302e93a3761f5a6ed527983be3d2922ea62bed1285f"
+  },
+  {
+    "identity": {
+      "id": 208587,
+      "code": "CS-0401",
+      "name": "古澤里紗 生誕祭2026 舞踏会に行く準備をするわよポーチ",
+      "productUrl": "https://asobisystem.shop/products/CS-0401"
+    },
+    "material": "素材: ポリエステル、亜鉛合金",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0401",
+    "checkedAt": "2026-11-30T15:42:04Z",
+    "descriptionSha256": "5470cf9380f7d419ac4e191520d88133f6d8d344a62cc5d9d6b3c291f298a118",
+    "responseSha256": "24c648aa85259cecf873eaaf7e1780b602ba663630514add0ad8432153a8d00a"
+  },
+  {
+    "identity": {
+      "id": 208583,
+      "code": "CS-0405",
+      "name": "古澤里紗 生誕祭2026 どこにいても見つけるよシュシュ",
+      "productUrl": "https://asobisystem.shop/products/CS-0405"
+    },
+    "material": "素材: ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0405",
+    "checkedAt": "2026-11-30T15:42:00Z",
+    "descriptionSha256": "65f29f3ee8665bc83edeb23dec87f542afed5c9a752f53f4d06755938dc161f7",
+    "responseSha256": "a6717c2d62b76aa3246d8f18d50a26352c3a7a763319e5cc51c93122f0ccd163"
+  },
+  {
+    "identity": {
+      "id": 208585,
+      "code": "CS-0403",
+      "name": "古澤里紗 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0403"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0403",
+    "checkedAt": "2026-11-30T15:42:02Z",
+    "descriptionSha256": "3aa7f7bcd673ca51afdac7c8b2da6ef7f35c10f1e80e2e302cf1a3b77cf2719b",
+    "responseSha256": "1dc8223b53e7afd06f08eee0895a92c65e11ed9d94ea585a062bcd0cf10287e3"
+  },
+  {
+    "identity": {
+      "id": 208582,
+      "code": "CS-0406",
+      "name": "古澤里紗 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0406"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0406",
+    "checkedAt": "2026-11-30T15:41:59Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "40efb3776d5e8dbe165b47480cd1295554824ac93708c44752c6dc41fab18b5a"
+  },
+  {
+    "identity": {
+      "id": 208627,
+      "code": "CS-0424",
+      "name": "古澤里紗 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0424"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0424",
+    "checkedAt": "2026-11-30T15:42:19Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "62f4111fb08db35f3197b3f7978e73703af64140118b9cd24d09db4657e4374c"
+  },
+  {
+    "identity": {
+      "id": 208626,
+      "code": "CS-0425",
+      "name": "古澤里紗 生誕祭2026 トレカ（古澤里紗 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0425"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0425",
+    "checkedAt": "2026-11-30T15:42:18Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "3a7196eb78ba10b04ed27380dfeefa8d920ebc65c79a20d3a0a04a51e42557d3"
+  },
+  {
+    "identity": {
+      "id": 208624,
+      "code": "CS-0427",
+      "name": "古澤里紗 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0427"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0427",
+    "checkedAt": "2026-11-30T15:42:16Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "9f2de4b2116d209317bff9a838ed3f90d25ffc52b785063fbf96100c349b5536"
+  },
+  {
+    "identity": {
+      "id": 208625,
+      "code": "CS-0426",
+      "name": "古澤里紗 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0426"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0426",
+    "checkedAt": "2026-11-30T15:42:17Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "155d478ef7828dd473a9ae23d085ef406a6070ed87dcc776011e2b4684d135e7"
+  },
+  {
+    "identity": {
+      "id": 208578,
+      "code": "CS-0407",
+      "name": "KANA ITAKURA mini-me keychain -Birthday 2026-",
+      "productUrl": "https://asobisystem.shop/products/CS-0407"
+    },
+    "material": "素材: PVC、亜鉛合金",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0407",
+    "checkedAt": "2026-11-30T15:41:55Z",
+    "descriptionSha256": "a1f4b9a3c3d84ea40819f23bcac08cde109edb8e75dec37e5a42988f31062921",
+    "responseSha256": "cc0d52e8d547d5b39c6d0d9fede1018a7b7521ab3eb6e77aa1fa8f598ae2a330"
+  },
+  {
+    "identity": {
+      "id": 208577,
+      "code": "CS-0408",
+      "name": "KANA ITAKURA RÊVE DE KANA MUG -Birthday 2026-",
+      "productUrl": "https://asobisystem.shop/products/CS-0408"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0408",
+    "checkedAt": "2026-11-30T15:41:54Z",
+    "descriptionSha256": "8b96542a616e014fca09c6cccc6cb2dd836a12deeb8c1e9745880a6ff2846719",
+    "responseSha256": "dcd5bfad9b523d1285396f405ad9778a326994c97392d201e1687cbbf18cf529"
+  },
+  {
+    "identity": {
+      "id": 208581,
+      "code": "CS-0398",
+      "name": "板倉可奈 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0398"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0398",
+    "checkedAt": "2026-11-30T15:41:58Z",
+    "descriptionSha256": "3aa7f7bcd673ca51afdac7c8b2da6ef7f35c10f1e80e2e302cf1a3b77cf2719b",
+    "responseSha256": "2fb6dd2756c2334c3b7129adaac4cea5fb4e625347027e0ff68f8bc84221f38e"
+  },
+  {
+    "identity": {
+      "id": 208579,
+      "code": "CS-0400",
+      "name": "板倉可奈 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0400"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0400",
+    "checkedAt": "2026-11-30T15:41:56Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "9c751d446a911b588e4f1d49ea40c6b473f7e11714b9ce8af32c4e843f677fe1"
+  },
+  {
+    "identity": {
+      "id": 208631,
+      "code": "CS-0420",
+      "name": "板倉可奈 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0420"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0420",
+    "checkedAt": "2026-11-30T15:42:23Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "1a0e89c8b7d704ccc3516af770f469716a7614e07f07ce0479b19ea4c1746366"
+  },
+  {
+    "identity": {
+      "id": 208630,
+      "code": "CS-0421",
+      "name": "板倉可奈 生誕祭2026 トレカ（板倉可奈 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0421"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0421",
+    "checkedAt": "2026-11-30T15:42:22Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "4f69a67f84d06172bfecf59e82d40d2ebbb8185f1f3c981ef0661c080e36ee10"
+  },
+  {
+    "identity": {
+      "id": 208628,
+      "code": "CS-0423",
+      "name": "板倉可奈 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0423"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0423",
+    "checkedAt": "2026-11-30T15:42:20Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "ed0688550957df634c6b2a236991d14cd745069873004601ddd297e5c6ff36f7"
+  },
+  {
+    "identity": {
+      "id": 208629,
+      "code": "CS-0422",
+      "name": "板倉可奈 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0422"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0422",
+    "checkedAt": "2026-11-30T15:42:21Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "d26e075a80083f6dd70011afa913a7424e227df78468e1e4032c9e104c1b6321"
+  },
+  {
+    "identity": {
+      "id": 208574,
+      "code": "CS-0411",
+      "name": "佐野愛花 生誕祭2026 あいが守るっ！",
+      "productUrl": "https://asobisystem.shop/products/CS-0411"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0411",
+    "checkedAt": "2026-11-30T15:41:51Z",
+    "descriptionSha256": "9bead3b042ebcc5da2044bf1ead0a3b7b4449c48f462036efc0df43029d4e80a",
+    "responseSha256": "c191cd5e1830d56d8d0b349d97206ef4eb1bec42252cf54e8da6fef54ae71ca2"
+  },
+  {
+    "identity": {
+      "id": 208575,
+      "code": "CS-0410",
+      "name": "佐野愛花 生誕祭2026 あいのカードケースっ！",
+      "productUrl": "https://asobisystem.shop/products/CS-0410"
+    },
+    "material": "素材: PU、マグネット、圧紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0410",
+    "checkedAt": "2026-11-30T15:41:51Z",
+    "descriptionSha256": "7930b40e014388e80637ce375a33670e1d11bbd831aa055a98fcb6c7f39bb3b7",
+    "responseSha256": "67bc782923b4cf029ebf32fe8ffc8139a3ffa7a09b6f2dc93645e8f0fb11d2ce"
+  },
+  {
+    "identity": {
+      "id": 208572,
+      "code": "CS-0413",
+      "name": "佐野愛花 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0413"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0413",
+    "checkedAt": "2026-11-30T15:41:48Z",
+    "descriptionSha256": "8053b301cacba78f969b8cbf33323730ef6eb7105b3cf1477158a6dd99435e39",
+    "responseSha256": "90c3b40d2957e528b0222d0420377b7230324ad8d6d91b25e0bc8f7d43b27636"
+  },
+  {
+    "identity": {
+      "id": 208570,
+      "code": "CS-0415",
+      "name": "佐野愛花 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0415"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0415",
+    "checkedAt": "2026-11-30T15:41:46Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "75d7bda8e30a2cc6e5d0b19cf595f90f780896e7c7fdc7086d89f5974f41698e"
+  },
+  {
+    "identity": {
+      "id": 208623,
+      "code": "CS-0428",
+      "name": "佐野愛花 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0428"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0428",
+    "checkedAt": "2026-11-30T15:42:15Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "3a28fc9c63c0efe1aba0ef1122f1d6442cf332230eb8e821a1230597fb894d32"
+  },
+  {
+    "identity": {
+      "id": 208622,
+      "code": "CS-0429",
+      "name": "佐野愛花 生誕祭2026 トレカ（佐野愛花 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0429"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0429",
+    "checkedAt": "2026-11-30T15:42:14Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "ca7551c38aa09bbf5d631d70bac7d788ef060810e628231160c99a3b0a81d8bb"
+  },
+  {
+    "identity": {
+      "id": 208620,
+      "code": "CS-0431",
+      "name": "佐野愛花 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0431"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0431",
+    "checkedAt": "2026-11-30T15:42:12Z",
+    "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+    "responseSha256": "2900aee7f7077b0f61c1a51adac95b29b76c8dc4ab988bb49bac1d3a8863741c"
+  },
+  {
+    "identity": {
+      "id": 208621,
+      "code": "CS-0430",
+      "name": "佐野愛花 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0430"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0430",
+    "checkedAt": "2026-11-30T15:42:13Z",
+    "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+    "responseSha256": "7b04d95150d9e152e9f2e053b91fd9493e78dbc83874866b3ae2c325b1b5379d"
+  },
+  {
+    "identity": {
+      "id": 180139,
+      "code": "CS-0085",
+      "name": "CUTIE STREET OFFICIAL FAN LIGHT CUSTOM PARTS",
+      "productUrl": "https://asobisystem.shop/products/CS-0085"
+    },
+    "material": "素材: シリコン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0085",
+    "checkedAt": "2026-10-30T14:51:07Z",
+    "descriptionSha256": "34457220365eccfb5eec8679a5ee4fbc0351eb91bbc2335bcf99b9bd7e3408de",
+    "responseSha256": "61151781d6a29469644eae66e0e77c38248b2f49a76ea28098aa767dc3f4de44"
+  },
+  {
+    "identity": {
+      "id": 204146,
+      "code": "CS-0359",
+      "name": "CUTIE LAND Tシャツ/レディース",
+      "productUrl": "https://asobisystem.shop/products/CS-0359"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0359",
+    "checkedAt": "2026-10-31T09:12:34Z",
+    "descriptionSha256": "f5abe154e6691b1312244376dc28fb285de1bb0c04181a64a7c07da4e794e00c",
+    "responseSha256": "3aa0dd315c510fc6a346ae6c22937635b34418ca6a824b4bfe0694403fb23d58"
+  },
+  {
+    "identity": {
+      "id": 204145,
+      "code": "CS-0360",
+      "name": "CUTIE LAND Tシャツ",
+      "productUrl": "https://asobisystem.shop/products/CS-0360"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0360",
+    "checkedAt": "2026-10-31T09:12:33Z",
+    "descriptionSha256": "f12435256249451ea3477e6b2a3bb9eddab2c77b4833a4f98089dad654002924",
+    "responseSha256": "5773d2b9aac5134e6e01285d091f72b396387ef8a4989c05eee6d366d8341f80"
+  },
+  {
+    "identity": {
+      "id": 204144,
+      "code": "CS-0361",
+      "name": "CUTIE LAND フェイスタオル",
+      "productUrl": "https://asobisystem.shop/products/CS-0361"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0361",
+    "checkedAt": "2026-10-31T09:17:44Z",
+    "descriptionSha256": "0e7744b864eeff4b2a3fc0243dc064b9f5a650fe165bebe9c99b4654f0aa87e1",
+    "responseSha256": "a86800c0f9519846329cba16a3e744277aa67c8e10f3bec57311e74ff263ee96"
+  },
+  {
+    "identity": {
+      "id": 204143,
+      "code": "CS-0362",
+      "name": "CUTIE STREET 定番Tee ver.3 (BLACK)/レディース",
+      "productUrl": "https://asobisystem.shop/products/CS-0362"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0362",
+    "checkedAt": "2026-10-31T09:12:33Z",
+    "descriptionSha256": "f5abe154e6691b1312244376dc28fb285de1bb0c04181a64a7c07da4e794e00c",
+    "responseSha256": "3a868528101509853f6705f39130fdee7510d56b1003d0e332fcb715531d8116"
+  },
+  {
+    "identity": {
+      "id": 204142,
+      "code": "CS-0363",
+      "name": "CUTIE STREET 定番Tee ver.3 (BLACK)",
+      "productUrl": "https://asobisystem.shop/products/CS-0363"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0363",
+    "checkedAt": "2026-10-31T09:12:32Z",
+    "descriptionSha256": "f12435256249451ea3477e6b2a3bb9eddab2c77b4833a4f98089dad654002924",
+    "responseSha256": "2b8f2443b94f66e005a63fc60c8e1454dde2676f1946daa235cf2ce9ee388c16"
+  },
+  {
+    "identity": {
+      "id": 204079,
+      "code": "CS-0380",
+      "name": "CUTIE STREET OSHI API VEST（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0380"
+    },
+    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0380",
+    "checkedAt": "2026-10-31T09:12:30Z",
+    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
+    "responseSha256": "abb271c205d4abd421932d1a12815d7bb0436a45815cbea3609326fde548adc3"
+  },
+  {
+    "identity": {
+      "id": 198472,
+      "code": "CS-0289",
+      "name": "CUTIE STREET OSHI API Tee ver.3",
+      "productUrl": "https://asobisystem.shop/products/CS-0289"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0289",
+    "checkedAt": "2026-10-31T09:12:02Z",
+    "descriptionSha256": "5a6fe63c5a465394d30219f4a8906267ecb340ccf7b250c7b9c06e27e2a773d7",
+    "responseSha256": "fb817fdb615cf623c7d769684dd8383c13558db5b8ae45193ee42c0e2418f4db"
+  },
+  {
+    "identity": {
+      "id": 198542,
+      "code": "CS-0289k",
+      "name": "【通販限定】CUTIE STREET OSHI API Tee ver.3(キッズ)",
+      "productUrl": "https://asobisystem.shop/products/CS-0289k"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0289k",
+    "checkedAt": "2026-10-31T09:12:04Z",
+    "descriptionSha256": "02145a2d157dc0399cda73095eb4ebd071ca1465e9f8b9771bf5fc99ef5d6ea2",
+    "responseSha256": "39f85a94d06c1468111a42af79843d444826e05057e84427dbfdfd3ed3fcde42"
+  },
+  {
+    "identity": {
+      "id": 198471,
+      "code": "CS-0290",
+      "name": "CUTIE STREET OSHI API TOWEL ver.3 (全8種)",
+      "productUrl": "https://asobisystem.shop/products/CS-0290"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0290",
+    "checkedAt": "2026-10-31T09:17:33Z",
+    "descriptionSha256": "62bb4781051c274d8e6755bcb77a9894ebb6282073fca1cb69d5be07200deb79",
+    "responseSha256": "54fba59c078426d9e6754afb51603c0027bf160e7b10e3b96fb016a089dc84e8"
+  },
+  {
+    "identity": {
+      "id": 175525,
+      "code": "CS-0145",
+      "name": "CUTIE STREET OSHI API UNIFORM",
+      "productUrl": "https://asobisystem.shop/products/CS-0145"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0145",
+    "checkedAt": "2026-10-31T09:10:45Z",
+    "descriptionSha256": "5e4456999f4f2b147a4b3506a9c511618876adc25303aafdb938b0de032120e8",
+    "responseSha256": "6c9ece7e3b172267f4d3a03b8355f8d3ac7c1915cbf7a7fce4fd12a5fdd15add"
+  },
+  {
+    "identity": {
+      "id": 198546,
+      "code": "CS-0145k",
+      "name": "CUTIE STREET OSHI API UNIFORM（キッズ）",
+      "productUrl": "https://asobisystem.shop/products/CS-0145k"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0145k",
+    "checkedAt": "2026-10-31T09:12:05Z",
+    "descriptionSha256": "b02220eeeae5a8322a2d3c67897c780e9d5e36f17cee2f05845897806572e1c5",
+    "responseSha256": "612de26502d32e90dfbaf9326edfaf059cec41e5ba4354cf70f2a0f88de738ed"
+  },
+  {
+    "identity": {
+      "id": 198540,
+      "code": "CS-0299",
+      "name": "CUTIE STREET OSHI API UNIFORM-CSver.-",
+      "productUrl": "https://asobisystem.shop/products/CS-0299"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0299",
+    "checkedAt": "2026-10-31T09:12:03Z",
+    "descriptionSha256": "e45cfd137be99815924c8682bb2fecff40476d8e1a066d2b4edfcf2e5304f67b",
+    "responseSha256": "2181b49673eb2633cb08d3214bbb1925752e25358244b6bae55ef5e9fa46e3b9"
+  },
+  {
+    "identity": {
+      "id": 198543,
+      "code": "CS-0300",
+      "name": "CUTIE STREET OSHI API UNIFORM-CSver.-（キッズ）",
+      "productUrl": "https://asobisystem.shop/products/CS-0300"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0300",
+    "checkedAt": "2026-10-31T09:12:04Z",
+    "descriptionSha256": "0edd9f1f0eaef646ec5787acd4fbf2d9802219a7e7aad46e65571b3f8a378303",
+    "responseSha256": "e0e4cadc89c1c471dee2bad38a0faa5781700c70d590b27a478ed7bcd1fecb4c"
+  },
+  {
+    "identity": {
+      "id": 198466,
+      "code": "CS-0295",
+      "name": "CUTIE STREET メンバー別トレカ＆チェキケース（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0295"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0295",
+    "checkedAt": "2026-10-31T09:16:01Z",
+    "descriptionSha256": "d5a9b738d036d3448df0c8b0e505f9bc63b26eedc3485f1953211870ab4b3fa4",
+    "responseSha256": "0b75e0e1b5dcfffa859486c4f0059bd0e5fdf10245a7a272d8324422be6e7407"
+  },
+  {
+    "identity": {
+      "id": 204133,
+      "code": "CS-0373",
+      "name": "CUTIE STREET にゃんすとぷっくりシール",
+      "productUrl": "https://asobisystem.shop/products/CS-0373"
+    },
+    "material": "素材: PVC、樹脂、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0373",
+    "checkedAt": "2026-10-31T09:16:27Z",
+    "descriptionSha256": "ef75f620023defd459a5cecb8023bf11f94f2199c7b049fa25736dbb743b1f5c",
+    "responseSha256": "ed1d0c67ecea44f21811223eae366251aec46e190b04b277b6a8f39885e99989"
+  },
+  {
+    "identity": {
+      "id": 204132,
+      "code": "CS-0374",
+      "name": "CUTIE STREET地域別クリアトレーディングカード",
+      "productUrl": "https://asobisystem.shop/products/CS-0374"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0374",
+    "checkedAt": "2026-10-31T09:16:26Z",
+    "descriptionSha256": "5a6401a1a0547c936f8889dfa107d9b026e496eeedfc32324dbc7211985f9fe1",
+    "responseSha256": "0650c1848eef9f84dc726166ec32c2ad778a8ced63ca7598fc0b38f50f12eb0d"
+  },
+  {
+    "identity": {
+      "id": 204129,
+      "code": "CS-0376",
+      "name": "CUTIE STREET LOGO Zip-up hoodie",
+      "productUrl": "https://asobisystem.shop/products/CS-0376"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0376",
+    "checkedAt": "2026-10-31T09:12:32Z",
+    "descriptionSha256": "006a3180d1a77fde4aeb0f1b54106ce20b1bc2d5d9aedce12c5d77441a10c65b",
+    "responseSha256": "d59d7a969995e723d355b70856bc385491335616c9782bbb6610ec6b5be8caef"
+  },
+  {
+    "identity": {
+      "id": 175528,
+      "code": "CS-0143",
+      "name": "CUTIE STREET BIGトートバッグ",
+      "productUrl": "https://asobisystem.shop/products/CS-0143"
+    },
+    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0143",
+    "checkedAt": "2026-10-31T09:18:33Z",
+    "descriptionSha256": "2448d5c276054b3f44c282b8be85294ed03577c281fbf7cdbaa1b817ef313462",
+    "responseSha256": "d277ac5b0a6c579859b207bebb18b946fd6993352e1645cc6ec2a8c29076b932"
+  },
+  {
+    "identity": {
+      "id": 203751,
+      "code": "AGL-00196",
+      "name": "愛TEE/BLACK",
+      "productUrl": "https://asobisystem.shop/products/AGL-00196"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00196",
+    "checkedAt": "2026-10-31T09:12:24Z",
+    "descriptionSha256": "2b80d9f94a5294a6639316f832b398e0898863a4bac92a76e3f9dc73d0d2878a",
+    "responseSha256": "17312d0e26ba589f0f8f52867e2277278abd15501118f35590f154d7c0ef1818"
+  },
+  {
+    "identity": {
+      "id": 203750,
+      "code": "AGL-00197",
+      "name": "愛TEE/WHITE",
+      "productUrl": "https://asobisystem.shop/products/AGL-00197"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00197",
+    "checkedAt": "2026-10-31T09:12:24Z",
+    "descriptionSha256": "2b80d9f94a5294a6639316f832b398e0898863a4bac92a76e3f9dc73d0d2878a",
+    "responseSha256": "4167ea0c7645c654bd8a3de6dac38eb61453a27de769ac0c8fe03afafc220fcd"
+  },
+  {
+    "identity": {
+      "id": 203749,
+      "code": "AGL-00198",
+      "name": "From AG! with Love TEE/BLUE",
+      "productUrl": "https://asobisystem.shop/products/AGL-00198"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00198",
+    "checkedAt": "2026-10-31T09:12:23Z",
+    "descriptionSha256": "586ab3387fdf0c1f4a61aa161327cdfe265e4813f8849c65e0242f1d6da133a2",
+    "responseSha256": "27a5ccc851c695bc0bd567cf78dcecd96566972580f69c30440f175f1dcc1798"
+  },
+  {
+    "identity": {
+      "id": 203748,
+      "code": "AGL-00199",
+      "name": "From AG! With Love TEE/WHITE",
+      "productUrl": "https://asobisystem.shop/products/AGL-00199"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00199",
+    "checkedAt": "2026-10-31T09:12:23Z",
+    "descriptionSha256": "586ab3387fdf0c1f4a61aa161327cdfe265e4813f8849c65e0242f1d6da133a2",
+    "responseSha256": "3da6300531655a13cefb0cf7ad99568f9d586b99cca1fed4a3c664d6da7627bc"
+  },
+  {
+    "identity": {
+      "id": 203747,
+      "code": "AGL-00200",
+      "name": "Oi AG! Zipper Hoodie",
+      "productUrl": "https://asobisystem.shop/products/AGL-00200"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00200",
+    "checkedAt": "2026-10-31T09:12:22Z",
+    "descriptionSha256": "b1b45ee945e160bf0c9485c2578c2ec639b26c29f8fdcdb6b87ce0699ba2ecee",
+    "responseSha256": "8532a00fc46b5d958c10d77ec18fb5504cf3ed9d59fb9920c8435609c93c427a"
+  },
+  {
+    "identity": {
+      "id": 203746,
+      "code": "AGL-00201",
+      "name": "From AG! with Love タオル",
+      "productUrl": "https://asobisystem.shop/products/AGL-00201"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00201",
+    "checkedAt": "2026-10-31T09:17:43Z",
+    "descriptionSha256": "015575f1c682215f6e2e3eed9cadab08e6729d4489c4d96ed2ab1db25ad1de1b",
+    "responseSha256": "d47bd8c3307708a4dbb53c00d720e2f48b4e3b1d45acea516081c1114b690a55"
+  },
+  {
+    "identity": {
+      "id": 203745,
+      "code": "AGL-00202",
+      "name": "AG!の手～かゆみに届け～",
+      "productUrl": "https://asobisystem.shop/products/AGL-00202"
+    },
+    "material": "素材: ABS樹脂(手部分)、ステンレス(伸縮シャフト)、EVAまたはTPR(グリップ)",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00202",
+    "checkedAt": "2026-10-30T14:51:18Z",
+    "descriptionSha256": "11a54790bb80687e3d41c25f004a350968aae5314d9291ebbb1d5adbe3e3b545",
+    "responseSha256": "164130ba48b749f8e5d196914eeae92f8c9422478fbb9de51cf486ff08f5269c"
+  },
+  {
+    "identity": {
+      "id": 203742,
+      "code": "AGL-00205",
+      "name": "Oi Oi Oi Oi 腰ポーチ",
+      "productUrl": "https://asobisystem.shop/products/AGL-00205"
+    },
+    "material": "素材: ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00205",
+    "checkedAt": "2026-10-31T09:19:15Z",
+    "descriptionSha256": "22601a6587eb7896ac3147ed5b8f6e5ef01285d2029823a27f2a2e2d9ec2eb11",
+    "responseSha256": "3092c0defaa1186ae8e7f42f5882777c1ba9cf72f0e1d61b6be298245369ab64"
+  },
+  {
+    "identity": {
+      "id": 203741,
+      "code": "AGL-00206",
+      "name": "From AG! with Love ご当地ステッカー",
+      "productUrl": "https://asobisystem.shop/products/AGL-00206"
+    },
+    "material": "素材: アートタック紙 / 表面加工 PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00206",
+    "checkedAt": "2026-10-31T09:16:17Z",
+    "descriptionSha256": "a337520a6711a313917b79521e6caeb908110acdcbecb1d3f6ed7cc2198f7d87",
+    "responseSha256": "cd401e008e5582238ae0a128beb92ed2ad7a2fc8eaf72b0292742b38203923b3"
+  },
+  {
+    "identity": {
+      "id": 203740,
+      "code": "AGL-00207",
+      "name": "クリアファイル / From AG! with Love",
+      "productUrl": "https://asobisystem.shop/products/AGL-00207"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00207",
+    "checkedAt": "2026-10-31T09:16:16Z",
+    "descriptionSha256": "e4434b396ffaca40abf0cd78bf1139e048fb84c17f0d4f8cc7b8271fa40feba6",
+    "responseSha256": "7c42afceb8d3fe2437afa75aba173a4ec43b0cd2923b847db230e0d452c32f54"
+  },
+  {
+    "identity": {
+      "id": 203743,
+      "code": "AGL-00204",
+      "name": "リーダーズランダムグッズ～From AG! with Love～",
+      "productUrl": "https://asobisystem.shop/products/AGL-00204"
+    },
+    "material": "素材: 紙、ブリキ\n素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00204",
+    "checkedAt": "2026-10-30T14:51:19Z",
+    "descriptionSha256": "79030d66c4878a864730894ccaa10921535f78da14c406314cceb6af4245ee8c",
+    "responseSha256": "595372e14c21bde738026d54627c9c346ed0a53da7930ec7f905a802e0465760"
+  },
+  {
+    "identity": {
+      "id": 208305,
+      "code": "FZ-00703",
+      "name": "鎮西寿々歌生誕祭2026 おすずと繋がるブラックホール(ナップサック)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00703"
+    },
+    "material": "素材: ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00703",
+    "checkedAt": "2026-11-30T15:40:43Z",
+    "descriptionSha256": "543e07a4679634e2ece693b2c063bc78f21779e2ca9c3efff220e938eea3f3ed",
+    "responseSha256": "b9119f43fd3772a0c3a04802b44f0b21f3bade7d7fa5d757c2ece1fb468b29e9"
+  },
+  {
+    "identity": {
+      "id": 208304,
+      "code": "FZ-00704",
+      "name": "鎮西寿々歌生誕祭2026 おすずんち来るとき履いてきてな～(靴下)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00704"
+    },
+    "material": "素材: 綿",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00704",
+    "checkedAt": "2026-11-30T15:40:42Z",
+    "descriptionSha256": "96ab16b61748711a69556eb97701c928a9981be87bffa407d7218da07397e726",
+    "responseSha256": "ec0ba4440b1fe9f93e0ea75060c0ef7454dff3a7b7f528717a17dd21cf2fa045"
+  },
+  {
+    "identity": {
+      "id": 208297,
+      "code": "FZ-00708",
+      "name": "鎮西寿々歌生誕祭2026 『ここにいますよ～』 ～すぺしゃるさんくす 宮崎夏次系さん～(めじるしチャーム/ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00708"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00708",
+    "checkedAt": "2026-11-30T15:40:38Z",
+    "descriptionSha256": "c6fd9d70daade8835ce942a8afab502b5f800a5df1c7092fd575711203d084d5",
+    "responseSha256": "5b26ea769fb18a66c69041c3a5f4aa90d8a36edb8adbb8760b4c5a9554da9d5b"
+  },
+  {
+    "identity": {
+      "id": 208296,
+      "code": "FZ-00709",
+      "name": "鎮西寿々歌生誕祭2026 おすずの分身！(トレカ/ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00709"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00709",
+    "checkedAt": "2026-11-30T15:40:37Z",
+    "descriptionSha256": "93ef3f1a4c303f55b784f24a576c5673f100e0ee48218c76a891c9978d3cb944",
+    "responseSha256": "3512ce8faf1372d85c9aac1c73b85f6a7b4a0ecca3a5d1097ba5a8e3bd112a21"
+  },
+  {
+    "identity": {
+      "id": 208295,
+      "code": "FZ-00710",
+      "name": "鎮西寿々歌生誕祭2026 ん～ふ～ご飯に連れてっておすずのアクスタ",
+      "productUrl": "https://asobisystem.shop/products/FZ-00710"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00710",
+    "checkedAt": "2026-11-30T15:40:36Z",
+    "descriptionSha256": "1d42b01fd1dc011747b48b297c272168cffa81fb52f0c731a62754518529146f",
+    "responseSha256": "04b1571dd0ed7a35d5125770747eb9279c08602ce150995f188e97e164b53996"
+  },
+  {
+    "identity": {
+      "id": 208294,
+      "code": "FZ-00711",
+      "name": "鎮西寿々歌生誕祭2026 おすずとおつかれさま☆(ビールジョッキ)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00711"
+    },
+    "material": "素材: ガラス",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00711",
+    "checkedAt": "2026-11-30T15:40:35Z",
+    "descriptionSha256": "6b3407a0fa3c8326d728ae10eb1a1d7ce5856656e4164132c4a044e764134bde",
+    "responseSha256": "cddb34e08859bd7396cdeaa3e06347c10f333f77c9d0ea7fa930f976036716f2"
+  },
+  {
+    "identity": {
+      "id": 208292,
+      "code": "FZ-00713",
+      "name": "【事後通販】鎮西寿々歌生誕祭2026 生誕衣装アクスタ",
+      "productUrl": "https://asobisystem.shop/products/FZ-00713"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00713",
+    "checkedAt": "2026-11-30T15:40:33Z",
+    "descriptionSha256": "c21802cf298836d11af79ec6a1387b713f67d03713031b4ebf775651d757f06f",
+    "responseSha256": "477004e3b506fb0b93c1301a18612f5ebbca7cb5a9b0deb1d41060b2cb08c2a6"
+  },
+  {
+    "identity": {
+      "id": 208290,
+      "code": "FZ-00714",
+      "name": "【事後通販】鎮西寿々歌生誕祭2026 生誕衣装トレカ(ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00714"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00714",
+    "checkedAt": "2026-11-30T15:40:32Z",
+    "descriptionSha256": "2752e52985accf667a7cf69c56ea1d7e652494be0dc43758786dff3a5ae843b0",
+    "responseSha256": "4555156f47c0c1ef60a5b0ce74c239d4fc9534d7429877de907397199a457ff9"
+  },
+  {
+    "identity": {
+      "id": 144421,
+      "code": "FZ-00186",
+      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT",
+      "productUrl": "https://asobisystem.shop/products/FZ-00186"
+    },
+    "material": "素材: PC、ABS、シリコン",
+    "facts": [
+      "付属あり(アルカリ単4電池3本使用)"
+    ],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00186",
+    "checkedAt": "2026-10-31T09:19:29Z",
+    "descriptionSha256": "de52a12ac973ad353cbf0e234d6104af2c7bca9a2dfd069a9e206668fa888bca",
+    "responseSha256": "b2330369ff4b7bff3aa445f4e8b0239218b789cc4826467df4ffc3baf1be57b0"
+  },
+  {
+    "identity": {
+      "id": 144420,
+      "code": "FZ-00187",
+      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT CUSTOM PARTS",
+      "productUrl": "https://asobisystem.shop/products/FZ-00187"
+    },
+    "material": "素材: シリコン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00187",
+    "checkedAt": "2026-10-30T14:51:00Z",
+    "descriptionSha256": "c7ad95214e2fb9c71386b8531ef7d578c9a1a1804b4b8d53ed8fbebd83ea5ea3",
+    "responseSha256": "4094e141fe362547cf7e0edacbddedf6bcda1461d68657958392caa3e7e23100"
+  },
+  {
+    "identity": {
+      "id": 184729,
+      "code": "FZ-00519",
+      "name": "FRUITS ZIPPERメンバー別かわぬいver.3（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00519"
+    },
+    "material": "素材: 本体 ポリエステル / 洋服、リボン ポリエステル、アクリル / 中綿 ポリエステル / ボールチェーン 鉄",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00519",
+    "checkedAt": "2026-10-31T09:20:12Z",
+    "descriptionSha256": "f95c94f1efe0842296e42df500251418e636519044ba529808c763af578520bb",
+    "responseSha256": "74eeef3e809c4c86697d15fc15d486423ef23c3e964f75850ee01168d3860781"
+  },
+  {
+    "identity": {
+      "id": 190276,
+      "code": "FZ-00586",
+      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.",
+      "productUrl": "https://asobisystem.shop/products/FZ-00586"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00586",
+    "checkedAt": "2026-10-31T09:11:36Z",
+    "descriptionSha256": "7a62f4f8ad4bbf27f5368282ff196f990e2dab60e1b0037b898a571e80f9f6e0",
+    "responseSha256": "5c35a1dfc8e6b8ff36496dcd4e6866265b1d56e92af9dfeba69516cca8d85ff5"
+  },
+  {
+    "identity": {
+      "id": 190277,
+      "code": "FZ-00585",
+      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.-FZver.-",
+      "productUrl": "https://asobisystem.shop/products/FZ-00585"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00585",
+    "checkedAt": "2026-10-31T09:11:37Z",
+    "descriptionSha256": "74c6de1624dc64d727b25d2314725307ffbaa45c59c7014ec502cafd42251207",
+    "responseSha256": "4327d885eeec4d608e90f661a36461ba89b44fd3a6374f8843565323f5b1294d"
+  },
+  {
+    "identity": {
+      "id": 203286,
+      "code": "FZ-00667",
+      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.（キッズ）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00667"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00667",
+    "checkedAt": "2026-10-31T09:12:18Z",
+    "descriptionSha256": "d790b29e71426cf5e3ebe01f760f5e0efb1b531e80307d60931773be85f43aa8",
+    "responseSha256": "547c852b8d2e77b4f3454b458350dcd95b44d9a3c5158b90df9ecfd59c1856df"
+  },
+  {
+    "identity": {
+      "id": 203287,
+      "code": "FZ-00666",
+      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.-FZver.-（キッズ）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00666"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00666",
+    "checkedAt": "2026-10-31T09:12:18Z",
+    "descriptionSha256": "8aafe29a1af764ea39da544ce71cb2b788d6916275e70ada23be0e569bec7578",
+    "responseSha256": "78e0d9d9106314f1b2420572b0c37579a8b7ce51c0ec06ed5ee6ed9d5b55e20b"
+  },
+  {
+    "identity": {
+      "id": 190275,
+      "code": "FZ-00587",
+      "name": "FRUITS ZIPPER OSHI API タオル ver.3",
+      "productUrl": "https://asobisystem.shop/products/FZ-00587"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00587",
+    "checkedAt": "2026-10-31T09:17:22Z",
+    "descriptionSha256": "966590adf5605f3d9e6482233f5427f6fc637514d0f84f5b0c57a9c536c7f502",
+    "responseSha256": "860c1674b4b722acf666aaf0d4a101d3a70a29ba1e189d2cdd6faa05fe4804d2"
+  },
+  {
+    "identity": {
+      "id": 190273,
+      "code": "FZ-00588",
+      "name": "FRUITS ZIPPER OSHI API Tee ver.3/XL",
+      "productUrl": "https://asobisystem.shop/products/FZ-00588"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00588",
+    "checkedAt": "2026-10-31T09:11:35Z",
+    "descriptionSha256": "7985d9466857f92b336d0b902770b5a47e32592fb58e444507bcf7a9cef65ff6",
+    "responseSha256": "fd7f0f399bde35b5aa20cbd74a1296a3187c50386003291ae539895010070e07"
+  },
+  {
+    "identity": {
+      "id": 190278,
+      "code": "FZ-00606",
+      "name": "【FC限定/通販限定】FRUITS ZIPPER OSHI API Tee ver.3/M",
+      "productUrl": "https://asobisystem.shop/products/FZ-00606"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00606",
+    "checkedAt": "2026-10-31T09:11:37Z",
+    "descriptionSha256": "11e293a27ac6b3eeb7931a6a36ea4f9b9988070928cef6f54d1fc6610e5b0235",
+    "responseSha256": "90524a141d1d181d7b559d7cadeb4ecb47c4461653d09c7f0d9537d0167ce80c"
+  },
+  {
+    "identity": {
+      "id": 190274,
+      "code": "FZ-00588k",
+      "name": "【FC限定/通販限定】FRUITS ZIPPER OSHI API Tee ver.3(キッズ)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00588k"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00588k",
+    "checkedAt": "2026-10-31T09:11:35Z",
+    "descriptionSha256": "11e293a27ac6b3eeb7931a6a36ea4f9b9988070928cef6f54d1fc6610e5b0235",
+    "responseSha256": "aceada2f8f106b7b4771fa9bea863c9b7b20508912c84850f0a8ad9b56ccffa8"
+  },
+  {
+    "identity": {
+      "id": 201580,
+      "code": "FZ-00652",
+      "name": "FRUITS ZIPPER HALL TOUR2026 フェイスタオル",
+      "productUrl": "https://asobisystem.shop/products/FZ-00652"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00652",
+    "checkedAt": "2026-10-31T09:17:36Z",
+    "descriptionSha256": "a8bda4a02da9e98bb4fa1d5ebabe43a348e810b35ba3edcf8d3ef7fa54530374",
+    "responseSha256": "02274ff106d7f73eb4e8c68cc9d73b834a6ffdcd9e5016a63c7e859758a18ff3"
+  },
+  {
+    "identity": {
+      "id": 201576,
+      "code": "FZ-00656",
+      "name": "FRUITS ZIPPER クリアトレーディングカード -4th ANNIV.ver.2 MIX edition-（全21種／ランダム）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00656"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00656",
+    "checkedAt": "2026-10-31T09:16:05Z",
+    "descriptionSha256": "168d43100dc6b1a03e96cc2a2c8d9f41516b0e4ac172bf5990e291fb856a7f99",
+    "responseSha256": "91671482799bd095cadadc22754ee8bdf6df1823edb281a76274f71b95883d38"
+  },
+  {
+    "identity": {
+      "id": 204179,
+      "code": "FZ-006680",
+      "name": "FRUITS ZIPPER メンバー別マグカップ（全8種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-006680"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-006680",
+    "checkedAt": "2026-10-30T14:51:01Z",
+    "descriptionSha256": "4899dfa724d8b0aff8764459aadce6ff0c57b086cff123a89cfa9c76deb024ca",
+    "responseSha256": "05896918ea8f3fa1ad0275e97d2b6a62867685330d30d1bfce9f9977f13ac25c"
+  },
+  {
+    "identity": {
+      "id": 190208,
+      "code": "FZ-00596",
+      "name": "FRUITS ZIPPERメンバー別トレカ＆チェキケース（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00596"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00596",
+    "checkedAt": "2026-10-31T09:15:42Z",
+    "descriptionSha256": "adc7cf0b03495c2d8456cdccb5acec35e601a9a034fe9deca807d62290b4aba5",
+    "responseSha256": "76c728071ec1bc094a66b901eecf86078665b9278704c45f690b8c697426924f"
+  },
+  {
+    "identity": {
+      "id": 190207,
+      "code": "FZ-00597",
+      "name": "FRUITS ZIPPER OSHI API Tote Bag ver.2（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00597"
+    },
+    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00597",
+    "checkedAt": "2026-10-31T09:19:00Z",
+    "descriptionSha256": "acf18e3737be9c970a944a143f04d990e7f52629f0bd5bbdacf489fc7c5b8530",
+    "responseSha256": "403d4ebdc28218298a8dfabccddc2c8acc6bdff317e54a70d9046f6cf324c957"
+  },
+  {
+    "identity": {
+      "id": 190206,
+      "code": "FZ-00598",
+      "name": "FRUITS ZIPPER OSHI API Tote Bag ver.2 -FZ ver.-",
+      "productUrl": "https://asobisystem.shop/products/FZ-00598"
+    },
+    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00598",
+    "checkedAt": "2026-10-31T09:18:59Z",
+    "descriptionSha256": "acf18e3737be9c970a944a143f04d990e7f52629f0bd5bbdacf489fc7c5b8530",
+    "responseSha256": "8121ecdcd0cbaab8dd0f56f382ce9aaf2f1a5c27523169ec3b034b9da587e90b"
+  },
+  {
+    "identity": {
+      "id": 190205,
+      "code": "FZ-00599",
+      "name": "FRUITS ZIPPER OSHI API Cap（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00599"
+    },
+    "material": "素材: 綿",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00599",
+    "checkedAt": "2026-10-31T09:18:59Z",
+    "descriptionSha256": "3855e96ff30611d21f9435144d2210346004eef52cfb67427e959497c56c0151",
+    "responseSha256": "f29a7809324645fcc6b1b00e0deba3278fbd8dcd0aa969cfd1163d3392a60fbe"
+  },
+  {
+    "identity": {
+      "id": 190204,
+      "code": "FZ-00600",
+      "name": "FRUITS ZIPPER OSHI API Cap -FZ ver.-",
+      "productUrl": "https://asobisystem.shop/products/FZ-00600"
+    },
+    "material": "素材: 綿",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00600",
+    "checkedAt": "2026-10-31T09:18:58Z",
+    "descriptionSha256": "3855e96ff30611d21f9435144d2210346004eef52cfb67427e959497c56c0151",
+    "responseSha256": "72a9084ba6f412e4da9768736d5371e3f4b7c980304be6ffa3d15ee368635aa4"
+  },
+  {
+    "identity": {
+      "id": 204176,
+      "code": "FZ-00670",
+      "name": "FRUITS ZIPPER LOGO Zip-up hoodie",
+      "productUrl": "https://asobisystem.shop/products/FZ-00670"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00670",
+    "checkedAt": "2026-10-31T09:12:35Z",
+    "descriptionSha256": "a4e7cb5eb56fbbf7e09390962af7f89bd3149196b9293bb547bddbe5fa9f3e61",
+    "responseSha256": "106c973a1d3013686482b09d16a6a2af7b04779b6ea70b200d24cfbb7dfc9b0e"
+  },
+  {
+    "identity": {
+      "id": 208549,
+      "code": "ASB-FM0022",
+      "name": "どこでもまりんちゅ♡メイクポーチ",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0022"
+    },
+    "material": "素材: ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-FM0022",
+    "checkedAt": "2026-11-30T15:41:45Z",
+    "descriptionSha256": "879eaba63be92b0584d605c55687b463ba779128f96d85cb29fd1dc264f095c0",
+    "responseSha256": "7fb63998f106ba757c85a7e757f36af995cb1852412106690c3d07faf2ca7aa6"
+  },
+  {
+    "identity": {
+      "id": 208548,
+      "code": "ASB-FM0023",
+      "name": "とめるんちゅ♡ヘアクリップ",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0023"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-FM0023",
+    "checkedAt": "2026-11-30T15:41:44Z",
+    "descriptionSha256": "fdecb62cff0b1ffa7c92f6041dca54f08d1dcfcc4a999ceed0c599192cae4d09",
+    "responseSha256": "a51ba3ff11a3fd82ff657e7896cb03ef2602d4668a6d8555794991ce5144f956"
+  },
+  {
+    "identity": {
+      "id": 207443,
+      "code": "ASB-FM0028",
+      "name": "fav meメンバー別アクリルスタンド(ハロウィン衣装)",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0021"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-FM0021",
+    "checkedAt": "2026-11-30T15:40:17Z",
+    "descriptionSha256": "a77252736cb94a3adf1102824c8f6f48822eb2ba0904880e31b582ee0093371f",
+    "responseSha256": "2a537c4ef2b9fc9ecdd376fbd1121ecb7dccc9f7d3bbd02e782475fae3c309fa"
+  },
+  {
+    "identity": {
+      "id": 206948,
+      "code": "TI-0122",
+      "name": "Toi Toi Toi メンバー アクリルスタンド 第１４弾（ウルフ衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/TI-0122"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/TI-0122",
+    "checkedAt": "2026-11-30T15:40:14Z",
+    "descriptionSha256": "b2c58f1e4184df98b5eb2bbbfd61e452dff489e0b88882411c2bf4e8f99fc39e",
+    "responseSha256": "417f22074ce5a7d823f9c5ab96aca8a546d98e442c0d0f7a11bda055e0cce3fc"
+  },
+  {
+    "identity": {
       "id": 206993,
       "code": "FZ-00685",
       "name": "月足天音生誕祭2026 美容大好きあまねきのこだわりポーチ",
@@ -88,15 +1406,15 @@ export const PRODUCT_MATERIALS = [
     "identity": {
       "id": 205876,
       "code": "LARME-003",
-      "name": "ランダムクリアカード MINT（全9種）",
+      "name": "O-3 ランダムクリアカード MINT（全9種）",
       "productUrl": "https://asobisystem.shop/products/LARME-003"
     },
     "material": "素材: PP",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/LARME-003",
-    "checkedAt": "2026-10-31T09:16:32Z",
-    "descriptionSha256": "4c4f606a5ac29f5967acd312dda0b8e3c8a4ba151d139ec3479e406e7cddbc2a",
-    "responseSha256": "8091a110602ac3e84e83348850bce1adcfcc8baf3ae2c8a88e967e1823a273eb"
+    "checkedAt": "2026-11-30T15:42:56Z",
+    "descriptionSha256": "dc3f93ed104b833ddf230ab272675b663c81f93c606f889412fedc5acd9257e9",
+    "responseSha256": "16f9d0047201b28b15f688d59a0c2f1b73cb021fb908acfd1c612adc5e654e4b"
   },
   {
     "identity": {
@@ -488,20 +1806,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 204079,
-      "code": "CS-0380",
-      "name": "CUTIE STREET OSHI API VEST（全8種）",
-      "productUrl": "https://asobisystem.shop/products/CS-0380"
-    },
-    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0380",
-    "checkedAt": "2026-10-31T09:12:30Z",
-    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
-    "responseSha256": "abb271c205d4abd421932d1a12815d7bb0436a45815cbea3609326fde548adc3"
-  },
-  {
-    "identity": {
       "id": 204078,
       "code": "MS-0032",
       "name": "MORE STAR OSHI API VEST（全7種）",
@@ -583,288 +1887,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-30T14:50:59Z",
     "descriptionSha256": "927cc64847b616f0265cf4ac9893136fdc9ec1febf8bcbd30d67f9d2c287c177",
     "responseSha256": "7096f99b05ccaa247f4ba8049ed386f3fd291efc9b16f2b9f727d7818b2ccfc6"
-  },
-  {
-    "identity": {
-      "id": 144421,
-      "code": "FZ-00186",
-      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT",
-      "productUrl": "https://asobisystem.shop/products/FZ-00186"
-    },
-    "material": "素材: PC、ABS、シリコン",
-    "facts": [
-      "付属あり(アルカリ単4電池3本使用)"
-    ],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00186",
-    "checkedAt": "2026-10-31T09:19:29Z",
-    "descriptionSha256": "de52a12ac973ad353cbf0e234d6104af2c7bca9a2dfd069a9e206668fa888bca",
-    "responseSha256": "b2330369ff4b7bff3aa445f4e8b0239218b789cc4826467df4ffc3baf1be57b0"
-  },
-  {
-    "identity": {
-      "id": 144420,
-      "code": "FZ-00187",
-      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT CUSTOM PARTS",
-      "productUrl": "https://asobisystem.shop/products/FZ-00187"
-    },
-    "material": "素材: シリコン",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00187",
-    "checkedAt": "2026-10-30T14:51:00Z",
-    "descriptionSha256": "c7ad95214e2fb9c71386b8531ef7d578c9a1a1804b4b8d53ed8fbebd83ea5ea3",
-    "responseSha256": "4094e141fe362547cf7e0edacbddedf6bcda1461d68657958392caa3e7e23100"
-  },
-  {
-    "identity": {
-      "id": 201580,
-      "code": "FZ-00652",
-      "name": "FRUITS ZIPPER HALL TOUR2026 フェイスタオル",
-      "productUrl": "https://asobisystem.shop/products/FZ-00652"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00652",
-    "checkedAt": "2026-10-31T09:17:36Z",
-    "descriptionSha256": "a8bda4a02da9e98bb4fa1d5ebabe43a348e810b35ba3edcf8d3ef7fa54530374",
-    "responseSha256": "02274ff106d7f73eb4e8c68cc9d73b834a6ffdcd9e5016a63c7e859758a18ff3"
-  },
-  {
-    "identity": {
-      "id": 190276,
-      "code": "FZ-00586",
-      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.",
-      "productUrl": "https://asobisystem.shop/products/FZ-00586"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00586",
-    "checkedAt": "2026-10-31T09:11:36Z",
-    "descriptionSha256": "7a62f4f8ad4bbf27f5368282ff196f990e2dab60e1b0037b898a571e80f9f6e0",
-    "responseSha256": "5c35a1dfc8e6b8ff36496dcd4e6866265b1d56e92af9dfeba69516cca8d85ff5"
-  },
-  {
-    "identity": {
-      "id": 190277,
-      "code": "FZ-00585",
-      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.-FZver.-",
-      "productUrl": "https://asobisystem.shop/products/FZ-00585"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00585",
-    "checkedAt": "2026-10-31T09:11:37Z",
-    "descriptionSha256": "74c6de1624dc64d727b25d2314725307ffbaa45c59c7014ec502cafd42251207",
-    "responseSha256": "4327d885eeec4d608e90f661a36461ba89b44fd3a6374f8843565323f5b1294d"
-  },
-  {
-    "identity": {
-      "id": 203286,
-      "code": "FZ-00667",
-      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.（キッズ）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00667"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00667",
-    "checkedAt": "2026-10-31T09:12:18Z",
-    "descriptionSha256": "d790b29e71426cf5e3ebe01f760f5e0efb1b531e80307d60931773be85f43aa8",
-    "responseSha256": "547c852b8d2e77b4f3454b458350dcd95b44d9a3c5158b90df9ecfd59c1856df"
-  },
-  {
-    "identity": {
-      "id": 203287,
-      "code": "FZ-00666",
-      "name": "FRUITS ZIPPER OSHI API UNIFORM 1.5ver.-FZver.-（キッズ）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00666"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00666",
-    "checkedAt": "2026-10-31T09:12:18Z",
-    "descriptionSha256": "8aafe29a1af764ea39da544ce71cb2b788d6916275e70ada23be0e569bec7578",
-    "responseSha256": "78e0d9d9106314f1b2420572b0c37579a8b7ce51c0ec06ed5ee6ed9d5b55e20b"
-  },
-  {
-    "identity": {
-      "id": 190274,
-      "code": "FZ-00588k",
-      "name": "【FC限定/通販限定】FRUITS ZIPPER OSHI API Tee ver.3(キッズ)",
-      "productUrl": "https://asobisystem.shop/products/FZ-00588k"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00588k",
-    "checkedAt": "2026-10-31T09:11:35Z",
-    "descriptionSha256": "11e293a27ac6b3eeb7931a6a36ea4f9b9988070928cef6f54d1fc6610e5b0235",
-    "responseSha256": "aceada2f8f106b7b4771fa9bea863c9b7b20508912c84850f0a8ad9b56ccffa8"
-  },
-  {
-    "identity": {
-      "id": 190278,
-      "code": "FZ-00606",
-      "name": "【FC限定/通販限定】FRUITS ZIPPER OSHI API Tee ver.3/M",
-      "productUrl": "https://asobisystem.shop/products/FZ-00606"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00606",
-    "checkedAt": "2026-10-31T09:11:37Z",
-    "descriptionSha256": "11e293a27ac6b3eeb7931a6a36ea4f9b9988070928cef6f54d1fc6610e5b0235",
-    "responseSha256": "90524a141d1d181d7b559d7cadeb4ecb47c4461653d09c7f0d9537d0167ce80c"
-  },
-  {
-    "identity": {
-      "id": 190273,
-      "code": "FZ-00588",
-      "name": "FRUITS ZIPPER OSHI API Tee ver.3/XL",
-      "productUrl": "https://asobisystem.shop/products/FZ-00588"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00588",
-    "checkedAt": "2026-10-31T09:11:35Z",
-    "descriptionSha256": "7985d9466857f92b336d0b902770b5a47e32592fb58e444507bcf7a9cef65ff6",
-    "responseSha256": "fd7f0f399bde35b5aa20cbd74a1296a3187c50386003291ae539895010070e07"
-  },
-  {
-    "identity": {
-      "id": 190275,
-      "code": "FZ-00587",
-      "name": "FRUITS ZIPPER OSHI API タオル ver.3",
-      "productUrl": "https://asobisystem.shop/products/FZ-00587"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00587",
-    "checkedAt": "2026-10-31T09:17:22Z",
-    "descriptionSha256": "966590adf5605f3d9e6482233f5427f6fc637514d0f84f5b0c57a9c536c7f502",
-    "responseSha256": "860c1674b4b722acf666aaf0d4a101d3a70a29ba1e189d2cdd6faa05fe4804d2"
-  },
-  {
-    "identity": {
-      "id": 201576,
-      "code": "FZ-00656",
-      "name": "FRUITS ZIPPER クリアトレーディングカード -4th ANNIV.ver.2 MIX edition-（全21種／ランダム）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00656"
-    },
-    "material": "素材: PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00656",
-    "checkedAt": "2026-10-31T09:16:05Z",
-    "descriptionSha256": "168d43100dc6b1a03e96cc2a2c8d9f41516b0e4ac172bf5990e291fb856a7f99",
-    "responseSha256": "91671482799bd095cadadc22754ee8bdf6df1823edb281a76274f71b95883d38"
-  },
-  {
-    "identity": {
-      "id": 204179,
-      "code": "FZ-006680",
-      "name": "FRUITS ZIPPER メンバー別マグカップ（全8種）",
-      "productUrl": "https://asobisystem.shop/products/FZ-006680"
-    },
-    "material": "素材: 陶器",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-006680",
-    "checkedAt": "2026-10-30T14:51:01Z",
-    "descriptionSha256": "4899dfa724d8b0aff8764459aadce6ff0c57b086cff123a89cfa9c76deb024ca",
-    "responseSha256": "05896918ea8f3fa1ad0275e97d2b6a62867685330d30d1bfce9f9977f13ac25c"
-  },
-  {
-    "identity": {
-      "id": 184729,
-      "code": "FZ-00519",
-      "name": "FRUITS ZIPPERメンバー別かわぬいver.3（全7種）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00519"
-    },
-    "material": "素材: 本体 ポリエステル / 洋服、リボン ポリエステル、アクリル / 中綿 ポリエステル / ボールチェーン 鉄",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00519",
-    "checkedAt": "2026-10-31T09:20:12Z",
-    "descriptionSha256": "f95c94f1efe0842296e42df500251418e636519044ba529808c763af578520bb",
-    "responseSha256": "74eeef3e809c4c86697d15fc15d486423ef23c3e964f75850ee01168d3860781"
-  },
-  {
-    "identity": {
-      "id": 190208,
-      "code": "FZ-00596",
-      "name": "FRUITS ZIPPERメンバー別トレカ＆チェキケース（全7種）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00596"
-    },
-    "material": "素材: PVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00596",
-    "checkedAt": "2026-10-31T09:15:42Z",
-    "descriptionSha256": "adc7cf0b03495c2d8456cdccb5acec35e601a9a034fe9deca807d62290b4aba5",
-    "responseSha256": "76c728071ec1bc094a66b901eecf86078665b9278704c45f690b8c697426924f"
-  },
-  {
-    "identity": {
-      "id": 190207,
-      "code": "FZ-00597",
-      "name": "FRUITS ZIPPER OSHI API Tote Bag ver.2（全7種）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00597"
-    },
-    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00597",
-    "checkedAt": "2026-10-31T09:19:00Z",
-    "descriptionSha256": "acf18e3737be9c970a944a143f04d990e7f52629f0bd5bbdacf489fc7c5b8530",
-    "responseSha256": "403d4ebdc28218298a8dfabccddc2c8acc6bdff317e54a70d9046f6cf324c957"
-  },
-  {
-    "identity": {
-      "id": 190206,
-      "code": "FZ-00598",
-      "name": "FRUITS ZIPPER OSHI API Tote Bag ver.2 -FZ ver.-",
-      "productUrl": "https://asobisystem.shop/products/FZ-00598"
-    },
-    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00598",
-    "checkedAt": "2026-10-31T09:18:59Z",
-    "descriptionSha256": "acf18e3737be9c970a944a143f04d990e7f52629f0bd5bbdacf489fc7c5b8530",
-    "responseSha256": "8121ecdcd0cbaab8dd0f56f382ce9aaf2f1a5c27523169ec3b034b9da587e90b"
-  },
-  {
-    "identity": {
-      "id": 190205,
-      "code": "FZ-00599",
-      "name": "FRUITS ZIPPER OSHI API Cap（全7種）",
-      "productUrl": "https://asobisystem.shop/products/FZ-00599"
-    },
-    "material": "素材: 綿",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00599",
-    "checkedAt": "2026-10-31T09:18:59Z",
-    "descriptionSha256": "3855e96ff30611d21f9435144d2210346004eef52cfb67427e959497c56c0151",
-    "responseSha256": "f29a7809324645fcc6b1b00e0deba3278fbd8dcd0aa969cfd1163d3392a60fbe"
-  },
-  {
-    "identity": {
-      "id": 190204,
-      "code": "FZ-00600",
-      "name": "FRUITS ZIPPER OSHI API Cap -FZ ver.-",
-      "productUrl": "https://asobisystem.shop/products/FZ-00600"
-    },
-    "material": "素材: 綿",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00600",
-    "checkedAt": "2026-10-31T09:18:58Z",
-    "descriptionSha256": "3855e96ff30611d21f9435144d2210346004eef52cfb67427e959497c56c0151",
-    "responseSha256": "72a9084ba6f412e4da9768736d5371e3f4b7c980304be6ffa3d15ee368635aa4"
-  },
-  {
-    "identity": {
-      "id": 204176,
-      "code": "FZ-00670",
-      "name": "FRUITS ZIPPER LOGO Zip-up hoodie",
-      "productUrl": "https://asobisystem.shop/products/FZ-00670"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00670",
-    "checkedAt": "2026-10-31T09:12:35Z",
-    "descriptionSha256": "a4e7cb5eb56fbbf7e09390962af7f89bd3149196b9293bb547bddbe5fa9f3e61",
-    "responseSha256": "106c973a1d3013686482b09d16a6a2af7b04779b6ea70b200d24cfbb7dfc9b0e"
   },
   {
     "identity": {
@@ -991,258 +2013,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:12:14Z",
     "descriptionSha256": "f5c28bb67e7a113cdec04c7755c98cded631bbeddbcd3ff515f78ff6a93edfc4",
     "responseSha256": "966460b78304481dca0bc9748c62656dddcbfdad71fc8dabdc34354ffb624215"
-  },
-  {
-    "identity": {
-      "id": 180139,
-      "code": "CS-0085",
-      "name": "CUTIE STREET OFFICIAL FAN LIGHT CUSTOM PARTS",
-      "productUrl": "https://asobisystem.shop/products/CS-0085"
-    },
-    "material": "素材: シリコン",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0085",
-    "checkedAt": "2026-10-30T14:51:07Z",
-    "descriptionSha256": "34457220365eccfb5eec8679a5ee4fbc0351eb91bbc2335bcf99b9bd7e3408de",
-    "responseSha256": "61151781d6a29469644eae66e0e77c38248b2f49a76ea28098aa767dc3f4de44"
-  },
-  {
-    "identity": {
-      "id": 204146,
-      "code": "CS-0359",
-      "name": "CUTIE LAND Tシャツ/レディース",
-      "productUrl": "https://asobisystem.shop/products/CS-0359"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0359",
-    "checkedAt": "2026-10-31T09:12:34Z",
-    "descriptionSha256": "f5abe154e6691b1312244376dc28fb285de1bb0c04181a64a7c07da4e794e00c",
-    "responseSha256": "3aa0dd315c510fc6a346ae6c22937635b34418ca6a824b4bfe0694403fb23d58"
-  },
-  {
-    "identity": {
-      "id": 204145,
-      "code": "CS-0360",
-      "name": "CUTIE LAND Tシャツ",
-      "productUrl": "https://asobisystem.shop/products/CS-0360"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0360",
-    "checkedAt": "2026-10-31T09:12:33Z",
-    "descriptionSha256": "f12435256249451ea3477e6b2a3bb9eddab2c77b4833a4f98089dad654002924",
-    "responseSha256": "5773d2b9aac5134e6e01285d091f72b396387ef8a4989c05eee6d366d8341f80"
-  },
-  {
-    "identity": {
-      "id": 204144,
-      "code": "CS-0361",
-      "name": "CUTIE LAND フェイスタオル",
-      "productUrl": "https://asobisystem.shop/products/CS-0361"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0361",
-    "checkedAt": "2026-10-31T09:17:44Z",
-    "descriptionSha256": "0e7744b864eeff4b2a3fc0243dc064b9f5a650fe165bebe9c99b4654f0aa87e1",
-    "responseSha256": "a86800c0f9519846329cba16a3e744277aa67c8e10f3bec57311e74ff263ee96"
-  },
-  {
-    "identity": {
-      "id": 204143,
-      "code": "CS-0362",
-      "name": "CUTIE STREET 定番Tee ver.3 (BLACK)/レディース",
-      "productUrl": "https://asobisystem.shop/products/CS-0362"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0362",
-    "checkedAt": "2026-10-31T09:12:33Z",
-    "descriptionSha256": "f5abe154e6691b1312244376dc28fb285de1bb0c04181a64a7c07da4e794e00c",
-    "responseSha256": "3a868528101509853f6705f39130fdee7510d56b1003d0e332fcb715531d8116"
-  },
-  {
-    "identity": {
-      "id": 204142,
-      "code": "CS-0363",
-      "name": "CUTIE STREET 定番Tee ver.3 (BLACK)",
-      "productUrl": "https://asobisystem.shop/products/CS-0363"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0363",
-    "checkedAt": "2026-10-31T09:12:32Z",
-    "descriptionSha256": "f12435256249451ea3477e6b2a3bb9eddab2c77b4833a4f98089dad654002924",
-    "responseSha256": "2b8f2443b94f66e005a63fc60c8e1454dde2676f1946daa235cf2ce9ee388c16"
-  },
-  {
-    "identity": {
-      "id": 198472,
-      "code": "CS-0289",
-      "name": "CUTIE STREET OSHI API Tee ver.3",
-      "productUrl": "https://asobisystem.shop/products/CS-0289"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0289",
-    "checkedAt": "2026-10-31T09:12:02Z",
-    "descriptionSha256": "5a6fe63c5a465394d30219f4a8906267ecb340ccf7b250c7b9c06e27e2a773d7",
-    "responseSha256": "fb817fdb615cf623c7d769684dd8383c13558db5b8ae45193ee42c0e2418f4db"
-  },
-  {
-    "identity": {
-      "id": 198542,
-      "code": "CS-0289k",
-      "name": "【通販限定】CUTIE STREET OSHI API Tee ver.3(キッズ)",
-      "productUrl": "https://asobisystem.shop/products/CS-0289k"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0289k",
-    "checkedAt": "2026-10-31T09:12:04Z",
-    "descriptionSha256": "02145a2d157dc0399cda73095eb4ebd071ca1465e9f8b9771bf5fc99ef5d6ea2",
-    "responseSha256": "39f85a94d06c1468111a42af79843d444826e05057e84427dbfdfd3ed3fcde42"
-  },
-  {
-    "identity": {
-      "id": 198471,
-      "code": "CS-0290",
-      "name": "CUTIE STREET OSHI API TOWEL ver.3 (全8種)",
-      "productUrl": "https://asobisystem.shop/products/CS-0290"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0290",
-    "checkedAt": "2026-10-31T09:17:33Z",
-    "descriptionSha256": "62bb4781051c274d8e6755bcb77a9894ebb6282073fca1cb69d5be07200deb79",
-    "responseSha256": "54fba59c078426d9e6754afb51603c0027bf160e7b10e3b96fb016a089dc84e8"
-  },
-  {
-    "identity": {
-      "id": 175525,
-      "code": "CS-0145",
-      "name": "CUTIE STREET OSHI API UNIFORM",
-      "productUrl": "https://asobisystem.shop/products/CS-0145"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0145",
-    "checkedAt": "2026-10-31T09:10:45Z",
-    "descriptionSha256": "5e4456999f4f2b147a4b3506a9c511618876adc25303aafdb938b0de032120e8",
-    "responseSha256": "6c9ece7e3b172267f4d3a03b8355f8d3ac7c1915cbf7a7fce4fd12a5fdd15add"
-  },
-  {
-    "identity": {
-      "id": 198546,
-      "code": "CS-0145k",
-      "name": "CUTIE STREET OSHI API UNIFORM（キッズ）",
-      "productUrl": "https://asobisystem.shop/products/CS-0145k"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0145k",
-    "checkedAt": "2026-10-31T09:12:05Z",
-    "descriptionSha256": "b02220eeeae5a8322a2d3c67897c780e9d5e36f17cee2f05845897806572e1c5",
-    "responseSha256": "612de26502d32e90dfbaf9326edfaf059cec41e5ba4354cf70f2a0f88de738ed"
-  },
-  {
-    "identity": {
-      "id": 198540,
-      "code": "CS-0299",
-      "name": "CUTIE STREET OSHI API UNIFORM-CSver.-",
-      "productUrl": "https://asobisystem.shop/products/CS-0299"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0299",
-    "checkedAt": "2026-10-31T09:12:03Z",
-    "descriptionSha256": "e45cfd137be99815924c8682bb2fecff40476d8e1a066d2b4edfcf2e5304f67b",
-    "responseSha256": "2181b49673eb2633cb08d3214bbb1925752e25358244b6bae55ef5e9fa46e3b9"
-  },
-  {
-    "identity": {
-      "id": 198543,
-      "code": "CS-0300",
-      "name": "CUTIE STREET OSHI API UNIFORM-CSver.-（キッズ）",
-      "productUrl": "https://asobisystem.shop/products/CS-0300"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0300",
-    "checkedAt": "2026-10-31T09:12:04Z",
-    "descriptionSha256": "0edd9f1f0eaef646ec5787acd4fbf2d9802219a7e7aad46e65571b3f8a378303",
-    "responseSha256": "e0e4cadc89c1c471dee2bad38a0faa5781700c70d590b27a478ed7bcd1fecb4c"
-  },
-  {
-    "identity": {
-      "id": 198466,
-      "code": "CS-0295",
-      "name": "CUTIE STREET メンバー別トレカ＆チェキケース（全8種）",
-      "productUrl": "https://asobisystem.shop/products/CS-0295"
-    },
-    "material": "素材: PVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0295",
-    "checkedAt": "2026-10-31T09:16:01Z",
-    "descriptionSha256": "d5a9b738d036d3448df0c8b0e505f9bc63b26eedc3485f1953211870ab4b3fa4",
-    "responseSha256": "0b75e0e1b5dcfffa859486c4f0059bd0e5fdf10245a7a272d8324422be6e7407"
-  },
-  {
-    "identity": {
-      "id": 204133,
-      "code": "CS-0373",
-      "name": "CUTIE STREET にゃんすとぷっくりシール",
-      "productUrl": "https://asobisystem.shop/products/CS-0373"
-    },
-    "material": "素材: PVC、樹脂、PET",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0373",
-    "checkedAt": "2026-10-31T09:16:27Z",
-    "descriptionSha256": "ef75f620023defd459a5cecb8023bf11f94f2199c7b049fa25736dbb743b1f5c",
-    "responseSha256": "ed1d0c67ecea44f21811223eae366251aec46e190b04b277b6a8f39885e99989"
-  },
-  {
-    "identity": {
-      "id": 204132,
-      "code": "CS-0374",
-      "name": "CUTIE STREET地域別クリアトレーディングカード",
-      "productUrl": "https://asobisystem.shop/products/CS-0374"
-    },
-    "material": "素材: PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0374",
-    "checkedAt": "2026-10-31T09:16:26Z",
-    "descriptionSha256": "5a6401a1a0547c936f8889dfa107d9b026e496eeedfc32324dbc7211985f9fe1",
-    "responseSha256": "0650c1848eef9f84dc726166ec32c2ad778a8ced63ca7598fc0b38f50f12eb0d"
-  },
-  {
-    "identity": {
-      "id": 204129,
-      "code": "CS-0376",
-      "name": "CUTIE STREET LOGO Zip-up hoodie",
-      "productUrl": "https://asobisystem.shop/products/CS-0376"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0376",
-    "checkedAt": "2026-10-31T09:12:32Z",
-    "descriptionSha256": "006a3180d1a77fde4aeb0f1b54106ce20b1bc2d5d9aedce12c5d77441a10c65b",
-    "responseSha256": "d59d7a969995e723d355b70856bc385491335616c9782bbb6610ec6b5be8caef"
-  },
-  {
-    "identity": {
-      "id": 175528,
-      "code": "CS-0143",
-      "name": "CUTIE STREET BIGトートバッグ",
-      "productUrl": "https://asobisystem.shop/products/CS-0143"
-    },
-    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0143",
-    "checkedAt": "2026-10-31T09:18:33Z",
-    "descriptionSha256": "2448d5c276054b3f44c282b8be85294ed03577c281fbf7cdbaa1b817ef313462",
-    "responseSha256": "d277ac5b0a6c579859b207bebb18b946fd6993352e1645cc6ec2a8c29076b932"
   },
   {
     "identity": {
@@ -1638,6 +2408,160 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
+      "id": 173552,
+      "code": "AGL-00117",
+      "name": "セーラーなタオル",
+      "productUrl": "https://asobisystem.shop/products/AGL-00117"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00117",
+    "checkedAt": "2026-10-31T09:17:03Z",
+    "descriptionSha256": "0084a9ea052d2d7d23cbd1a8a8ec6ee3ee93130b6884a59af2977a4d5f92185e",
+    "responseSha256": "c37db105b38f158ca495b1d6a1a56cdfd0058dddca787edc33981d4b5fc6fee4"
+  },
+  {
+    "identity": {
+      "id": 160494,
+      "code": "AGL-00106",
+      "name": "光るリコーダー",
+      "productUrl": "https://asobisystem.shop/products/AGL-00106"
+    },
+    "material": "素材: ABS樹脂、ポリカーボネート / 材ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00106",
+    "checkedAt": "2026-10-30T14:51:58Z",
+    "descriptionSha256": "5e647c42b6dfae2e53aeee413b1a3bec1a4a28c4f987d5e14a546d2d54544418",
+    "responseSha256": "0d7fca272b8f3ff0b8cf4c3cd797d412fab31beef963132613b920b931d2ddfd"
+  },
+  {
+    "identity": {
+      "id": 173544,
+      "code": "AGL-00123",
+      "name": "MIZYU顔髪バンド",
+      "productUrl": "https://asobisystem.shop/products/AGL-00123"
+    },
+    "material": "素材: ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00123",
+    "checkedAt": "2026-10-31T09:18:30Z",
+    "descriptionSha256": "924f30fe2c3c7ccd13887c0378e9aa37fc4e4a80031da1b56e5c86ee420dc8f9",
+    "responseSha256": "2735a3b5b4c99267470a3df117057c1eec28d7f445fdffc85c556c93274f2fab"
+  },
+  {
+    "identity": {
+      "id": 173543,
+      "code": "AGL-00124",
+      "name": "RIN髪メジャー",
+      "productUrl": "https://asobisystem.shop/products/AGL-00124"
+    },
+    "material": "素材: PU合皮",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00124",
+    "checkedAt": "2026-10-30T14:52:00Z",
+    "descriptionSha256": "474d9914c8cda9161b6e35996cb40354c7e6e9f28ab1825f7be1eefb3d25c9b2",
+    "responseSha256": "c2240a7c5f9a27545897d6c6f2c09123b7f66206abe8e8c6e4361ccfe5b2ba9a"
+  },
+  {
+    "identity": {
+      "id": 173542,
+      "code": "AGL-00125",
+      "name": "SUZUKA顔ミニ財布",
+      "productUrl": "https://asobisystem.shop/products/AGL-00125"
+    },
+    "material": "素材: 合皮/ポリエステル/鉄",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00125",
+    "checkedAt": "2026-10-30T14:52:01Z",
+    "descriptionSha256": "232ee0894d7cc83531cfde7cb95ef0e441a63cb657752e0baf3f479245defca3",
+    "responseSha256": "baa81884e7c90c302b29c608eef6a64376ea2ae5aa5469c02c001ff596f895ce"
+  },
+  {
+    "identity": {
+      "id": 173541,
+      "code": "AGL-00126",
+      "name": "KANON髪テープ台",
+      "productUrl": "https://asobisystem.shop/products/AGL-00126"
+    },
+    "material": "素材: 紙\n素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00126",
+    "checkedAt": "2026-10-30T14:52:02Z",
+    "descriptionSha256": "5ab14781984e6a7f7c474af04cdcf6edd9701dc706312a434d6b984c7b7158e6",
+    "responseSha256": "855d5a6275e5f82b4504cf2b37856e16d4d2dddd4538e27b7bfc5b1226110575"
+  },
+  {
+    "identity": {
+      "id": 178372,
+      "code": "AGL-00160",
+      "name": "新しい学校のスウェットぅ 上",
+      "productUrl": "https://asobisystem.shop/products/AGL-00160"
+    },
+    "material": "素材: 本体 綿100% / リブ 綿95%、ポリウレタン5%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00160",
+    "checkedAt": "2026-10-31T09:10:53Z",
+    "descriptionSha256": "ee16263ee4328a53f39254fabdea0a8986cf0b7602242624b2cdf6d2deae2a5e",
+    "responseSha256": "0f485209d8a8b354b0c1656eb0bef06b822b1c98178e3d74f5b79c03b42efaa7"
+  },
+  {
+    "identity": {
+      "id": 178371,
+      "code": "AGL-00161",
+      "name": "新しい学校のスウェットぅ 下",
+      "productUrl": "https://asobisystem.shop/products/AGL-00161"
+    },
+    "material": "素材: 本体 綿100% / リブ 綿95%、ポリウレタン5%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00161",
+    "checkedAt": "2026-10-31T09:10:53Z",
+    "descriptionSha256": "d5e6fc9abdccb043df0f1f05df0ab771b10a90d63f806f571163406a51e42404",
+    "responseSha256": "00bd057f0f5099489504fdc77cd464fcfca9c6f6cfab5e5cc3fb519c9c3e9158"
+  },
+  {
+    "identity": {
+      "id": 178370,
+      "code": "AGL-00162",
+      "name": "青丸AG!ナップサックぅ",
+      "productUrl": "https://asobisystem.shop/products/AGL-00162"
+    },
+    "material": "素材: 綿",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00162",
+    "checkedAt": "2026-10-31T09:18:36Z",
+    "descriptionSha256": "bc70447b86a292f39f90f05141d30c27d54e53fb7f8fe420259ebadcc2758625",
+    "responseSha256": "14984c2bcaa9523f90c0b5e697a586200c75413ba733a5800b3f6c644190868b"
+  },
+  {
+    "identity": {
+      "id": 178369,
+      "code": "AGL-00163",
+      "name": "AG!マフラ〜",
+      "productUrl": "https://asobisystem.shop/products/AGL-00163"
+    },
+    "material": "素材: アクリル90%・ポリウレタン10%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00163",
+    "checkedAt": "2026-10-30T14:52:50Z",
+    "descriptionSha256": "38341a8a0f0ad09ff19ce7ef4ce7152d6190fd4e19fd215267ae419c1e458a3d",
+    "responseSha256": "dcf632cc6d0e589979cffba31f76a26f2e4218db7b9af82f35fc047883deddd5"
+  },
+  {
+    "identity": {
+      "id": 178368,
+      "code": "AGL-00164",
+      "name": "AG!ニット帽",
+      "productUrl": "https://asobisystem.shop/products/AGL-00164"
+    },
+    "material": "素材: アクリル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00164",
+    "checkedAt": "2026-10-31T09:18:35Z",
+    "descriptionSha256": "85a5abfbdb6fe2794bc3323d494de3b5d1a71295888782497fb379c7f0876389",
+    "responseSha256": "3c0785d6c4613a934efb5ba487cebaf8c80eacccddbe6e7c7593431f5dacb0ab"
+  },
+  {
+    "identity": {
       "id": 203611,
       "code": "KR-0017",
       "name": "Magnet+ TOUR Sticker",
@@ -1649,160 +2573,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:16:15Z",
     "descriptionSha256": "4edb14284c6b20e963987a927e583ff5dd4ea8a30a43d4f5969517e15358b01c",
     "responseSha256": "dfd8f1587ccbfc7467eeea3d1c95876ef5fffeebb89173dd9bad780cd4a4be4d"
-  },
-  {
-    "identity": {
-      "id": 203751,
-      "code": "AGL-00196",
-      "name": "愛TEE/BLACK",
-      "productUrl": "https://asobisystem.shop/products/AGL-00196"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00196",
-    "checkedAt": "2026-10-31T09:12:24Z",
-    "descriptionSha256": "2b80d9f94a5294a6639316f832b398e0898863a4bac92a76e3f9dc73d0d2878a",
-    "responseSha256": "17312d0e26ba589f0f8f52867e2277278abd15501118f35590f154d7c0ef1818"
-  },
-  {
-    "identity": {
-      "id": 203750,
-      "code": "AGL-00197",
-      "name": "愛TEE/WHITE",
-      "productUrl": "https://asobisystem.shop/products/AGL-00197"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00197",
-    "checkedAt": "2026-10-31T09:12:24Z",
-    "descriptionSha256": "2b80d9f94a5294a6639316f832b398e0898863a4bac92a76e3f9dc73d0d2878a",
-    "responseSha256": "4167ea0c7645c654bd8a3de6dac38eb61453a27de769ac0c8fe03afafc220fcd"
-  },
-  {
-    "identity": {
-      "id": 203749,
-      "code": "AGL-00198",
-      "name": "From AG! with Love TEE/BLUE",
-      "productUrl": "https://asobisystem.shop/products/AGL-00198"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00198",
-    "checkedAt": "2026-10-31T09:12:23Z",
-    "descriptionSha256": "586ab3387fdf0c1f4a61aa161327cdfe265e4813f8849c65e0242f1d6da133a2",
-    "responseSha256": "27a5ccc851c695bc0bd567cf78dcecd96566972580f69c30440f175f1dcc1798"
-  },
-  {
-    "identity": {
-      "id": 203748,
-      "code": "AGL-00199",
-      "name": "From AG! With Love TEE/WHITE",
-      "productUrl": "https://asobisystem.shop/products/AGL-00199"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00199",
-    "checkedAt": "2026-10-31T09:12:23Z",
-    "descriptionSha256": "586ab3387fdf0c1f4a61aa161327cdfe265e4813f8849c65e0242f1d6da133a2",
-    "responseSha256": "3da6300531655a13cefb0cf7ad99568f9d586b99cca1fed4a3c664d6da7627bc"
-  },
-  {
-    "identity": {
-      "id": 203747,
-      "code": "AGL-00200",
-      "name": "Oi AG! Zipper Hoodie",
-      "productUrl": "https://asobisystem.shop/products/AGL-00200"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00200",
-    "checkedAt": "2026-10-31T09:12:22Z",
-    "descriptionSha256": "b1b45ee945e160bf0c9485c2578c2ec639b26c29f8fdcdb6b87ce0699ba2ecee",
-    "responseSha256": "8532a00fc46b5d958c10d77ec18fb5504cf3ed9d59fb9920c8435609c93c427a"
-  },
-  {
-    "identity": {
-      "id": 203746,
-      "code": "AGL-00201",
-      "name": "From AG! with Love タオル",
-      "productUrl": "https://asobisystem.shop/products/AGL-00201"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00201",
-    "checkedAt": "2026-10-31T09:17:43Z",
-    "descriptionSha256": "015575f1c682215f6e2e3eed9cadab08e6729d4489c4d96ed2ab1db25ad1de1b",
-    "responseSha256": "d47bd8c3307708a4dbb53c00d720e2f48b4e3b1d45acea516081c1114b690a55"
-  },
-  {
-    "identity": {
-      "id": 203745,
-      "code": "AGL-00202",
-      "name": "AG!の手～かゆみに届け～",
-      "productUrl": "https://asobisystem.shop/products/AGL-00202"
-    },
-    "material": "素材: ABS樹脂(手部分)、ステンレス(伸縮シャフト)、EVAまたはTPR(グリップ)",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00202",
-    "checkedAt": "2026-10-30T14:51:18Z",
-    "descriptionSha256": "11a54790bb80687e3d41c25f004a350968aae5314d9291ebbb1d5adbe3e3b545",
-    "responseSha256": "164130ba48b749f8e5d196914eeae92f8c9422478fbb9de51cf486ff08f5269c"
-  },
-  {
-    "identity": {
-      "id": 203743,
-      "code": "AGL-00204",
-      "name": "リーダーズランダムグッズ～From AG! with Love～",
-      "productUrl": "https://asobisystem.shop/products/AGL-00204"
-    },
-    "material": "素材: 紙、ブリキ\n素材: アクリル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00204",
-    "checkedAt": "2026-10-30T14:51:19Z",
-    "descriptionSha256": "79030d66c4878a864730894ccaa10921535f78da14c406314cceb6af4245ee8c",
-    "responseSha256": "595372e14c21bde738026d54627c9c346ed0a53da7930ec7f905a802e0465760"
-  },
-  {
-    "identity": {
-      "id": 203742,
-      "code": "AGL-00205",
-      "name": "Oi Oi Oi Oi 腰ポーチ",
-      "productUrl": "https://asobisystem.shop/products/AGL-00205"
-    },
-    "material": "素材: ポリエステル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00205",
-    "checkedAt": "2026-10-31T09:19:15Z",
-    "descriptionSha256": "22601a6587eb7896ac3147ed5b8f6e5ef01285d2029823a27f2a2e2d9ec2eb11",
-    "responseSha256": "3092c0defaa1186ae8e7f42f5882777c1ba9cf72f0e1d61b6be298245369ab64"
-  },
-  {
-    "identity": {
-      "id": 203741,
-      "code": "AGL-00206",
-      "name": "From AG! with Love ご当地ステッカー",
-      "productUrl": "https://asobisystem.shop/products/AGL-00206"
-    },
-    "material": "素材: アートタック紙 / 表面加工 PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00206",
-    "checkedAt": "2026-10-31T09:16:17Z",
-    "descriptionSha256": "a337520a6711a313917b79521e6caeb908110acdcbecb1d3f6ed7cc2198f7d87",
-    "responseSha256": "cd401e008e5582238ae0a128beb92ed2ad7a2fc8eaf72b0292742b38203923b3"
-  },
-  {
-    "identity": {
-      "id": 203740,
-      "code": "AGL-00207",
-      "name": "クリアファイル / From AG! with Love",
-      "productUrl": "https://asobisystem.shop/products/AGL-00207"
-    },
-    "material": "素材: PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00207",
-    "checkedAt": "2026-10-31T09:16:16Z",
-    "descriptionSha256": "e4434b396ffaca40abf0cd78bf1139e048fb84c17f0d4f8cc7b8271fa40feba6",
-    "responseSha256": "7c42afceb8d3fe2437afa75aba173a4ec43b0cd2923b847db230e0d452c32f54"
   },
   {
     "identity": {
@@ -1820,20 +2590,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 203739,
-      "code": "AGL-00208",
-      "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthbay Item～",
-      "productUrl": "https://asobisystem.shop/products/AGL-00208"
-    },
-    "material": "素材: 本体リネン、糸ポリエステル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00208",
-    "checkedAt": "2026-10-30T14:51:21Z",
-    "descriptionSha256": "d6e3ffef4d3019921fe33fd871b69fd7ac1f8aa24b67cbd74f900bd9356a09ba",
-    "responseSha256": "de332e5fa5b1a0989a1447caedec20de9f7c4c0e96cd5815cf006fe7a77c60a4"
-  },
-  {
-    "identity": {
       "id": 203738,
       "code": "AGL-00209",
       "name": "【青春部限定】Onaka Yummyミトン～RIN Birthbay Item～",
@@ -1845,6 +2601,20 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-30T14:51:22Z",
     "descriptionSha256": "620f1add06f8ca931c8b20011a357b50dc30dba8343a54455fda6b0072d6748a",
     "responseSha256": "44025105523654c8e0d8bfe73e8428f0fb26c998d52d3edfe14bb3fea5edf883"
+  },
+  {
+    "identity": {
+      "id": 203739,
+      "code": "AGL-00208",
+      "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthbay Item～",
+      "productUrl": "https://asobisystem.shop/products/AGL-00208"
+    },
+    "material": "素材: 本体リネン、糸ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/AGL-00208",
+    "checkedAt": "2026-10-30T14:51:21Z",
+    "descriptionSha256": "d6e3ffef4d3019921fe33fd871b69fd7ac1f8aa24b67cbd74f900bd9356a09ba",
+    "responseSha256": "de332e5fa5b1a0989a1447caedec20de9f7c4c0e96cd5815cf006fe7a77c60a4"
   },
   {
     "identity": {
@@ -2718,20 +3488,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 160494,
-      "code": "AGL-00106",
-      "name": "光るリコーダー",
-      "productUrl": "https://asobisystem.shop/products/AGL-00106"
-    },
-    "material": "素材: ABS樹脂、ポリカーボネート / 材ポリエステル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00106",
-    "checkedAt": "2026-10-30T14:51:58Z",
-    "descriptionSha256": "5e647c42b6dfae2e53aeee413b1a3bec1a4a28c4f987d5e14a546d2d54544418",
-    "responseSha256": "0d7fca272b8f3ff0b8cf4c3cd797d412fab31beef963132613b920b931d2ddfd"
-  },
-  {
-    "identity": {
       "id": 167501,
       "code": "AGL-00108",
       "name": "【青春部限定】部活動タオル〜青春の四ヶ条〜",
@@ -2760,20 +3516,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 178370,
-      "code": "AGL-00162",
-      "name": "青丸AG!ナップサックぅ",
-      "productUrl": "https://asobisystem.shop/products/AGL-00162"
-    },
-    "material": "素材: 綿",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00162",
-    "checkedAt": "2026-10-31T09:18:36Z",
-    "descriptionSha256": "bc70447b86a292f39f90f05141d30c27d54e53fb7f8fe420259ebadcc2758625",
-    "responseSha256": "14984c2bcaa9523f90c0b5e697a586200c75413ba733a5800b3f6c644190868b"
-  },
-  {
-    "identity": {
       "id": 173540,
       "code": "AGL-00127",
       "name": "リーダーズランダムグッズ6(全13種)",
@@ -2785,62 +3527,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-30T14:51:59Z",
     "descriptionSha256": "5825d46ec41115590c4a3fac3b735101239b83458e610a9cdee89551d3d83424",
     "responseSha256": "9049a500b5bff7e4b7d3716feeff4b8eddb45aebcf9dc7c445651e967c3e71f1"
-  },
-  {
-    "identity": {
-      "id": 173544,
-      "code": "AGL-00123",
-      "name": "MIZYU顔髪バンド",
-      "productUrl": "https://asobisystem.shop/products/AGL-00123"
-    },
-    "material": "素材: ポリエステル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00123",
-    "checkedAt": "2026-10-31T09:18:30Z",
-    "descriptionSha256": "924f30fe2c3c7ccd13887c0378e9aa37fc4e4a80031da1b56e5c86ee420dc8f9",
-    "responseSha256": "2735a3b5b4c99267470a3df117057c1eec28d7f445fdffc85c556c93274f2fab"
-  },
-  {
-    "identity": {
-      "id": 173543,
-      "code": "AGL-00124",
-      "name": "RIN髪メジャー",
-      "productUrl": "https://asobisystem.shop/products/AGL-00124"
-    },
-    "material": "素材: PU合皮",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00124",
-    "checkedAt": "2026-10-30T14:52:00Z",
-    "descriptionSha256": "474d9914c8cda9161b6e35996cb40354c7e6e9f28ab1825f7be1eefb3d25c9b2",
-    "responseSha256": "c2240a7c5f9a27545897d6c6f2c09123b7f66206abe8e8c6e4361ccfe5b2ba9a"
-  },
-  {
-    "identity": {
-      "id": 173542,
-      "code": "AGL-00125",
-      "name": "SUZUKA顔ミニ財布",
-      "productUrl": "https://asobisystem.shop/products/AGL-00125"
-    },
-    "material": "素材: 合皮/ポリエステル/鉄",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00125",
-    "checkedAt": "2026-10-30T14:52:01Z",
-    "descriptionSha256": "232ee0894d7cc83531cfde7cb95ef0e441a63cb657752e0baf3f479245defca3",
-    "responseSha256": "baa81884e7c90c302b29c608eef6a64376ea2ae5aa5469c02c001ff596f895ce"
-  },
-  {
-    "identity": {
-      "id": 173541,
-      "code": "AGL-00126",
-      "name": "KANON髪テープ台",
-      "productUrl": "https://asobisystem.shop/products/AGL-00126"
-    },
-    "material": "素材: 紙\n素材: アクリル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00126",
-    "checkedAt": "2026-10-30T14:52:02Z",
-    "descriptionSha256": "5ab14781984e6a7f7c474af04cdcf6edd9701dc706312a434d6b984c7b7158e6",
-    "responseSha256": "855d5a6275e5f82b4504cf2b37856e16d4d2dddd4538e27b7bfc5b1226110575"
   },
   {
     "identity": {
@@ -3376,62 +4062,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:10:54Z",
     "descriptionSha256": "d0c0d037ecc5cd8ac1101abe7e9e14ef740eacc7ad2a185c7d239608f6e3f9b5",
     "responseSha256": "523965a63f22e3f1008b1c31d756e54e4a160f0eac915f2f866846d6253b4f14"
-  },
-  {
-    "identity": {
-      "id": 178372,
-      "code": "AGL-00160",
-      "name": "新しい学校のスウェットぅ 上",
-      "productUrl": "https://asobisystem.shop/products/AGL-00160"
-    },
-    "material": "素材: 本体 綿100% / リブ 綿95%、ポリウレタン5%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00160",
-    "checkedAt": "2026-10-31T09:10:53Z",
-    "descriptionSha256": "ee16263ee4328a53f39254fabdea0a8986cf0b7602242624b2cdf6d2deae2a5e",
-    "responseSha256": "0f485209d8a8b354b0c1656eb0bef06b822b1c98178e3d74f5b79c03b42efaa7"
-  },
-  {
-    "identity": {
-      "id": 178371,
-      "code": "AGL-00161",
-      "name": "新しい学校のスウェットぅ 下",
-      "productUrl": "https://asobisystem.shop/products/AGL-00161"
-    },
-    "material": "素材: 本体 綿100% / リブ 綿95%、ポリウレタン5%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00161",
-    "checkedAt": "2026-10-31T09:10:53Z",
-    "descriptionSha256": "d5e6fc9abdccb043df0f1f05df0ab771b10a90d63f806f571163406a51e42404",
-    "responseSha256": "00bd057f0f5099489504fdc77cd464fcfca9c6f6cfab5e5cc3fb519c9c3e9158"
-  },
-  {
-    "identity": {
-      "id": 178369,
-      "code": "AGL-00163",
-      "name": "AG!マフラ〜",
-      "productUrl": "https://asobisystem.shop/products/AGL-00163"
-    },
-    "material": "素材: アクリル90%・ポリウレタン10%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00163",
-    "checkedAt": "2026-10-30T14:52:50Z",
-    "descriptionSha256": "38341a8a0f0ad09ff19ce7ef4ce7152d6190fd4e19fd215267ae419c1e458a3d",
-    "responseSha256": "dcf632cc6d0e589979cffba31f76a26f2e4218db7b9af82f35fc047883deddd5"
-  },
-  {
-    "identity": {
-      "id": 178368,
-      "code": "AGL-00164",
-      "name": "AG!ニット帽",
-      "productUrl": "https://asobisystem.shop/products/AGL-00164"
-    },
-    "material": "素材: アクリル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00164",
-    "checkedAt": "2026-10-31T09:18:35Z",
-    "descriptionSha256": "85a5abfbdb6fe2794bc3323d494de3b5d1a71295888782497fb379c7f0876389",
-    "responseSha256": "3c0785d6c4613a934efb5ba487cebaf8c80eacccddbe6e7c7593431f5dacb0ab"
   },
   {
     "identity": {
@@ -6276,20 +6906,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:08:50Z",
     "descriptionSha256": "a37da02fd1c8e314f5177b7f95c3c68915df16d00fa80f3a05f1621ec385bd6e",
     "responseSha256": "3086c6f394aa30e015af053b777130cb5b6d41702b517a60cc9ba70860ac2c5f"
-  },
-  {
-    "identity": {
-      "id": 173552,
-      "code": "AGL-00117",
-      "name": "セーラーなタオル",
-      "productUrl": "https://asobisystem.shop/products/AGL-00117"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/AGL-00117",
-    "checkedAt": "2026-10-31T09:17:03Z",
-    "descriptionSha256": "0084a9ea052d2d7d23cbd1a8a8ec6ee3ee93130b6884a59af2977a4d5f92185e",
-    "responseSha256": "c37db105b38f158ca495b1d6a1a56cdfd0058dddca787edc33981d4b5fc6fee4"
   },
   {
     "identity": {

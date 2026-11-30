@@ -9,6 +9,23 @@ const product = (id, name, image = 'uniform.jpg', extras = {}) => ({
   ...extras,
 });
 
+test('the official product path identifies the correct variant of a shared name', () => {
+  const name = 'FRUITS ZIPPER OFFICIAL FAN LIGHT';
+  const variants = ['FZ-00186', 'FZ-00186V', 'FZ-00186-asobiexpo'].map(code => product(code, name, code + '.jpg'));
+  const source = 'https://www.asobisystem.shop/products/FZ-00186V/?lang=en#gallery';
+  const matches = findMatches({name, productUrl: source}, variants);
+  assert.deepEqual(matches.filter(m => m.exact).map(m => m.product.id), ['FZ-00186V']);
+  assert.equal(matches[0].reason, '공식 상품 URL 일치');
+  for (const conflicting of [
+    {name, productUrl: source, imageUrl: variants[0].imageUrl},
+    {name, productUrl: 'https://asobisystem.shop/products/FZ-NEW', imageUrl: variants[0].imageUrl},
+    {name: 'Different Catalog Item', productUrl: source},
+  ]) {
+    assert.ok(findMatches(conflicting, [...variants, product('other', 'Different Catalog Item')]).every(m => !m.exact));
+  }
+  assert.ok(findMatches({name, productUrl:'https://example.test/products/FZ-00186V'}, variants).every(m => !m.exact));
+});
+
 test('unique image path match ignores allowed host and resizing query', () => {
   const products = [product('1', 'ユニフォーム'), product('2', 'チャーム', 'charm.jpg')];
   const result = findMatches({name: 'OSHI API UNIFORM', imageUrl: 'https://asobisystem.shop/images/asobisystem/uniform.jpg?width=120&height=120'}, products);

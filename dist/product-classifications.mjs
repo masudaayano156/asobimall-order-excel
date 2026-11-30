@@ -16777,5 +16777,6829 @@ export const PRODUCT_DETAIL_CLASSIFICATIONS = [
       "descriptionSha256": "1c069677fabb9da8be9efdc6846b4c99789770e44edce9dd4db524abf62e950a",
       "responseSha256": "0302632469671760c9a75990913970bc3a01cd7b0318a56ca0fb9f87f999684f"
     }
+  },
+  {
+    "inventoryPosition": 387,
+    "identity": {
+      "code": "TI-0122",
+      "id": 206948,
+      "name": "Toi Toi Toi メンバー アクリルスタンド 第１４弾（ウルフ衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/TI-0122"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/TI-0122",
+      "checkedAt": "2026-11-30T15:40:14Z",
+      "descriptionSha256": "b2c58f1e4184df98b5eb2bbbfd61e452dff489e0b88882411c2bf4e8f99fc39e",
+      "responseSha256": "417f22074ce5a7d823f9c5ab96aca8a546d98e442c0d0f7a11bda055e0cce3fc",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: Toi Toi Toi メンバー アクリルスタンド 第１４弾（ウルフ衣装ver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 388,
+    "identity": {
+      "code": "TI-0121",
+      "id": 206949,
+      "name": "Toi Toi Toi 集合アクリルスタンド 第１４弾（ウルフ衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/TI-0121"
+    },
+    "status": "mapped",
+    "kind": "display_stand_material_unconfirmed",
+    "label": "단체 장식 스탠드",
+    "reason": "공식 설명과 카테고리에는 아크릴 스탠드로, 소재란에는 트레이딩 카드로 기재되어 있습니다. 장식 용도를 기준으로 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "소재란과 설명 표기가 달라 실제 소재를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/TI-0121",
+      "checkedAt": "2026-11-30T15:40:15Z",
+      "descriptionSha256": "2b7388570e975770f2fc4ef20dcb3f1000f59b06a838768048a29dd5fb9f63a5",
+      "responseSha256": "a0b5c310c67bd6c1b16d7c067a0c6af268d1384e0d440f94713493ad09a92265",
+      "material": "",
+      "facts": [
+        "공식 설명과 카테고리에는 아크릴 스탠드로, 소재란에는 트레이딩 카드로 기재되어 있습니다. 장식 용도를 기준으로 제안합니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 389,
+    "identity": {
+      "code": "TI-0120",
+      "id": 206950,
+      "name": "Toi Toi Toi ランダムトレカ ウルフ衣装ver.",
+      "productUrl": "https://asobisystem.shop/products/TI-0120"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/TI-0120",
+      "checkedAt": "2026-11-30T15:40:16Z",
+      "descriptionSha256": "01c8f770acd6248ff503861892644454c9c8430f6e478db913bbe693736c4d73",
+      "responseSha256": "80cd87399b547ac2bf85c9a679b0c18c08bb3d5194627ea8172f2b4f817e0838",
+      "material": "",
+      "facts": [
+        "공식 상품명: Toi Toi Toi ランダムトレカ ウルフ衣装ver."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 390,
+    "identity": {
+      "code": "ASB-FM0028",
+      "id": 207443,
+      "name": "fav meメンバー別アクリルスタンド(ハロウィン衣装)",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0021"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/ASB-FM0021",
+      "checkedAt": "2026-11-30T15:40:17Z",
+      "descriptionSha256": "a77252736cb94a3adf1102824c8f6f48822eb2ba0904880e31b582ee0093371f",
+      "responseSha256": "2a537c4ef2b9fc9ecdd376fbd1121ecb7dccc9f7d3bbd02e782475fae3c309fa",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: fav meメンバー別アクリルスタンド(ハロウィン衣装)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 391,
+    "identity": {
+      "code": "ASB-FM0027",
+      "id": 207444,
+      "name": "ふぁぼでびる缶バッジ2026(7種ランダム)",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0027"
+    },
+    "status": "mapped",
+    "kind": "badge",
+    "label": "배지·핀버튼",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 배지·핀버튼 품목을 제안합니다.",
+    "jimpass": {
+      "code": "258",
+      "label": "기타 악세사리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "금속·플라스틱 등 소재와 실제 용도에 맞는 악세서리 분류를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/ASB-FM0027",
+      "checkedAt": "2026-11-30T15:40:18Z",
+      "descriptionSha256": "97708b3629df6434bf02414d068d2c378f13913fe789b24c43ddec3e380368e6",
+      "responseSha256": "1093207dab36a2af3609386324e40f255ece7d3ec3f418c574b19b3eb6de371b",
+      "material": "",
+      "facts": [
+        "공식 상품명: ふぁぼでびる缶バッジ2026(7種ランダム)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 392,
+    "identity": {
+      "code": "TI-0123",
+      "id": 207468,
+      "name": "Toi Toi Toi ランダム缶バッジ ウルフ衣装ver.",
+      "productUrl": "https://asobisystem.shop/products/TI-0123"
+    },
+    "status": "mapped",
+    "kind": "badge",
+    "label": "배지·핀버튼",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 배지·핀버튼 품목을 제안합니다.",
+    "jimpass": {
+      "code": "258",
+      "label": "기타 악세사리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "금속·플라스틱 등 소재와 실제 용도에 맞는 악세서리 분류를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/TI-0123",
+      "checkedAt": "2026-11-30T15:40:19Z",
+      "descriptionSha256": "8f48ce78de65c23493f2e584aba1722d87e69c512e676064142da0901d974d50",
+      "responseSha256": "991c68eb3b3f004dc9737b9ffbe8610b3107e637b36a44afa59270d1b3f4646a",
+      "material": "",
+      "facts": [
+        "공식 상품명: Toi Toi Toi ランダム缶バッジ ウルフ衣装ver."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 393,
+    "identity": {
+      "code": "KKM-00060",
+      "id": 207810,
+      "name": "ステッカー「PHASE IN」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00060"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00060",
+      "checkedAt": "2026-11-30T15:40:20Z",
+      "descriptionSha256": "0dd6827262916f5e2a3d43719ae8e110a09fe6fa3850079c2be0a08337926341",
+      "responseSha256": "8987271f12bef99ac418bdeafab2d4a52ff3851caf97acfd3f0bbb6f6bc0a6d5",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「PHASE IN」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 394,
+    "identity": {
+      "code": "KKM-00061",
+      "id": 207811,
+      "name": "ステッカー「きゅんポイント」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00061"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00061",
+      "checkedAt": "2026-11-30T15:40:21Z",
+      "descriptionSha256": "0dd6827262916f5e2a3d43719ae8e110a09fe6fa3850079c2be0a08337926341",
+      "responseSha256": "735db17c7f616b2f396ca4339e257d8bccb209aceaf4e1b3bf871a7a14049bd1",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「きゅんポイント」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 395,
+    "identity": {
+      "code": "KKM-00062",
+      "id": 207812,
+      "name": "ポストカード「cloudy」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00062"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00062",
+      "checkedAt": "2026-11-30T15:40:22Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "72729c074ae870f132d5cacb9dc65094b72bae3297a060d60b6a8a912d08ad62",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「cloudy」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 396,
+    "identity": {
+      "code": "KKM-00063",
+      "id": 207813,
+      "name": "ポストカード「blur」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00063"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00063",
+      "checkedAt": "2026-11-30T15:40:23Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "47a3da41694cc00cc8e9ad3e804d9c4d3355c236888d1837eea3b30893ea504f",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「blur」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 397,
+    "identity": {
+      "code": "KKM-00064",
+      "id": 207814,
+      "name": "ポストカード「shy」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00064"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00064",
+      "checkedAt": "2026-11-30T15:40:24Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "dc80850e9009c118bcea50bf08b2270a12d1ba32fe59f58c2729989a14ad2f11",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「shy」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 398,
+    "identity": {
+      "code": "KKM-00065",
+      "id": 207815,
+      "name": "ポストカード「kangaechu」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00065"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00065",
+      "checkedAt": "2026-11-30T15:40:25Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "76faf30dfed57845b8f9df00d2c79c70bad42559bc7a362220a62876c961f80a",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「kangaechu」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 399,
+    "identity": {
+      "code": "KKM-00066",
+      "id": 207816,
+      "name": "ポストカード「even」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00066"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00066",
+      "checkedAt": "2026-11-30T15:40:26Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "5825a4e17186cf2da3ab8a6e3925e6225c9b271620c5040113bc18c80eb8ee37",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「even」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 400,
+    "identity": {
+      "code": "KKM-00067",
+      "id": 207817,
+      "name": "ポストカード「mine」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00067"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00067",
+      "checkedAt": "2026-11-30T15:40:27Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "7a6cceef602c807761f25ee1bed86593d95beaf0e9adc8cc9a716b6df477b2e4",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「mine」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 401,
+    "identity": {
+      "code": "KKM-00068",
+      "id": 207818,
+      "name": "ポストカード「PHASE IN」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00068"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00068",
+      "checkedAt": "2026-11-30T15:40:29Z",
+      "descriptionSha256": "80c19b02987f770550d0a483aab572448cc2ef675a95b3278e2967a309fa90d9",
+      "responseSha256": "a4e8ed2e91fe1590ecb7f9770e4a406018254e2910403a9e132789134bc01100",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「PHASE IN」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 402,
+    "identity": {
+      "code": "KKM-00069",
+      "id": 207819,
+      "name": "ポストカード「きゅんポイント」",
+      "productUrl": "https://asobisystem.shop/products/KKM-00069"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KKM-00069",
+      "checkedAt": "2026-11-30T15:40:30Z",
+      "descriptionSha256": "80c19b02987f770550d0a483aab572448cc2ef675a95b3278e2967a309fa90d9",
+      "responseSha256": "81d59a0c3a6483175d45e45fb0ffcb34123706fae4cde06ea1de76bfbbfe1b5e",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「きゅんポイント」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 403,
+    "identity": {
+      "code": "TI-0124",
+      "id": 208152,
+      "name": "Toi Toi Toi ステッカー",
+      "productUrl": "https://asobisystem.shop/products/TI-0124"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/TI-0124",
+      "checkedAt": "2026-11-30T15:40:31Z",
+      "descriptionSha256": "1ed8c104f10b2af6e14349d5ac9065b33f0b8468d3ddffaf8d5bea36a9000d9e",
+      "responseSha256": "bcbac6e8526625fc76b73665239476091db63eefb4162957eabdeb99f1a0427b",
+      "material": "",
+      "facts": [
+        "공식 상품명: Toi Toi Toi ステッカー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 404,
+    "identity": {
+      "code": "FZ-00714",
+      "id": 208290,
+      "name": "【事後通販】鎮西寿々歌生誕祭2026 生誕衣装トレカ(ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00714"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00714",
+      "checkedAt": "2026-11-30T15:40:32Z",
+      "descriptionSha256": "2752e52985accf667a7cf69c56ea1d7e652494be0dc43758786dff3a5ae843b0",
+      "responseSha256": "4555156f47c0c1ef60a5b0ce74c239d4fc9534d7429877de907397199a457ff9",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 【事後通販】鎮西寿々歌生誕祭2026 生誕衣装トレカ(ランダム5種)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 405,
+    "identity": {
+      "code": "FZ-00713",
+      "id": 208292,
+      "name": "【事後通販】鎮西寿々歌生誕祭2026 生誕衣装アクスタ",
+      "productUrl": "https://asobisystem.shop/products/FZ-00713"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00713",
+      "checkedAt": "2026-11-30T15:40:33Z",
+      "descriptionSha256": "c21802cf298836d11af79ec6a1387b713f67d03713031b4ebf775651d757f06f",
+      "responseSha256": "477004e3b506fb0b93c1301a18612f5ebbca7cb5a9b0deb1d41060b2cb08c2a6",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 【事後通販】鎮西寿々歌生誕祭2026 生誕衣装アクスタ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 406,
+    "identity": {
+      "code": "FZ-00712",
+      "id": 208293,
+      "name": "鎮西寿々歌生誕祭2026 おすずがまもる",
+      "productUrl": "https://asobisystem.shop/products/FZ-00712"
+    },
+    "status": "mapped",
+    "kind": "amulet_charm",
+    "label": "끈 달린 부적 모양 장식",
+    "reason": "공식 상품 사진에서 끈과 매듭이 달린 부적 모양 장식의 앞·뒷면을 확인했습니다.",
+    "jimpass": {
+      "code": "258",
+      "label": "기타 악세사리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "본체 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00712",
+      "checkedAt": "2026-11-30T15:40:34Z",
+      "descriptionSha256": "1e5a40ef721d8f7a9cc1005b9c8058a26c79a58aacc9ba0ed4e2d40c976c1d9e",
+      "responseSha256": "11ba79072690624a7310da4a24c7c0a491bacc7313dd7abc81c814b4d8a4af7c",
+      "material": "",
+      "facts": [
+        "공식 상품 사진에서 끈과 매듭이 달린 부적 모양 장식의 앞·뒷면을 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ],
+      "imageUrl": "https://images.groobee.com/images/asobisystem/8WpV7TZBXq36s04zjX6NIyQofWAdo8MVL6d8OLY0.jpg",
+      "imageSha256": "7687088a61463badacc67a25161d2d03e17e107063aeb41ce6c9b7b01ca6a59b"
+    }
+  },
+  {
+    "inventoryPosition": 407,
+    "identity": {
+      "code": "FZ-00711",
+      "id": 208294,
+      "name": "鎮西寿々歌生誕祭2026 おすずとおつかれさま☆(ビールジョッキ)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00711"
+    },
+    "status": "mapped",
+    "kind": "glass_mug",
+    "label": "유리 맥주잔",
+    "reason": "공식 상세에 500 cc 용량의 유리 맥주잔으로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "180",
+      "label": "그릇/식기/컵(도자기,유리제품)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+    },
+    "general": {
+      "code": "130",
+      "label": "[목록통관] 식기/주방용품 (유리)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A132:C132"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "유리 세부 종류와 가공 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00711",
+      "checkedAt": "2026-11-30T15:40:35Z",
+      "descriptionSha256": "6b3407a0fa3c8326d728ae10eb1a1d7ce5856656e4164132c4a044e764134bde",
+      "responseSha256": "cddb34e08859bd7396cdeaa3e06347c10f333f77c9d0ea7fa930f976036716f2",
+      "material": "素材: ガラス",
+      "facts": [
+        "공식 상세에 500 cc 용량의 유리 맥주잔으로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 408,
+    "identity": {
+      "code": "FZ-00710",
+      "id": 208295,
+      "name": "鎮西寿々歌生誕祭2026 ん～ふ～ご飯に連れてっておすずのアクスタ",
+      "productUrl": "https://asobisystem.shop/products/FZ-00710"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00710",
+      "checkedAt": "2026-11-30T15:40:36Z",
+      "descriptionSha256": "1d42b01fd1dc011747b48b297c272168cffa81fb52f0c731a62754518529146f",
+      "responseSha256": "04b1571dd0ed7a35d5125770747eb9279c08602ce150995f188e97e164b53996",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 ん～ふ～ご飯に連れてっておすずのアクスタ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 409,
+    "identity": {
+      "code": "FZ-00709",
+      "id": 208296,
+      "name": "鎮西寿々歌生誕祭2026 おすずの分身！(トレカ/ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00709"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00709",
+      "checkedAt": "2026-11-30T15:40:37Z",
+      "descriptionSha256": "93ef3f1a4c303f55b784f24a576c5673f100e0ee48218c76a891c9978d3cb944",
+      "responseSha256": "3512ce8faf1372d85c9aac1c73b85f6a7b4a0ecca3a5d1097ba5a8e3bd112a21",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 おすずの分身！(トレカ/ランダム5種)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 410,
+    "identity": {
+      "code": "FZ-00708",
+      "id": 208297,
+      "name": "鎮西寿々歌生誕祭2026 『ここにいますよ～』 ～すぺしゃるさんくす 宮崎夏次系さん～(めじるしチャーム/ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00708"
+    },
+    "status": "mapped",
+    "kind": "charm",
+    "label": "참·장식 스트랩",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 참·장식 스트랩 품목을 제안합니다.",
+    "jimpass": {
+      "code": "258",
+      "label": "기타 악세사리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "장식용 참의 연결 방식·소재를 확인해 주세요. 열쇠고리이면 짐패스 키링 240번이 더 적합할 수 있습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00708",
+      "checkedAt": "2026-11-30T15:40:38Z",
+      "descriptionSha256": "c6fd9d70daade8835ce942a8afab502b5f800a5df1c7092fd575711203d084d5",
+      "responseSha256": "5b26ea769fb18a66c69041c3a5f4aa90d8a36edb8adbb8760b4c5a9554da9d5b",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 『ここにいますよ～』 ～すぺしゃるさんくす 宮崎夏次系さん～(めじるしチャーム/ランダム5種)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 411,
+    "identity": {
+      "code": "FZ-00707",
+      "id": 208298,
+      "name": "鎮西寿々歌生誕祭2026 いつもおすずと一緒やで ～すぺしゃるさんくす 宮崎夏次系さん～(ステッカー5枚セット)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00707"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00707",
+      "checkedAt": "2026-11-30T15:40:39Z",
+      "descriptionSha256": "498076488c94c5cfdbe35a1db80c46c522509e7799afd7e7df93f4d9984016a6",
+      "responseSha256": "c06089850eae4b6f62f0acf9632f4ebc3980daf4a02084e76327a749853bce24",
+      "material": "",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 いつもおすずと一緒やで ～すぺしゃるさんくす 宮崎夏次系さん～(ステッカー5枚セット)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 412,
+    "identity": {
+      "code": "FZ-00706",
+      "id": 208300,
+      "name": "鎮西寿々歌生誕祭2026 シンプルにセットアップ下",
+      "productUrl": "https://asobisystem.shop/products/FZ-00706"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "셋업 하의",
+    "reason": "공식 상품명의 셋업 하의 표기와 상세의 허리·엉덩이·밑위 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 조성과 편직·직조 방식은 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00706",
+      "checkedAt": "2026-11-30T15:40:40Z",
+      "descriptionSha256": "1edee7a15e8e5df01b6cb9428b07d3c6a86c3398ebd72f53fb47d96992e01351",
+      "responseSha256": "40ecb0b376ccb5d596a4175fea9370b1ed54a8f1779ef0bc889e8d1e6f7107ba",
+      "material": "",
+      "facts": [
+        "공식 상품명의 셋업 하의 표기와 상세의 허리·엉덩이·밑위 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アパレル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 413,
+    "identity": {
+      "code": "FZ-00705",
+      "id": 208303,
+      "name": "鎮西寿々歌生誕祭2026 シンプルにセットアップ上",
+      "productUrl": "https://asobisystem.shop/products/FZ-00705"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "셋업 상의",
+    "reason": "공식 상품명의 셋업 상의 표기와 상세의 어깨너비·소매길이 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 조성과 편직·직조 방식은 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00705",
+      "checkedAt": "2026-11-30T15:40:41Z",
+      "descriptionSha256": "d2a5f4a99d00056279fc2f72ef0726e62ed7f05fc97016a06cf7221bdec91961",
+      "responseSha256": "7c53ef9071cbe35697667f503179a56b3165da0bbcfeff36b5e942c5c84304dc",
+      "material": "",
+      "facts": [
+        "공식 상품명의 셋업 상의 표기와 상세의 어깨너비·소매길이 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アパレル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 414,
+    "identity": {
+      "code": "FZ-00704",
+      "id": 208304,
+      "name": "鎮西寿々歌生誕祭2026 おすずんち来るとき履いてきてな～(靴下)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00704"
+    },
+    "status": "mapped",
+    "kind": "socks",
+    "label": "양말",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 양말 품목을 제안합니다.",
+    "jimpass": {
+      "code": "12",
+      "label": "손수건/양말류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "063",
+      "label": "[목록통관] 양말",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A65:C65"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00704",
+      "checkedAt": "2026-11-30T15:40:42Z",
+      "descriptionSha256": "96ab16b61748711a69556eb97701c928a9981be87bffa407d7218da07397e726",
+      "responseSha256": "ec0ba4440b1fe9f93e0ea75060c0ef7454dff3a7b7f528717a17dd21cf2fa045",
+      "material": "素材: 綿",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 おすずんち来るとき履いてきてな～(靴下)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アパレル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 415,
+    "identity": {
+      "code": "FZ-00703",
+      "id": 208305,
+      "name": "鎮西寿々歌生誕祭2026 おすずと繋がるブラックホール(ナップサック)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00703"
+    },
+    "status": "mapped",
+    "kind": "backpack",
+    "label": "배낭",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 배낭 품목을 제안합니다.",
+    "jimpass": {
+      "code": "23",
+      "label": "배낭",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "060",
+      "label": "[목록통관] 배낭",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A62:C62"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "가죽 배낭이면 짐패스 24번입니다. 소재를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00703",
+      "checkedAt": "2026-11-30T15:40:43Z",
+      "descriptionSha256": "543e07a4679634e2ece693b2c063bc78f21779e2ca9c3efff220e938eea3f3ed",
+      "responseSha256": "b9119f43fd3772a0c3a04802b44f0b21f3bade7d7fa5d757c2ece1fb468b29e9",
+      "material": "素材: ポリエステル",
+      "facts": [
+        "공식 상품명: 鎮西寿々歌生誕祭2026 おすずと繋がるブラックホール(ナップサック)"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 416,
+    "identity": {
+      "code": "KLM-0064",
+      "id": 208368,
+      "name": "KAWAII LAB. MATESランダムチェキ ※ランダムサイン入り",
+      "productUrl": "https://asobisystem.shop/products/KLM-0064"
+    },
+    "status": "mapped",
+    "kind": "photo",
+    "label": "사진·체키·브로마이드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 사진·체키·브로마이드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "종이에 인쇄된 사진 기준 제안입니다. General의 사진 전용 항목은 없으므로 최종 품목을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KLM-0064",
+      "checkedAt": "2026-11-30T15:40:44Z",
+      "descriptionSha256": "326ddd58fcacdd329798fd05ab9c9b091f9ffa925e7d51072be1ea2be2e82707",
+      "responseSha256": "57cc13660c97444c2afe0fa8f930cc6372282812c04212999b6203a48805bc0a",
+      "material": "",
+      "facts": [
+        "공식 상품명: KAWAII LAB. MATESランダムチェキ ※ランダムサイン入り"
+      ],
+      "sourceCategories": [
+        {
+          "name": "チェキ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 417,
+    "identity": {
+      "code": "KLM-0062",
+      "id": 208387,
+      "name": "KAWAII LAB. MATESメンバー別アクスタ -SUMMERリボン Tシャツ衣装 -edition-",
+      "productUrl": "https://asobisystem.shop/products/KLM-0062"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KLM-0062",
+      "checkedAt": "2026-11-30T15:40:45Z",
+      "descriptionSha256": "b0df14c5f32777dd4e38a812be2022456a4f563c84ff92755dc92b6eb03e88b3",
+      "responseSha256": "5019de56040239f7014c26f07fd2013343cf2348a2b641970f270de27b1621a8",
+      "material": "",
+      "facts": [
+        "공식 상품명: KAWAII LAB. MATESメンバー別アクスタ -SUMMERリボン Tシャツ衣装 -edition-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクスタ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 418,
+    "identity": {
+      "code": "HC-079",
+      "id": 208414,
+      "name": "モーテルキー「此花みみみ」",
+      "productUrl": "https://asobisystem.shop/products/HC-079"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "모텔 열쇠 모양 키홀더",
+    "reason": "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "본체 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-079",
+      "checkedAt": "2026-11-30T15:40:46Z",
+      "descriptionSha256": "549495ea07e0ff6d14ba179fa211a43f7b8ebd011d77ad6fe824d7af52ca1c3f",
+      "responseSha256": "0fd48f65caa28f6e5ab1a81a6cc6028029cf3a5660f75f1e1bba1e0f5fc2a336",
+      "material": "",
+      "facts": [
+        "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 419,
+    "identity": {
+      "code": "HC-078",
+      "id": 208415,
+      "name": "モーテルキー「浪速まおまお」",
+      "productUrl": "https://asobisystem.shop/products/HC-078"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "모텔 열쇠 모양 키홀더",
+    "reason": "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "본체 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-078",
+      "checkedAt": "2026-11-30T15:40:47Z",
+      "descriptionSha256": "549495ea07e0ff6d14ba179fa211a43f7b8ebd011d77ad6fe824d7af52ca1c3f",
+      "responseSha256": "023d298222136a216e3c25f81167baf06d796368e1d2c48718ff498a1137683a",
+      "material": "",
+      "facts": [
+        "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 420,
+    "identity": {
+      "code": "HC-077",
+      "id": 208416,
+      "name": "モーテルキー「住之江くんくん」",
+      "productUrl": "https://asobisystem.shop/products/HC-077"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "모텔 열쇠 모양 키홀더",
+    "reason": "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "본체 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-077",
+      "checkedAt": "2026-11-30T15:40:49Z",
+      "descriptionSha256": "549495ea07e0ff6d14ba179fa211a43f7b8ebd011d77ad6fe824d7af52ca1c3f",
+      "responseSha256": "a076329620be7970b47e13f6669762153135abce06b589cc53c1cd9c4cbf714f",
+      "material": "",
+      "facts": [
+        "공식 상세의 키홀더 카테고리와 약 90 mm 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 421,
+    "identity": {
+      "code": "HC-076",
+      "id": 208417,
+      "name": "ポストカード用アクリルフレーム「お札で守るよフレーム」",
+      "productUrl": "https://asobisystem.shop/products/HC-076"
+    },
+    "status": "mapped",
+    "kind": "acrylic_photo_frame",
+    "label": "아크릴 엽서 액자",
+    "reason": "공식 상세에 엽서나 사진을 넣어 장식하는 167 × 167 mm 아크릴 액자로 기재되어 있습니다. 엽서는 별매입니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-076",
+      "checkedAt": "2026-11-30T15:40:49Z",
+      "descriptionSha256": "7b8b85730a958c76688de1c302285eaa12a366dcce4530aec6cccaf17599b18f",
+      "responseSha256": "0be38961233e5658557569976aac757dffcc7916583285241af24a510801f50c",
+      "material": "",
+      "facts": [
+        "공식 상세에 엽서나 사진을 넣어 장식하는 167 × 167 mm 아크릴 액자로 기재되어 있습니다. 엽서는 별매입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 422,
+    "identity": {
+      "code": "HC-075",
+      "id": 208418,
+      "name": "ポストカード用アクリルフレーム「たくさんくんくんフレーム」",
+      "productUrl": "https://asobisystem.shop/products/HC-075"
+    },
+    "status": "mapped",
+    "kind": "acrylic_photo_frame",
+    "label": "아크릴 엽서 액자",
+    "reason": "공식 상세에 엽서나 사진을 넣어 장식하는 167 × 167 mm 아크릴 액자로 기재되어 있습니다. 엽서는 별매입니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-075",
+      "checkedAt": "2026-11-30T15:40:51Z",
+      "descriptionSha256": "7b8b85730a958c76688de1c302285eaa12a366dcce4530aec6cccaf17599b18f",
+      "responseSha256": "de3f0e7fbfdcb5dd9b0e8ed8f7c8c3d7bdd0baabe924c363ee4f4a21dddfd7db",
+      "material": "",
+      "facts": [
+        "공식 상세에 엽서나 사진을 넣어 장식하는 167 × 167 mm 아크릴 액자로 기재되어 있습니다. 엽서는 별매입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 423,
+    "identity": {
+      "code": "HC-074",
+      "id": 208419,
+      "name": "ポストカード「免罪符」",
+      "productUrl": "https://asobisystem.shop/products/HC-074"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-074",
+      "checkedAt": "2026-11-30T15:40:52Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "4ebe21ade339332357d4436f1050d382be5a4d82c6ff6e79332c61a0b49a8cc7",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「免罪符」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 424,
+    "identity": {
+      "code": "HC-073",
+      "id": 208420,
+      "name": "ポストカード「無責任」",
+      "productUrl": "https://asobisystem.shop/products/HC-073"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-073",
+      "checkedAt": "2026-11-30T15:40:53Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "d334c1ab7f3efcaad7ee95bf346332d93875c760db37df8fcbfc7e41718daa96",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「無責任」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 425,
+    "identity": {
+      "code": "HC-072",
+      "id": 208421,
+      "name": "ポストカード「別に全然傷ついてますけど！」",
+      "productUrl": "https://asobisystem.shop/products/HC-072"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-072",
+      "checkedAt": "2026-11-30T15:40:54Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "275f1aa852d76fb4ec91b354a649e20a3f00e2d3345d448dd1fc5f45650c1163",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「別に全然傷ついてますけど！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 426,
+    "identity": {
+      "code": "HC-071",
+      "id": 208422,
+      "name": "ポストカード「悲しむところなんか見せてやらない」",
+      "productUrl": "https://asobisystem.shop/products/HC-071"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-071",
+      "checkedAt": "2026-11-30T15:40:55Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "a4bb59cdd62c5da440de4c1471beb9b96e6d0c441e4becc46db5d03876ce6442",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「悲しむところなんか見せてやらない」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 427,
+    "identity": {
+      "code": "HC-070",
+      "id": 208423,
+      "name": "ポストカード「同じくらい返してほしかったの」",
+      "productUrl": "https://asobisystem.shop/products/HC-070"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-070",
+      "checkedAt": "2026-11-30T15:40:56Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "cc668163cfed1cce18ff1facdc9747769f39a02f17e22784339958f09c27a8f4",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「同じくらい返してほしかったの」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 428,
+    "identity": {
+      "code": "HC-069",
+      "id": 208424,
+      "name": "ポストカード「全て私の人生」",
+      "productUrl": "https://asobisystem.shop/products/HC-069"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-069",
+      "checkedAt": "2026-11-30T15:40:57Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "70c14942bda09b5669f917c56eb4c64abba9394bcead2474f9ddd845d38eb5ba",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「全て私の人生」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 429,
+    "identity": {
+      "code": "HC-068",
+      "id": 208425,
+      "name": "ポストカード「心」",
+      "productUrl": "https://asobisystem.shop/products/HC-068"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-068",
+      "checkedAt": "2026-11-30T15:40:58Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "40c75b3d67994c433017ec1462696a58f75566ef1716c2fffaf35567b6b2f233",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「心」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 430,
+    "identity": {
+      "code": "HC-067",
+      "id": 208426,
+      "name": "ポストカード「焦ったり嫉妬したり眠れなくなったりしなくてもいいって事…！？」",
+      "productUrl": "https://asobisystem.shop/products/HC-067"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-067",
+      "checkedAt": "2026-11-30T15:40:59Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "daea1623561ed8938e9cbbcaa3ee4f2458077b9ccc892ee926e3a687302d2335",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「焦ったり嫉妬したり眠れなくなったりしなくてもいいって事…！？」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 431,
+    "identity": {
+      "code": "HC-066",
+      "id": 208427,
+      "name": "ポストカード「瞬発力が欲しい。怒りの。」",
+      "productUrl": "https://asobisystem.shop/products/HC-066"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-066",
+      "checkedAt": "2026-11-30T15:41:00Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "7a96a63964a14e9d6500f920f5facd73fe3ff281f088d4e7172d7ec8af22aeb4",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「瞬発力が欲しい。怒りの。」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 432,
+    "identity": {
+      "code": "HC-065",
+      "id": 208428,
+      "name": "ポストカード「捨てろ！」",
+      "productUrl": "https://asobisystem.shop/products/HC-065"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-065",
+      "checkedAt": "2026-11-30T15:41:01Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "d892b49da318fe9008101ad9bbaf8fb8a5d112c36470900083b6bf78f183e1a8",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「捨てろ！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 433,
+    "identity": {
+      "code": "HC-064",
+      "id": 208429,
+      "name": "ポストカード「今日もがんばろ」",
+      "productUrl": "https://asobisystem.shop/products/HC-064"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-064",
+      "checkedAt": "2026-11-30T15:41:02Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "6d36c185762a7fd94f7dbe2ed82220809d76efd0efb660b87c494f98ed81ae89",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「今日もがんばろ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 434,
+    "identity": {
+      "code": "HC-063",
+      "id": 208430,
+      "name": "ポストカード「頑張らなくっちゃ！」",
+      "productUrl": "https://asobisystem.shop/products/HC-063"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-063",
+      "checkedAt": "2026-11-30T15:41:03Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "9884b2f36757365ceed9a04d5741aa33b34c770725d7bb94dde8cd17eb94f96f",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「頑張らなくっちゃ！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 435,
+    "identity": {
+      "code": "HC-062",
+      "id": 208431,
+      "name": "ポストカード「甘えてみたい！」",
+      "productUrl": "https://asobisystem.shop/products/HC-062"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-062",
+      "checkedAt": "2026-11-30T15:41:04Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "c07520618c1db2ae6e7973692011c8ed8cc60be1f6dda80d20382eb2ab75a4a3",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「甘えてみたい！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 436,
+    "identity": {
+      "code": "HC-061",
+      "id": 208432,
+      "name": "ポストカード「ちょっと冷静になって考えてみてほしい！」",
+      "productUrl": "https://asobisystem.shop/products/HC-061"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-061",
+      "checkedAt": "2026-11-30T15:41:05Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "1e48beed6b9d2faefafe6308c9d666dd6630f983599ca309c75238a1f9d7baca",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「ちょっと冷静になって考えてみてほしい！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 437,
+    "identity": {
+      "code": "HC-060",
+      "id": 208433,
+      "name": "ポストカード「そうでしょ」",
+      "productUrl": "https://asobisystem.shop/products/HC-060"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-060",
+      "checkedAt": "2026-11-30T15:41:06Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "51956af181a63018df3f5d5e8992933ca38a7978502a7b212a0df2559b72a86e",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「そうでしょ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 438,
+    "identity": {
+      "code": "HC-059",
+      "id": 208434,
+      "name": "ポストカード「アンタなんかのために不幸になってやらない」",
+      "productUrl": "https://asobisystem.shop/products/HC-059"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-059",
+      "checkedAt": "2026-11-30T15:41:07Z",
+      "descriptionSha256": "78259939ab0749f979a86a2e4163cb26c3f309dcc978825e739395920532556e",
+      "responseSha256": "61cf9afc2f50248d0c145f13ec12ca6be2df273540e53b6f6a658a657549314a",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「アンタなんかのために不幸になってやらない」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 439,
+    "identity": {
+      "code": "HC-058",
+      "id": 208435,
+      "name": "原田ちあきの出産レポート",
+      "productUrl": "https://asobisystem.shop/products/HC-058"
+    },
+    "status": "mapped",
+    "kind": "printed_book",
+    "label": "만화 책자",
+    "reason": "공식 상품 사진에 작품 제목·부제와 작가 이름이 인쇄된 책 표지가 보입니다. 같은 제목과 부제의 책자가 갤러리 서적 목록에 실려 있습니다.",
+    "jimpass": {
+      "code": "102",
+      "label": "서책 및 잡지류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "139",
+      "label": "[목록통관] 책/잡지류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A141:C141"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-058",
+      "checkedAt": "2026-11-30T15:41:08Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "1eafc9c54d0f3a8f71ba361baf42b6ea20e76216bbbe27375b80f39d32877bb5",
+      "material": "",
+      "facts": [
+        "공식 상품 사진에 작품 제목·부제와 작가 이름이 인쇄된 책 표지가 보입니다. 같은 제목과 부제의 책자가 갤러리 서적 목록에 실려 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "原田ちあき"
+        }
+      ],
+      "additionalSourceUrl": "https://otogarou.theshop.jp/categories/1048914",
+      "imageUrl": "https://images.groobee.com/images/asobisystem/fD2lhOhHqMt5yXnXTzRFZVILOKXLM4o3xoTpZerJ.png",
+      "imageSha256": "2dd8564fe3a794ed625096493985eac0c59d748540cf9726313d528b23288964"
+    }
+  },
+  {
+    "inventoryPosition": 440,
+    "identity": {
+      "code": "HC-057",
+      "id": 208436,
+      "name": "ラババン「わたしのふこうはわたしのもの」",
+      "productUrl": "https://asobisystem.shop/products/HC-057"
+    },
+    "status": "mapped",
+    "kind": "rubber_wristband",
+    "label": "러버 손목 밴드",
+    "reason": "공식 상품명의 러버 밴드 표기와 대표 사진의 고리형 손목 밴드를 확인했습니다.",
+    "jimpass": {
+      "code": "258",
+      "label": "기타 악세사리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-057",
+      "checkedAt": "2026-11-30T15:41:10Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "9dddddc54bfa5e2c664162bf6e98906e718db8c7865283310c85c2821cfbf1db",
+      "material": "",
+      "facts": [
+        "공식 상품명의 러버 밴드 표기와 대표 사진의 고리형 손목 밴드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "原田ちあき"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 441,
+    "identity": {
+      "code": "HC-056",
+      "id": 208437,
+      "name": "此花みみみ ラバキー",
+      "productUrl": "https://asobisystem.shop/products/HC-056"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "러버 키홀더",
+    "reason": "공식 상품명과 키홀더 카테고리에서 약 60 mm 크기의 러버 키홀더를 확인했습니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-056",
+      "checkedAt": "2026-11-30T15:41:11Z",
+      "descriptionSha256": "359a5d01f4b595288298af9183fc5d1ebab41b83ea780492bcd8eb939523b560",
+      "responseSha256": "39027900b788bc91f910aab3c91cc69997b393e4a554ef2aa98040eb2e3010ff",
+      "material": "",
+      "facts": [
+        "공식 상품명과 키홀더 카테고리에서 약 60 mm 크기의 러버 키홀더를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 442,
+    "identity": {
+      "code": "HC-055",
+      "id": 208438,
+      "name": "アクリルキーホルダー「浪速まおまお」",
+      "productUrl": "https://asobisystem.shop/products/HC-055"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-055",
+      "checkedAt": "2026-11-30T15:41:12Z",
+      "descriptionSha256": "4a58ec00ac33c5ab76e82943ea4725456eef3405a102922310e2daf274334310",
+      "responseSha256": "66ae93125fb4b536fa26d8adaceb8ba1a3851fc44b41a081179f9206e001524f",
+      "material": "",
+      "facts": [
+        "공식 상품명: アクリルキーホルダー「浪速まおまお」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 443,
+    "identity": {
+      "code": "HC-054",
+      "id": 208439,
+      "name": "アクリルキーホルダー「住之江くんくん」",
+      "productUrl": "https://asobisystem.shop/products/HC-054"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-054",
+      "checkedAt": "2026-11-30T15:41:13Z",
+      "descriptionSha256": "4a58ec00ac33c5ab76e82943ea4725456eef3405a102922310e2daf274334310",
+      "responseSha256": "ea916c82be884764ee5025adce53083f0098607ac2f2203bb623bedf8d2e486f",
+      "material": "",
+      "facts": [
+        "공식 상품명: アクリルキーホルダー「住之江くんくん」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 444,
+    "identity": {
+      "code": "HC-053",
+      "id": 208440,
+      "name": "アクリルキーホルダー「此花みみみ」",
+      "productUrl": "https://asobisystem.shop/products/HC-053"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-053",
+      "checkedAt": "2026-11-30T15:41:14Z",
+      "descriptionSha256": "4a58ec00ac33c5ab76e82943ea4725456eef3405a102922310e2daf274334310",
+      "responseSha256": "99e9602bc9438e985404f54a2c31a32b46d2359177c77fdcc51230e4de8571e2",
+      "material": "",
+      "facts": [
+        "공식 상품명: アクリルキーホルダー「此花みみみ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 445,
+    "identity": {
+      "code": "HC-052",
+      "id": 208441,
+      "name": "住之江くんくん刺繍ポーチ",
+      "productUrl": "https://asobisystem.shop/products/HC-052"
+    },
+    "status": "mapped",
+    "kind": "pouch",
+    "label": "파우치·수납 케이스",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 파우치·수납 케이스 품목을 제안합니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "가죽 파우치는 짐패스 7번 등 별도 항목입니다. 소재와 수납용도 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-052",
+      "checkedAt": "2026-11-30T15:41:15Z",
+      "descriptionSha256": "58ad9fbb919793f2a97dd69234e270aaf55e8b32261007abb48cc85f78397ba5",
+      "responseSha256": "347db32794a28cb3d0e7767193cc7c8dfd670824c8305ebf14611202cf7cbf28",
+      "material": "",
+      "facts": [
+        "공식 상품명: 住之江くんくん刺繍ポーチ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポーチ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 446,
+    "identity": {
+      "code": "HC-051",
+      "id": 208442,
+      "name": "キャップ「住之江くんくん（汗汗）」",
+      "productUrl": "https://asobisystem.shop/products/HC-051"
+    },
+    "status": "mapped",
+    "kind": "hat",
+    "label": "모자",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 모자 품목을 제안합니다.",
+    "jimpass": {
+      "code": "15",
+      "label": "모자",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "062",
+      "label": "[목록통관] 모자(밀짚모자 제외)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A64:C64"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 코드 062는 밀짚모자를 제외합니다. 소재를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-051",
+      "checkedAt": "2026-11-30T15:41:16Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "45c2d143ae71b5082c77cdfa31a828bccb7571aed8299f3055ca3e3b5c78b15a",
+      "material": "",
+      "facts": [
+        "공식 상품명: キャップ「住之江くんくん（汗汗）」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キャップ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 447,
+    "identity": {
+      "code": "HC-050",
+      "id": 208443,
+      "name": "キャップ「住之江くんくん（プンプン）」",
+      "productUrl": "https://asobisystem.shop/products/HC-050"
+    },
+    "status": "mapped",
+    "kind": "hat",
+    "label": "모자",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 모자 품목을 제안합니다.",
+    "jimpass": {
+      "code": "15",
+      "label": "모자",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "062",
+      "label": "[목록통관] 모자(밀짚모자 제외)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A64:C64"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 코드 062는 밀짚모자를 제외합니다. 소재를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-050",
+      "checkedAt": "2026-11-30T15:41:17Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "5d2c4e59bb9e142fbbe34bc448272a519e2900ee696eabd0cac4940d775fafc9",
+      "material": "",
+      "facts": [
+        "공식 상품명: キャップ「住之江くんくん（プンプン）」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キャップ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 448,
+    "identity": {
+      "code": "HC-049",
+      "id": 208444,
+      "name": "ソックス「住之江くんくん（汗汗）」",
+      "productUrl": "https://asobisystem.shop/products/HC-049"
+    },
+    "status": "mapped",
+    "kind": "socks",
+    "label": "양말",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 양말 품목을 제안합니다.",
+    "jimpass": {
+      "code": "12",
+      "label": "손수건/양말류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "063",
+      "label": "[목록통관] 양말",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A65:C65"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-049",
+      "checkedAt": "2026-11-30T15:41:18Z",
+      "descriptionSha256": "7f6a941e4b73b8359a0642c85b1a04af3db1ca533a5d05ff555421fae135ba01",
+      "responseSha256": "5c46f3f409534b3f9dc2f89f1eb6ac4021b90d1ffa375482b2f639f8eedf9548",
+      "material": "",
+      "facts": [
+        "공식 상품명: ソックス「住之江くんくん（汗汗）」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "靴下"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 449,
+    "identity": {
+      "code": "HC-048",
+      "id": 208445,
+      "name": "ソックス「住之江くんくん（プンプン）」",
+      "productUrl": "https://asobisystem.shop/products/HC-048"
+    },
+    "status": "mapped",
+    "kind": "socks",
+    "label": "양말",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 양말 품목을 제안합니다.",
+    "jimpass": {
+      "code": "12",
+      "label": "손수건/양말류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "063",
+      "label": "[목록통관] 양말",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A65:C65"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-048",
+      "checkedAt": "2026-11-30T15:41:19Z",
+      "descriptionSha256": "85ba77539a578ae27304285c7361cf6adcfc1cc2eb91e7653a58faf07093bbcf",
+      "responseSha256": "c7651a88a160353556bc9fcb06bdf8c9abbb92bbfc7550d951a5f07f8b2e2dc8",
+      "material": "",
+      "facts": [
+        "공식 상품명: ソックス「住之江くんくん（プンプン）」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "靴下"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 450,
+    "identity": {
+      "code": "HC-047",
+      "id": 208446,
+      "name": "L/S Tシャツ「せめて普通になりたい」",
+      "productUrl": "https://asobisystem.shop/products/HC-047"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-047",
+      "checkedAt": "2026-11-30T15:41:20Z",
+      "descriptionSha256": "66d3bf50870551b77183f2b07121bdd6ec0a657292da70a0c294cc1867f518e3",
+      "responseSha256": "1e5aa25867f1abdfcb452aba2ad24b022210642a0adbe6e83583255f46392bbb",
+      "material": "",
+      "facts": [
+        "공식 상품명: L/S Tシャツ「せめて普通になりたい」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 451,
+    "identity": {
+      "code": "HC-046",
+      "id": 208447,
+      "name": "キッズTシャツ「せめて普通になりたい」",
+      "productUrl": "https://asobisystem.shop/products/HC-046"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-046",
+      "checkedAt": "2026-11-30T15:41:21Z",
+      "descriptionSha256": "c16ddd6ecccdee378dd9e4e929735681abe590884a89e538c7a2900b3d8d8742",
+      "responseSha256": "5ec85b0d00e8e36e0509a51b46900f6aa6e245c10a8e80823536164dac013fd0",
+      "material": "",
+      "facts": [
+        "공식 상품명: キッズTシャツ「せめて普通になりたい」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 452,
+    "identity": {
+      "code": "HC-045",
+      "id": 208448,
+      "name": "S/S Tシャツ「責任取りたくないから！」",
+      "productUrl": "https://asobisystem.shop/products/HC-045"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-045",
+      "checkedAt": "2026-11-30T15:41:22Z",
+      "descriptionSha256": "66d3bf50870551b77183f2b07121bdd6ec0a657292da70a0c294cc1867f518e3",
+      "responseSha256": "44b8173a2a89479ec1968a5dbf06f7599ea46d72213d8c9eb4a38826af1e7c86",
+      "material": "",
+      "facts": [
+        "공식 상품명: S/S Tシャツ「責任取りたくないから！」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 453,
+    "identity": {
+      "code": "HC-044",
+      "id": 208449,
+      "name": "S/S Tシャツ「せめて普通になりたい」",
+      "productUrl": "https://asobisystem.shop/products/HC-044"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-044",
+      "checkedAt": "2026-11-30T15:41:23Z",
+      "descriptionSha256": "66d3bf50870551b77183f2b07121bdd6ec0a657292da70a0c294cc1867f518e3",
+      "responseSha256": "8f4925bfff57d2a7eaa2aa33c6cca2607a0fbe583e73a48bfb8cd0bd0cd0cc7f",
+      "material": "",
+      "facts": [
+        "공식 상품명: S/S Tシャツ「せめて普通になりたい」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 454,
+    "identity": {
+      "code": "HC-043",
+      "id": 208450,
+      "name": "巾着「おねがいね」",
+      "productUrl": "https://asobisystem.shop/products/HC-043"
+    },
+    "status": "mapped",
+    "kind": "drawstring_pouch",
+    "label": "조임끈 파우치",
+    "reason": "공식 상품명과 파우치 카테고리에서 160 × 200 mm 조임끈 주머니를 확인했습니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "외피 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-043",
+      "checkedAt": "2026-11-30T15:41:24Z",
+      "descriptionSha256": "bbfee619bf92125b87712a839e2237309ec7c0e1934ded25197850bfccdbdbe3",
+      "responseSha256": "156c7e42d1ae2a72dfb47c56d8bd4bc6b4cedd2e5565f3cf630d2d00f24f39d8",
+      "material": "",
+      "facts": [
+        "공식 상품명과 파우치 카테고리에서 160 × 200 mm 조임끈 주머니를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポーチ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 455,
+    "identity": {
+      "code": "HC-042",
+      "id": 208451,
+      "name": "巾着「インターネットでケンカをするな」",
+      "productUrl": "https://asobisystem.shop/products/HC-042"
+    },
+    "status": "mapped",
+    "kind": "drawstring_pouch",
+    "label": "조임끈 파우치",
+    "reason": "공식 상품명과 파우치 카테고리에서 160 × 200 mm 조임끈 주머니를 확인했습니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "외피 소재는 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-042",
+      "checkedAt": "2026-11-30T15:41:25Z",
+      "descriptionSha256": "bbfee619bf92125b87712a839e2237309ec7c0e1934ded25197850bfccdbdbe3",
+      "responseSha256": "0f5375563ac19eb96d7c113759cbe1950f01778d6670cb5ad697ffbdb656f097",
+      "material": "",
+      "facts": [
+        "공식 상품명과 파우치 카테고리에서 160 × 200 mm 조임끈 주머니를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポーチ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 456,
+    "identity": {
+      "code": "HC-041",
+      "id": 208452,
+      "name": "ステッカーセット（手繋ぎよいこちゃんず）",
+      "productUrl": "https://asobisystem.shop/products/HC-041"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-041",
+      "checkedAt": "2026-11-30T15:41:26Z",
+      "descriptionSha256": "80231ed6b78740fa23a925b47933ff822746afe01bd7d597028851391e70aa0f",
+      "responseSha256": "208d6ab8f3b1c7fe77f26dce67a9a541fd4adbddb88264530c5646588ed79e6a",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカーセット（手繋ぎよいこちゃんず）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 457,
+    "identity": {
+      "code": "HC-040",
+      "id": 208453,
+      "name": "住之江くんくん おかおステッカー",
+      "productUrl": "https://asobisystem.shop/products/HC-040"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-040",
+      "checkedAt": "2026-11-30T15:41:27Z",
+      "descriptionSha256": "a424184103e32615061acf75299da23d4807b42e5458b8d7dc32b022540160cd",
+      "responseSha256": "d54105b85978a0e3ba290c6405f4dba1942edc880265c241b4e1f8141d2525e2",
+      "material": "",
+      "facts": [
+        "공식 상품명: 住之江くんくん おかおステッカー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 458,
+    "identity": {
+      "code": "HC-039",
+      "id": 208454,
+      "name": "原田ちあきロゴステッカー（モノクロ）",
+      "productUrl": "https://asobisystem.shop/products/HC-039"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-039",
+      "checkedAt": "2026-11-30T15:41:28Z",
+      "descriptionSha256": "2741c3eaac8cfe7b922cbe1b1ad3e2bcef23dc725740dd824a4a95cd1773d0d8",
+      "responseSha256": "0cb61defa430912d55c0aac9fe9b2bb4c80d5b8df155ea6ae98f1123f97d7986",
+      "material": "",
+      "facts": [
+        "공식 상품명: 原田ちあきロゴステッカー（モノクロ）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 459,
+    "identity": {
+      "code": "HC-038",
+      "id": 208455,
+      "name": "セリフステッカー「キラキラしていないのはまるでこの世界で私1人だけみたい」",
+      "productUrl": "https://asobisystem.shop/products/HC-038"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-038",
+      "checkedAt": "2026-11-30T15:41:29Z",
+      "descriptionSha256": "4323a0e17820b1dfcaf49134ed8313dbaf423e56b804bdbf3c7648ca547b1a17",
+      "responseSha256": "8c18924062d4ca431149bdc60c104e966cd7c3762495b7e15f350312848cb8d1",
+      "material": "",
+      "facts": [
+        "공식 상품명: セリフステッカー「キラキラしていないのはまるでこの世界で私1人だけみたい」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 460,
+    "identity": {
+      "code": "HC-037",
+      "id": 208456,
+      "name": "セリフステッカー「悪口も1人で言えないなら私の人生からすっこんでろ」",
+      "productUrl": "https://asobisystem.shop/products/HC-037"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-037",
+      "checkedAt": "2026-11-30T15:41:31Z",
+      "descriptionSha256": "d92259520721c74ebbb3788abb8e8699905490b7b55f9ad14c23b774fbf4d619",
+      "responseSha256": "5b8ee2e1cb0bc096a8126f8d4d69625b9413dad01093fc992e237c536f2f6645",
+      "material": "",
+      "facts": [
+        "공식 상품명: セリフステッカー「悪口も1人で言えないなら私の人生からすっこんでろ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 461,
+    "identity": {
+      "code": "HC-036",
+      "id": 208457,
+      "name": "セリフステッカー「優しくなりたい」",
+      "productUrl": "https://asobisystem.shop/products/HC-036"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-036",
+      "checkedAt": "2026-11-30T15:41:32Z",
+      "descriptionSha256": "3f1021370818ae3ae9820cb16733d1d4db0220ee25d53fc68867e04ed9355b2c",
+      "responseSha256": "a22d9b16a711aa2f1433def0664a6afa29b533600860ca2017f546714269df82",
+      "material": "",
+      "facts": [
+        "공식 상품명: セリフステッカー「優しくなりたい」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 462,
+    "identity": {
+      "code": "HC-035",
+      "id": 208458,
+      "name": "セリフステッカー「だってボロボロにならないと誰も私に「頑張ったね」って言ってくれないじゃない」",
+      "productUrl": "https://asobisystem.shop/products/HC-035"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-035",
+      "checkedAt": "2026-11-30T15:41:33Z",
+      "descriptionSha256": "069d139b4f87c32022c2c7ae12548c26982bf71bc09abd98d3e5984f42930aa0",
+      "responseSha256": "092c093e946caf642712fea5b61675776de9043be1dfd53d1ee6876ad00a7f7c",
+      "material": "",
+      "facts": [
+        "공식 상품명: セリフステッカー「だってボロボロにならないと誰も私に「頑張ったね」って言ってくれないじゃない」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 463,
+    "identity": {
+      "code": "HC-034",
+      "id": 208459,
+      "name": "ステッカー「浪速まおまおプロフィール」",
+      "productUrl": "https://asobisystem.shop/products/HC-034"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-034",
+      "checkedAt": "2026-11-30T15:41:34Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "fc13fdad3a5409d2a26ee353b7b60a9a5a954f60077a267bf2e64cd9547a53f0",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「浪速まおまおプロフィール」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 464,
+    "identity": {
+      "code": "HC-033",
+      "id": 208460,
+      "name": "ステッカー「浪速まおまお」",
+      "productUrl": "https://asobisystem.shop/products/HC-033"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-033",
+      "checkedAt": "2026-11-30T15:41:35Z",
+      "descriptionSha256": "d095647e9b266cba1fc64ceb92ec38155f4657b970097025b2ec91905a8b6375",
+      "responseSha256": "d6c766c407e2dcb08d642080ac46edd41681c2dcdf82480d2779be22fc0788ec",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「浪速まおまお」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 465,
+    "identity": {
+      "code": "HC-032",
+      "id": 208461,
+      "name": "ステッカー「住之江くんくんプロフィール」",
+      "productUrl": "https://asobisystem.shop/products/HC-032"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-032",
+      "checkedAt": "2026-11-30T15:41:36Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "2883b0bb345098b07e48248745f6e5e1534613c6424b9574126abe0d55ca7337",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「住之江くんくんプロフィール」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 466,
+    "identity": {
+      "code": "HC-031",
+      "id": 208462,
+      "name": "ステッカー「住之江くんくん」",
+      "productUrl": "https://asobisystem.shop/products/HC-031"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-031",
+      "checkedAt": "2026-11-30T15:41:37Z",
+      "descriptionSha256": "d095647e9b266cba1fc64ceb92ec38155f4657b970097025b2ec91905a8b6375",
+      "responseSha256": "c16b1fa84a3a0df681ed9a6017b5301143031d49c8f56ded121986603c12ce40",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「住之江くんくん」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 467,
+    "identity": {
+      "code": "HC-030",
+      "id": 208463,
+      "name": "ステッカー「此花みみみプロフィール」",
+      "productUrl": "https://asobisystem.shop/products/HC-030"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-030",
+      "checkedAt": "2026-11-30T15:41:38Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "6ab797878081ece13b6b9af07fd8004da177c151c4752427abcc4cd0a4426ac3",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「此花みみみプロフィール」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 468,
+    "identity": {
+      "code": "HC-029",
+      "id": 208464,
+      "name": "ステッカー「此花みみみ」",
+      "productUrl": "https://asobisystem.shop/products/HC-029"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-029",
+      "checkedAt": "2026-11-30T15:41:39Z",
+      "descriptionSha256": "d095647e9b266cba1fc64ceb92ec38155f4657b970097025b2ec91905a8b6375",
+      "responseSha256": "246caf33615a53f6fd47368c64b55bcdaa7f645ed29197b3c699b1b169082d7b",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「此花みみみ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 469,
+    "identity": {
+      "code": "HC-028",
+      "id": 208465,
+      "name": "ステッカー「気にしなくていいよって言われるけど」",
+      "productUrl": "https://asobisystem.shop/products/HC-028"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-028",
+      "checkedAt": "2026-11-30T15:41:40Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "ce7f65882a920b59f9e6ee0dee1545b55909b3915e57f7bb98b245e405b45eb0",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「気にしなくていいよって言われるけど」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 470,
+    "identity": {
+      "code": "HC-027",
+      "id": 208466,
+      "name": "ステッカー「どうして」",
+      "productUrl": "https://asobisystem.shop/products/HC-027"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-027",
+      "checkedAt": "2026-11-30T15:41:41Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "a3a161caf4b76bfbbfbae888dbd3309c869df0b0a555782330e6084c430c6f44",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「どうして」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 471,
+    "identity": {
+      "code": "HC-026",
+      "id": 208467,
+      "name": "ステッカー「ただの冗談」",
+      "productUrl": "https://asobisystem.shop/products/HC-026"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-026",
+      "checkedAt": "2026-11-30T15:41:42Z",
+      "descriptionSha256": "3858e8fd383f0e7b8abf42c435a4645f6952897c5abaefe181508f9deb9f74ad",
+      "responseSha256": "a4707afb757a1957508eee8d3926a15f4a813483f8e838b73104d4c110c52c5f",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「ただの冗談」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 472,
+    "identity": {
+      "code": "HC-025",
+      "id": 208468,
+      "name": "ステッカー「インターネットで喧嘩をするな」",
+      "productUrl": "https://asobisystem.shop/products/HC-025"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/HC-025",
+      "checkedAt": "2026-11-30T15:41:43Z",
+      "descriptionSha256": "36aaf2b51667a407c6c665f346adf2844173fc8c0bca9b6dd4eb30377c273de2",
+      "responseSha256": "565c6da90d783a61405fcd4970ac93df49fa290ccda52d057551ce7ade5e9eeb",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「インターネットで喧嘩をするな」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 473,
+    "identity": {
+      "code": "ASB-FM0023",
+      "id": 208548,
+      "name": "とめるんちゅ♡ヘアクリップ",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0023"
+    },
+    "status": "mapped",
+    "kind": "hair_accessory",
+    "label": "헤어 액세서리",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 헤어 액세서리 품목을 제안합니다.",
+    "jimpass": {
+      "code": "25",
+      "label": "헤어 액세서리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/ASB-FM0023",
+      "checkedAt": "2026-11-30T15:41:44Z",
+      "descriptionSha256": "fdecb62cff0b1ffa7c92f6041dca54f08d1dcfcc4a999ceed0c599192cae4d09",
+      "responseSha256": "a51ba3ff11a3fd82ff657e7896cb03ef2602d4668a6d8555794991ce5144f956",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: とめるんちゅ♡ヘアクリップ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 474,
+    "identity": {
+      "code": "ASB-FM0022",
+      "id": 208549,
+      "name": "どこでもまりんちゅ♡メイクポーチ",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0022"
+    },
+    "status": "mapped",
+    "kind": "pouch",
+    "label": "파우치·수납 케이스",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 파우치·수납 케이스 품목을 제안합니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "가죽 파우치는 짐패스 7번 등 별도 항목입니다. 소재와 수납용도 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/ASB-FM0022",
+      "checkedAt": "2026-11-30T15:41:45Z",
+      "descriptionSha256": "879eaba63be92b0584d605c55687b463ba779128f96d85cb29fd1dc264f095c0",
+      "responseSha256": "7fb63998f106ba757c85a7e757f36af995cb1852412106690c3d07faf2ca7aa6",
+      "material": "素材: ポリエステル",
+      "facts": [
+        "공식 상품명: どこでもまりんちゅ♡メイクポーチ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 475,
+    "identity": {
+      "code": "CS-0415",
+      "id": 208570,
+      "name": "佐野愛花 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0415"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0415",
+      "checkedAt": "2026-11-30T15:41:46Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "75d7bda8e30a2cc6e5d0b19cf595f90f780896e7c7fdc7086d89f5974f41698e",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 トレカ（全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 476,
+    "identity": {
+      "code": "CS-0414",
+      "id": 208571,
+      "name": "佐野愛花 生誕祭2026 2連アクキー",
+      "productUrl": "https://asobisystem.shop/products/CS-0414"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0414",
+      "checkedAt": "2026-11-30T15:41:47Z",
+      "descriptionSha256": "2fe420843c4c2af5bc6fb5eff3d01c8b4ddfb97afa366d43b28fcbf7e405a0de",
+      "responseSha256": "0356c0e48a29d3abff3db7a7136bb6566ed4df54f5e782cd0d0aeb55760aaf34",
+      "material": "",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 2連アクキー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 477,
+    "identity": {
+      "code": "CS-0413",
+      "id": 208572,
+      "name": "佐野愛花 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0413"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0413",
+      "checkedAt": "2026-11-30T15:41:48Z",
+      "descriptionSha256": "8053b301cacba78f969b8cbf33323730ef6eb7105b3cf1477158a6dd99435e39",
+      "responseSha256": "90c3b40d2957e528b0222d0420377b7230324ad8d6d91b25e0bc8f7d43b27636",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 アクスタ- 生誕解禁衣装-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 478,
+    "identity": {
+      "code": "CS-0412",
+      "id": 208573,
+      "name": "佐野愛花 生誕祭2026 あいの服っ！",
+      "productUrl": "https://asobisystem.shop/products/CS-0412"
+    },
+    "status": "mapped",
+    "kind": "hoodie",
+    "label": "후디",
+    "reason": "공식 상세가 이 제품을 파카(パーカー)로 분류하고 L·XL 상의 치수를 제공합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 조성은 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0412",
+      "checkedAt": "2026-11-30T15:41:49Z",
+      "descriptionSha256": "8a4725ffd034434cf566cbdbfbdb9033e339707fccedb2341e9baae8fd947098",
+      "responseSha256": "6697a89cbac66887a32cf1ac15775c917a1a1c3bb146cfc255e2288cab813c36",
+      "material": "",
+      "facts": [
+        "공식 상세가 이 제품을 파카(パーカー)로 분류하고 L·XL 상의 치수를 제공합니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "パーカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 479,
+    "identity": {
+      "code": "CS-0411",
+      "id": 208574,
+      "name": "佐野愛花 生誕祭2026 あいが守るっ！",
+      "productUrl": "https://asobisystem.shop/products/CS-0411"
+    },
+    "status": "mapped",
+    "kind": "cable_decoration",
+    "label": "충전 케이블용 PVC 장식",
+    "reason": "공식 사진에 충전 케이블에 끼우는 모형과 케이블 별매 안내가 있습니다. 상세 소재는 PVC입니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0411",
+      "checkedAt": "2026-11-30T15:41:51Z",
+      "descriptionSha256": "9bead3b042ebcc5da2044bf1ead0a3b7b4449c48f462036efc0df43029d4e80a",
+      "responseSha256": "c191cd5e1830d56d8d0b349d97206ef4eb1bec42252cf54e8da6fef54ae71ca2",
+      "material": "素材: PVC",
+      "facts": [
+        "공식 사진에 충전 케이블에 끼우는 모형과 케이블 별매 안내가 있습니다. 상세 소재는 PVC입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ],
+      "imageUrl": "https://images.groobee.com/images/asobisystem/5xnTaaBsPEp9Uo7EdCg1A4r1GVIa9iafNfk5NNSQ.jpg",
+      "imageSha256": "e7d693e3035413c6592a8ffe3a2614f9a0eefb2e43e2567ea649bf36cdaba057"
+    }
+  },
+  {
+    "inventoryPosition": 480,
+    "identity": {
+      "code": "CS-0410",
+      "id": 208575,
+      "name": "佐野愛花 生誕祭2026 あいのカードケースっ！",
+      "productUrl": "https://asobisystem.shop/products/CS-0410"
+    },
+    "status": "mapped",
+    "kind": "card_holder",
+    "label": "카드·사진 홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 카드·사진 홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "카드 자체가 아닌 홀더입니다. 소재·구조에 맞는 문구 또는 잡화 분류를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0410",
+      "checkedAt": "2026-11-30T15:41:51Z",
+      "descriptionSha256": "7930b40e014388e80637ce375a33670e1d11bbd831aa055a98fcb6c7f39bb3b7",
+      "responseSha256": "67bc782923b4cf029ebf32fe8ffc8139a3ffa7a09b6f2dc93645e8f0fb11d2ce",
+      "material": "素材: PU、マグネット、圧紙",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 あいのカードケースっ！"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ケース"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 481,
+    "identity": {
+      "code": "CS-0409",
+      "id": 208576,
+      "name": "KANA ITAKURA BIRTHDAY ZIP HOODIE -Birthday 2026-",
+      "productUrl": "https://asobisystem.shop/products/CS-0409"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0409",
+      "checkedAt": "2026-11-30T15:41:53Z",
+      "descriptionSha256": "e6814e29d0d960fe8c7d51437a27d6951fe0e5129cfa04ffc2ddc00cdd723268",
+      "responseSha256": "23085aac11f989e4314f4794aed538c1ec45e2b6cecc25b97400aa55fc81f30c",
+      "material": "",
+      "facts": [
+        "공식 상품명: KANA ITAKURA BIRTHDAY ZIP HOODIE -Birthday 2026-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "パーカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 482,
+    "identity": {
+      "code": "CS-0408",
+      "id": 208577,
+      "name": "KANA ITAKURA RÊVE DE KANA MUG -Birthday 2026-",
+      "productUrl": "https://asobisystem.shop/products/CS-0408"
+    },
+    "status": "mapped",
+    "kind": "ceramic_mug",
+    "label": "도기 머그컵",
+    "reason": "공식 상세에 330 mL 머그컵의 소재가 도기(陶器)로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "180",
+      "label": "그릇/식기/컵(도자기,유리제품)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+    },
+    "general": {
+      "code": "131",
+      "label": "[목록통관] 식기/주방용품 (자기)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A133:C133"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0408",
+      "checkedAt": "2026-11-30T15:41:54Z",
+      "descriptionSha256": "8b96542a616e014fca09c6cccc6cb2dd836a12deeb8c1e9745880a6ff2846719",
+      "responseSha256": "dcd5bfad9b523d1285396f405ad9778a326994c97392d201e1687cbbf18cf529",
+      "material": "素材: 陶器",
+      "facts": [
+        "공식 상세에 330 mL 머그컵의 소재가 도기(陶器)로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 483,
+    "identity": {
+      "code": "CS-0407",
+      "id": 208578,
+      "name": "KANA ITAKURA mini-me keychain -Birthday 2026-",
+      "productUrl": "https://asobisystem.shop/products/CS-0407"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0407",
+      "checkedAt": "2026-11-30T15:41:55Z",
+      "descriptionSha256": "a1f4b9a3c3d84ea40819f23bcac08cde109edb8e75dec37e5a42988f31062921",
+      "responseSha256": "cc0d52e8d547d5b39c6d0d9fede1018a7b7521ab3eb6e77aa1fa8f598ae2a330",
+      "material": "素材: PVC、亜鉛合金",
+      "facts": [
+        "공식 상품명: KANA ITAKURA mini-me keychain -Birthday 2026-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 484,
+    "identity": {
+      "code": "CS-0400",
+      "id": 208579,
+      "name": "板倉可奈 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0400"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0400",
+      "checkedAt": "2026-11-30T15:41:56Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "9c751d446a911b588e4f1d49ea40c6b473f7e11714b9ce8af32c4e843f677fe1",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 トレカ（全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 485,
+    "identity": {
+      "code": "CS-0399",
+      "id": 208580,
+      "name": "板倉可奈 生誕祭2026 2連アクキー",
+      "productUrl": "https://asobisystem.shop/products/CS-0399"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0399",
+      "checkedAt": "2026-11-30T15:41:57Z",
+      "descriptionSha256": "043b1ab7f8d862bc80054c077c9154ed915f2e8a5d6d28eaf84b7d7cfaf625ee",
+      "responseSha256": "6a7ef244e00e2d91ce756e1c8cfe65f4146ed1452fb41f92c1fa59f5ddaf7110",
+      "material": "",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 2連アクキー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 486,
+    "identity": {
+      "code": "CS-0398",
+      "id": 208581,
+      "name": "板倉可奈 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0398"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0398",
+      "checkedAt": "2026-11-30T15:41:58Z",
+      "descriptionSha256": "3aa7f7bcd673ca51afdac7c8b2da6ef7f35c10f1e80e2e302cf1a3b77cf2719b",
+      "responseSha256": "2fb6dd2756c2334c3b7129adaac4cea5fb4e625347027e0ff68f8bc84221f38e",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 アクスタ- 生誕解禁衣装-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 487,
+    "identity": {
+      "code": "CS-0406",
+      "id": 208582,
+      "name": "古澤里紗 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0406"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0406",
+      "checkedAt": "2026-11-30T15:41:59Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "40efb3776d5e8dbe165b47480cd1295554824ac93708c44752c6dc41fab18b5a",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 トレカ（全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 488,
+    "identity": {
+      "code": "CS-0405",
+      "id": 208583,
+      "name": "古澤里紗 生誕祭2026 どこにいても見つけるよシュシュ",
+      "productUrl": "https://asobisystem.shop/products/CS-0405"
+    },
+    "status": "mapped",
+    "kind": "hair_accessory",
+    "label": "헤어 액세서리",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 헤어 액세서리 품목을 제안합니다.",
+    "jimpass": {
+      "code": "25",
+      "label": "헤어 액세서리",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0405",
+      "checkedAt": "2026-11-30T15:42:00Z",
+      "descriptionSha256": "65f29f3ee8665bc83edeb23dec87f542afed5c9a752f53f4d06755938dc161f7",
+      "responseSha256": "a6717c2d62b76aa3246d8f18d50a26352c3a7a763319e5cc51c93122f0ccd163",
+      "material": "素材: ポリエステル",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 どこにいても見つけるよシュシュ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 489,
+    "identity": {
+      "code": "CS-0404",
+      "id": 208584,
+      "name": "古澤里紗 生誕祭2026 2連アクキー",
+      "productUrl": "https://asobisystem.shop/products/CS-0404"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0404",
+      "checkedAt": "2026-11-30T15:42:01Z",
+      "descriptionSha256": "7971bb613b512a8d36017490833fa4fd8caf8a17170b4db8ba08409fb96ebb96",
+      "responseSha256": "c9b12ddca9189b5adc9980d3e6d014d0df5ab66c1a8a885061becf43c338a8be",
+      "material": "",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 2連アクキー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 490,
+    "identity": {
+      "code": "CS-0403",
+      "id": 208585,
+      "name": "古澤里紗 生誕祭2026 アクスタ- 生誕解禁衣装-",
+      "productUrl": "https://asobisystem.shop/products/CS-0403"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0403",
+      "checkedAt": "2026-11-30T15:42:02Z",
+      "descriptionSha256": "3aa7f7bcd673ca51afdac7c8b2da6ef7f35c10f1e80e2e302cf1a3b77cf2719b",
+      "responseSha256": "1dc8223b53e7afd06f08eee0895a92c65e11ed9d94ea585a062bcd0cf10287e3",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 アクスタ- 生誕解禁衣装-"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 491,
+    "identity": {
+      "code": "CS-0402",
+      "id": 208586,
+      "name": "古澤里紗 生誕祭2026 Birthday Party 2026 Parka♡♡",
+      "productUrl": "https://asobisystem.shop/products/CS-0402"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0402",
+      "checkedAt": "2026-11-30T15:42:03Z",
+      "descriptionSha256": "6270b5b9beca1cb6a72e9ac4620429dd33695d2cad32ec4e684c60399927a9e3",
+      "responseSha256": "65d91155bea6095427d3b4c06e4ed1dfbdb826d0a7c1a8103a807238471ec1de",
+      "material": "",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 Birthday Party 2026 Parka♡♡"
+      ],
+      "sourceCategories": [
+        {
+          "name": "パーカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 492,
+    "identity": {
+      "code": "CS-0401",
+      "id": 208587,
+      "name": "古澤里紗 生誕祭2026 舞踏会に行く準備をするわよポーチ",
+      "productUrl": "https://asobisystem.shop/products/CS-0401"
+    },
+    "status": "mapped",
+    "kind": "pouch",
+    "label": "파우치·수납 케이스",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 파우치·수납 케이스 품목을 제안합니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "가죽 파우치는 짐패스 7번 등 별도 항목입니다. 소재와 수납용도 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0401",
+      "checkedAt": "2026-11-30T15:42:04Z",
+      "descriptionSha256": "5470cf9380f7d419ac4e191520d88133f6d8d344a62cc5d9d6b3c291f298a118",
+      "responseSha256": "24c648aa85259cecf873eaaf7e1780b602ba663630514add0ad8432153a8d00a",
+      "material": "素材: ポリエステル、亜鉛合金",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 舞踏会に行く準備をするわよポーチ"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポーチ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 493,
+    "identity": {
+      "code": "CS-0386",
+      "id": 208588,
+      "name": "梅田みゆ 生誕祭2026 トレカ（全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0386"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0386",
+      "checkedAt": "2026-11-30T15:42:05Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "ee9c1bdb10e18c776ce283b7f4abd34b8d2dc175885177d43ccdc7fc9d38eed5",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 トレカ（全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 494,
+    "identity": {
+      "code": "CS-0385",
+      "id": 208589,
+      "name": "梅田みゆ 生誕祭2026 アクキー",
+      "productUrl": "https://asobisystem.shop/products/CS-0385"
+    },
+    "status": "mapped",
+    "kind": "keychain",
+    "label": "키링·키홀더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 키링·키홀더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "240",
+      "label": "키링",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "076",
+      "label": "[목록통관] 기타 악세서리",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A78:C78"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "짐패스에는 키링 전용 코드가 있습니다. General 양식은 키링 전용 항목이 없어 악세서리 후보를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0385",
+      "checkedAt": "2026-11-30T15:42:06Z",
+      "descriptionSha256": "edd94227636dfc6e78538a69eed767bafafa5f5f1a854674ca10793821438962",
+      "responseSha256": "3ac722cc426f46ce9fb60715414131efb66cb4b478946c1226fbf31074d2e858",
+      "material": "",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 アクキー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "キーホルダー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 495,
+    "identity": {
+      "code": "CS-0384",
+      "id": 208590,
+      "name": "梅田みゆ 生誕祭2026 アクスタ- 解禁衣装 -",
+      "productUrl": "https://asobisystem.shop/products/CS-0384"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0384",
+      "checkedAt": "2026-11-30T15:42:07Z",
+      "descriptionSha256": "36907e0b0c0c093142abd05b1f1406316be682447a760a731e97e074b2c3ae5a",
+      "responseSha256": "989b4963362085041e7bd1ea6e227fe9dcd6798dd5a9d7d21e8d02a2eac348a0",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 アクスタ- 解禁衣装 -"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 496,
+    "identity": {
+      "code": "CS-0383",
+      "id": 208591,
+      "name": "梅田みゆ 生誕祭2026 チェキ帳",
+      "productUrl": "https://asobisystem.shop/products/CS-0383"
+    },
+    "status": "mapped",
+    "kind": "photo_holder",
+    "label": "체키 사진 보관첩",
+    "reason": "공식 상품명은 체키 보관첩이며 상세에 PVC·압지·아연 합금·PU와 두께 3 cm의 규격이 기재되어 있습니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0383",
+      "checkedAt": "2026-11-30T15:42:08Z",
+      "descriptionSha256": "a0e4945260b6aae4479825da28a910b9b6438bc0dacc9b8e82a4b98e18d4d5bb",
+      "responseSha256": "ab7079dfcfcb04dd7ff43e947144207c24609422b0d4276b50af47879b82eccc",
+      "material": "素材: PVC、圧紙、亜鉛合金、PU",
+      "facts": [
+        "공식 상품명은 체키 보관첩이며 상세에 PVC·압지·아연 합금·PU와 두께 3 cm의 규격이 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 497,
+    "identity": {
+      "code": "CS-0382",
+      "id": 208592,
+      "name": "梅田みゆ 生誕祭2026 かわいちゅぎるシール",
+      "productUrl": "https://asobisystem.shop/products/CS-0382"
+    },
+    "status": "mapped",
+    "kind": "dimensional_sticker",
+    "label": "입체 스티커",
+    "reason": "상세에 PVC·수지·PET가 기재되어 있고 공식 이미지에 광택이 있는 입체 스티커 24개라고 표시되어 있습니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0382",
+      "checkedAt": "2026-11-30T15:42:09Z",
+      "descriptionSha256": "832558c538dcacb45ef13a541e4216946aa58d4ec16993e3c422589427ffd10d",
+      "responseSha256": "481b5bd77a3801765e058c0f02840d382f77a5c04a5df4a4d66cb6581511269e",
+      "material": "素材: PVC、樹脂、PET",
+      "facts": [
+        "상세에 PVC·수지·PET가 기재되어 있고 공식 이미지에 광택이 있는 입체 스티커 24개라고 표시되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ],
+      "imageUrl": "https://images.groobee.com/images/asobisystem/0wN179LPMVOPfSCzUQhQQRQ22VBmM7tQdeJUQmgD.jpg",
+      "imageSha256": "20498bfae3e0957ae1d66f8ab5929cfa4776bfbe4a9cf06654a7d7026e22eca1"
+    }
+  },
+  {
+    "inventoryPosition": 498,
+    "identity": {
+      "code": "CS-0381",
+      "id": 208593,
+      "name": "梅田みゆ 生誕祭2026 フルジップパーカー",
+      "productUrl": "https://asobisystem.shop/products/CS-0381"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0381",
+      "checkedAt": "2026-11-30T15:42:10Z",
+      "descriptionSha256": "b2da8af57f3c9efb2523d843d7c79e1e1d0017ebb83252686057511e5e63ef6b",
+      "responseSha256": "b674750058d0e1027329c67c150ab445ab03352ca6bfc8dea211321229b5284a",
+      "material": "",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 フルジップパーカー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "パーカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 499,
+    "identity": {
+      "code": "CS-0431",
+      "id": 208620,
+      "name": "佐野愛花 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0431"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0431",
+      "checkedAt": "2026-11-30T15:42:12Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "2900aee7f7077b0f61c1a51adac95b29b76c8dc4ab988bb49bac1d3a8863741c",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 アクリルスタンド（仲間たちver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 500,
+    "identity": {
+      "code": "CS-0430",
+      "id": 208621,
+      "name": "佐野愛花 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0430"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0430",
+      "checkedAt": "2026-11-30T15:42:13Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "7b04d95150d9e152e9f2e053b91fd9493e78dbc83874866b3ae2c325b1b5379d",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 501,
+    "identity": {
+      "code": "CS-0429",
+      "id": 208622,
+      "name": "佐野愛花 生誕祭2026 トレカ（佐野愛花 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0429"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0429",
+      "checkedAt": "2026-11-30T15:42:14Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "ca7551c38aa09bbf5d631d70bac7d788ef060810e628231160c99a3b0a81d8bb",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 トレカ（佐野愛花 生誕衣装ver./全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 502,
+    "identity": {
+      "code": "CS-0428",
+      "id": 208623,
+      "name": "佐野愛花 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0428"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0428",
+      "checkedAt": "2026-11-30T15:42:15Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "3a28fc9c63c0efe1aba0ef1122f1d6442cf332230eb8e821a1230597fb894d32",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 佐野愛花 生誕祭2026 アクリルスタンド（生誕衣装ver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 503,
+    "identity": {
+      "code": "CS-0427",
+      "id": 208624,
+      "name": "古澤里紗 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0427"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0427",
+      "checkedAt": "2026-11-30T15:42:16Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "9f2de4b2116d209317bff9a838ed3f90d25ffc52b785063fbf96100c349b5536",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 アクリルスタンド（仲間たちver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 504,
+    "identity": {
+      "code": "CS-0426",
+      "id": 208625,
+      "name": "古澤里紗 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0426"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0426",
+      "checkedAt": "2026-11-30T15:42:17Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "155d478ef7828dd473a9ae23d085ef406a6070ed87dcc776011e2b4684d135e7",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 505,
+    "identity": {
+      "code": "CS-0425",
+      "id": 208626,
+      "name": "古澤里紗 生誕祭2026 トレカ（古澤里紗 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0425"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0425",
+      "checkedAt": "2026-11-30T15:42:18Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "3a7196eb78ba10b04ed27380dfeefa8d920ebc65c79a20d3a0a04a51e42557d3",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 トレカ（古澤里紗 生誕衣装ver./全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 506,
+    "identity": {
+      "code": "CS-0424",
+      "id": 208627,
+      "name": "古澤里紗 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0424"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0424",
+      "checkedAt": "2026-11-30T15:42:19Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "62f4111fb08db35f3197b3f7978e73703af64140118b9cd24d09db4657e4374c",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 古澤里紗 生誕祭2026 アクリルスタンド（生誕衣装ver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 507,
+    "identity": {
+      "code": "CS-0423",
+      "id": 208628,
+      "name": "板倉可奈 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0423"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0423",
+      "checkedAt": "2026-11-30T15:42:20Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "ed0688550957df634c6b2a236991d14cd745069873004601ddd297e5c6ff36f7",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 アクリルスタンド（仲間たちver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 508,
+    "identity": {
+      "code": "CS-0422",
+      "id": 208629,
+      "name": "板倉可奈 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0422"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0422",
+      "checkedAt": "2026-11-30T15:42:21Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "d26e075a80083f6dd70011afa913a7424e227df78468e1e4032c9e104c1b6321",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 509,
+    "identity": {
+      "code": "CS-0421",
+      "id": 208630,
+      "name": "板倉可奈 生誕祭2026 トレカ（板倉可奈 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0421"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0421",
+      "checkedAt": "2026-11-30T15:42:22Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "4f69a67f84d06172bfecf59e82d40d2ebbb8185f1f3c981ef0661c080e36ee10",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 トレカ（板倉可奈 生誕衣装ver./全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 510,
+    "identity": {
+      "code": "CS-0420",
+      "id": 208631,
+      "name": "板倉可奈 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0420"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0420",
+      "checkedAt": "2026-11-30T15:42:23Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "1a0e89c8b7d704ccc3516af770f469716a7614e07f07ce0479b19ea4c1746366",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 板倉可奈 生誕祭2026 アクリルスタンド（生誕衣装ver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 511,
+    "identity": {
+      "code": "CS-0419",
+      "id": 208632,
+      "name": "梅田みゆ 生誕祭2026 アクリルスタンド（仲間たちver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0419"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0419",
+      "checkedAt": "2026-11-30T15:42:24Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "0b9d9918e6b04b15d18484b92d33286701367494037243144946f27ee484ee4e",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 アクリルスタンド（仲間たちver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 512,
+    "identity": {
+      "code": "CS-0418",
+      "id": 208633,
+      "name": "梅田みゆ 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0418"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0418",
+      "checkedAt": "2026-11-30T15:42:25Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "766e222e10681049065db302e93a3761f5a6ed527983be3d2922ea62bed1285f",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 トレカ（仲間たちver./全21種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 513,
+    "identity": {
+      "code": "CS-0417",
+      "id": 208634,
+      "name": "梅田みゆ 生誕祭2026 トレカ（梅田みゆ 生誕衣装ver./全5種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0417"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "포토카드·트레이딩카드",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 포토카드·트레이딩카드 품목을 제안합니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "General 양식에는 포토카드 전용 항목이 없어 문구/생활용품 후보를 확인해 주세요. 투명 카드 등 종이가 아닌 소재이면 추가 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0417",
+      "checkedAt": "2026-11-30T15:42:26Z",
+      "descriptionSha256": "3dd06fcacc5266f3d650ed56c55dd6a9ae89b6e8616b5b52bd5a177768cba53c",
+      "responseSha256": "144e841ed95277e93fb82f2456be54b4e2158a9794a7420aefbb53430269f3d4",
+      "material": "素材: 紙",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 トレカ（梅田みゆ 生誕衣装ver./全5種/ランダム）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 514,
+    "identity": {
+      "code": "CS-0416",
+      "id": 208635,
+      "name": "梅田みゆ 生誕祭2026 アクリルスタンド（生誕衣装ver.）",
+      "productUrl": "https://asobisystem.shop/products/CS-0416"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0416",
+      "checkedAt": "2026-11-30T15:42:27Z",
+      "descriptionSha256": "ec0f6e14273c8feefc5f47062992ec09603bfe312066a553f04e125617248aa5",
+      "responseSha256": "c5e0a85e9948f0cad4ca959c85d632d6e292857fe21efd24a279e2368b4d6822",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품명: 梅田みゆ 生誕祭2026 アクリルスタンド（生誕衣装ver.）"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 515,
+    "identity": {
+      "code": "KY-0004",
+      "id": 208956,
+      "name": "アクリルスタンド「キンレンカ」",
+      "productUrl": "https://asobisystem.shop/products/KY-0004"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "아크릴 스탠드·패널",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 아크릴 스탠드·패널 품목을 제안합니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KY-0004",
+      "checkedAt": "2026-11-30T15:42:28Z",
+      "descriptionSha256": "73c58d9e96afcf07a4b5eb3dfba51b9d6170c523eaa0be6d9206771899b67cff",
+      "responseSha256": "5e09981e1c823daee8793859c5e952798c36e41b34d069bbe7d3e5b14021ce61",
+      "material": "",
+      "facts": [
+        "공식 상품명: アクリルスタンド「キンレンカ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 516,
+    "identity": {
+      "code": "KY-0003",
+      "id": 208957,
+      "name": "ポストカード「30年先へ」",
+      "productUrl": "https://asobisystem.shop/products/KY-0003"
+    },
+    "status": "mapped",
+    "kind": "postcard",
+    "label": "엽서",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 엽서 품목을 제안합니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "140",
+      "label": "[목록통관] 엽서",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A142:C142"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KY-0003",
+      "checkedAt": "2026-11-30T15:42:29Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "ee5aa656d23136c90ee70b8b189ce6e2a088fbb8e0bd703098b00cedbd1af385",
+      "material": "",
+      "facts": [
+        "공식 상품명: ポストカード「30年先へ」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ポストカード"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 517,
+    "identity": {
+      "code": "KY-0002",
+      "id": 208958,
+      "name": "クリアファイル「激情」",
+      "productUrl": "https://asobisystem.shop/products/KY-0002"
+    },
+    "status": "mapped",
+    "kind": "clear_file",
+    "label": "클리어파일·서류 폴더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 클리어파일·서류 폴더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KY-0002",
+      "checkedAt": "2026-11-30T15:42:30Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "c3ae2204fb102a9a3773e0510644aebf9ca060df65333f9494a17450e949e4d5",
+      "material": "",
+      "facts": [
+        "공식 상품명: クリアファイル「激情」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "クリアファイル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 518,
+    "identity": {
+      "code": "KY-0001",
+      "id": 208959,
+      "name": "クリアファイル「船出」",
+      "productUrl": "https://asobisystem.shop/products/KY-0001"
+    },
+    "status": "mapped",
+    "kind": "clear_file",
+    "label": "클리어파일·서류 폴더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 클리어파일·서류 폴더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KY-0001",
+      "checkedAt": "2026-11-30T15:42:31Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "9024d6ab9733fe1c04494ddc1c3bc447dfae72c44c0dced71f40782ca1b19e55",
+      "material": "",
+      "facts": [
+        "공식 상품명: クリアファイル「船出」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "クリアファイル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 519,
+    "identity": {
+      "code": "MMK-00017",
+      "id": 208960,
+      "name": "ブックカバー",
+      "productUrl": "https://asobisystem.shop/products/MMK-00017"
+    },
+    "status": "mapped",
+    "kind": "book_cover",
+    "label": "책 커버·케이스",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 책 커버·케이스 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "책 자체가 아닌 커버입니다. 소재에 맞는 잡화 분류를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00017",
+      "checkedAt": "2026-11-30T15:42:33Z",
+      "descriptionSha256": "1cc4f0ac6b82d7bad0f1562323c23e08a0a74f888f8a4b9eeef6006231fb2686",
+      "responseSha256": "8a60f4aeb91ba7f4465dfffd851e94151a7422dddb83d6f1679f6cb64fb383de",
+      "material": "",
+      "facts": [
+        "공식 상품명: ブックカバー"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ブックカバー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 520,
+    "identity": {
+      "code": "MMK-00016",
+      "id": 208961,
+      "name": "アクリルコースター2",
+      "productUrl": "https://asobisystem.shop/products/MMK-00016"
+    },
+    "status": "mapped",
+    "kind": "acrylic_coaster",
+    "label": "아크릴 컵받침",
+    "reason": "공식 상품명과 상세의 아크릴 코스터 카테고리에 따라 플라스틱 주방용품으로 제안합니다.",
+    "jimpass": {
+      "code": "179",
+      "label": "주방 소품 (플라스틱)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+    },
+    "general": {
+      "code": "132",
+      "label": "[목록통관] 식기/주방용품 (플라스틱)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A134:C134"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00016",
+      "checkedAt": "2026-11-30T15:42:34Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "cb97489d1f57e4dfde5f910e207f87c4e12053708ba44d115722724b94383a78",
+      "material": "",
+      "facts": [
+        "공식 상품명과 상세의 아크릴 코스터 카테고리에 따라 플라스틱 주방용품으로 제안합니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルコースター"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 521,
+    "identity": {
+      "code": "MMK-00015",
+      "id": 208962,
+      "name": "アクリルコースター1",
+      "productUrl": "https://asobisystem.shop/products/MMK-00015"
+    },
+    "status": "mapped",
+    "kind": "acrylic_coaster",
+    "label": "아크릴 컵받침",
+    "reason": "공식 상품명과 상세의 아크릴 코스터 카테고리에 따라 플라스틱 주방용품으로 제안합니다.",
+    "jimpass": {
+      "code": "179",
+      "label": "주방 소품 (플라스틱)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+    },
+    "general": {
+      "code": "132",
+      "label": "[목록통관] 식기/주방용품 (플라스틱)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A134:C134"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00015",
+      "checkedAt": "2026-11-30T15:42:35Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "e2bdbc6f03d68074f551aafe254259fab087dc7c73649cb621fbb4bbe3d033f1",
+      "material": "",
+      "facts": [
+        "공식 상품명과 상세의 아크릴 코스터 카테고리에 따라 플라스틱 주방용품으로 제안합니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルコースター"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 522,
+    "identity": {
+      "code": "MMK-00014",
+      "id": 208963,
+      "name": "クリアファイル「白鯨」",
+      "productUrl": "https://asobisystem.shop/products/MMK-00014"
+    },
+    "status": "mapped",
+    "kind": "clear_file",
+    "label": "클리어파일·서류 폴더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 클리어파일·서류 폴더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00014",
+      "checkedAt": "2026-11-30T15:42:36Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "f1f5169eaa9ba99389119c3ad265bd070d6948b3786220e62feeb14e1ec9de71",
+      "material": "",
+      "facts": [
+        "공식 상품명: クリアファイル「白鯨」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "クリアファイル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 523,
+    "identity": {
+      "code": "MMK-00013",
+      "id": 208964,
+      "name": "クリアファイル「空想の日」",
+      "productUrl": "https://asobisystem.shop/products/MMK-00013"
+    },
+    "status": "mapped",
+    "kind": "clear_file",
+    "label": "클리어파일·서류 폴더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 클리어파일·서류 폴더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00013",
+      "checkedAt": "2026-11-30T15:42:37Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "5380c80fd60e314836be694b96e9dbce6ad6b1ff767791a248dcd4c1b37a2129",
+      "material": "",
+      "facts": [
+        "공식 상품명: クリアファイル「空想の日」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "クリアファイル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 524,
+    "identity": {
+      "code": "MMK-00012",
+      "id": 208965,
+      "name": "クリアファイル「いつものあの角で」",
+      "productUrl": "https://asobisystem.shop/products/MMK-00012"
+    },
+    "status": "mapped",
+    "kind": "clear_file",
+    "label": "클리어파일·서류 폴더",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 클리어파일·서류 폴더 품목을 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MMK-00012",
+      "checkedAt": "2026-11-30T15:42:38Z",
+      "descriptionSha256": "276589917796d6176fd0ad2487e17b0c0ac6da52cb24b3804b4fdec996e903dd",
+      "responseSha256": "3e6215706be83ec2d7a6a78bec42cd1d69229cc8cbf6952aa5defbe181830c23",
+      "material": "",
+      "facts": [
+        "공식 상품명: クリアファイル「いつものあの角で」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "クリアファイル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 525,
+    "identity": {
+      "code": "SH-00019",
+      "id": 209032,
+      "name": "トートバッグ「Venezia」",
+      "productUrl": "https://asobisystem.shop/products/SH-00019"
+    },
+    "status": "mapped",
+    "kind": "bag",
+    "label": "가방",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 가방 품목을 제안합니다.",
+    "jimpass": {
+      "code": "6",
+      "label": "가방 및 지갑",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "059",
+      "label": "[목록통관] 가방",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A61:C61"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "가죽제품이면 짐패스 7번입니다. 소재를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00019",
+      "checkedAt": "2026-11-30T15:42:39Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "982f3f1b49f5837f1e9e62d71db8d9ac587de617abeeb8f5296be3fee933b106",
+      "material": "",
+      "facts": [
+        "공식 상품명: トートバッグ「Venezia」"
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 526,
+    "identity": {
+      "code": "SH-00018",
+      "id": 209033,
+      "name": "Tシャツ10「10_Roma」",
+      "productUrl": "https://asobisystem.shop/products/SH-00018"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00018",
+      "checkedAt": "2026-11-30T15:42:40Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "2928a897fdb779b8625c821e3e75774b29fe3ab5e46a04084394d08d6e58ab90",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ10「10_Roma」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 527,
+    "identity": {
+      "code": "SH-00017",
+      "id": 209034,
+      "name": "Tシャツ9「09_Venezia」",
+      "productUrl": "https://asobisystem.shop/products/SH-00017"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00017",
+      "checkedAt": "2026-11-30T15:42:41Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "630f1d3c38d5ba0c6888aba3f61a7f28d105e831f6bab3bf84fdb775e055e75d",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ9「09_Venezia」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 528,
+    "identity": {
+      "code": "SH-00016",
+      "id": 209035,
+      "name": "Tシャツ8「08_Looking for cat」",
+      "productUrl": "https://asobisystem.shop/products/SH-00016"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00016",
+      "checkedAt": "2026-11-30T15:42:42Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "dd393b9f0433f90a430dfabb0c1c0d93e278db05d52c56854c86cbaca6cf1aea",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ8「08_Looking for cat」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 529,
+    "identity": {
+      "code": "SH-00015",
+      "id": 209036,
+      "name": "Tシャツ7「07_Seiseki sakuragaoka」",
+      "productUrl": "https://asobisystem.shop/products/SH-00015"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00015",
+      "checkedAt": "2026-11-30T15:42:43Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "23dd0aead11d625f64e7c74bd253f25600bf75954b787b3e1e311122a992b73d",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ7「07_Seiseki sakuragaoka」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 530,
+    "identity": {
+      "code": "SH-00014",
+      "id": 209037,
+      "name": "Tシャツ6「06_Beware of the dog」",
+      "productUrl": "https://asobisystem.shop/products/SH-00014"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00014",
+      "checkedAt": "2026-11-30T15:42:44Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "ade00752fa0f1b2cfe4a8a659aaf1f3af512dfc2a0fa9a0f1000da08dc6b74b4",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ6「06_Beware of the dog」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 531,
+    "identity": {
+      "code": "SH-00013",
+      "id": 209038,
+      "name": "Tシャツ5「05_Steep slope」",
+      "productUrl": "https://asobisystem.shop/products/SH-00013"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00013",
+      "checkedAt": "2026-11-30T15:42:45Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "407281f2db26c3664295684685b9af5a7c5b8324f30f0363b89ab3769171cf4c",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ5「05_Steep slope」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 532,
+    "identity": {
+      "code": "SH-00012",
+      "id": 209039,
+      "name": "Tシャツ4「04_Arrival」",
+      "productUrl": "https://asobisystem.shop/products/SH-00012"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00012",
+      "checkedAt": "2026-11-30T15:42:46Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "858b840558e74b2ac760acc6cd7b443ca6030ccce3d0a91fff7681c7a6462315",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ4「04_Arrival」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 533,
+    "identity": {
+      "code": "SH-00011",
+      "id": 209040,
+      "name": "Tシャツ3「03_Rain」",
+      "productUrl": "https://asobisystem.shop/products/SH-00011"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00011",
+      "checkedAt": "2026-11-30T15:42:47Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "e02ddcce900f5eae251b8e55e3a9608298a2919fda3d0e5ded6f2f5bcd324d16",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ3「03_Rain」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 534,
+    "identity": {
+      "code": "SH-00010",
+      "id": 209041,
+      "name": "Tシャツ2「02_Tokyo Tower」",
+      "productUrl": "https://asobisystem.shop/products/SH-00010"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00010",
+      "checkedAt": "2026-11-30T15:42:48Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "457041af1045dd2ba8024ed2112fef6b6ba09f95b8b722c1d2f29c52a1dc5458",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ2「02_Tokyo Tower」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 535,
+    "identity": {
+      "code": "SH-00009",
+      "id": 209042,
+      "name": "Tシャツ「01_Fussa」",
+      "productUrl": "https://asobisystem.shop/products/SH-00009"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00009",
+      "checkedAt": "2026-11-30T15:42:49Z",
+      "descriptionSha256": "5262f8d0065b5904a72ae1ef94c81e74016bb034a0eb309f053ce1ba3ba79c03",
+      "responseSha256": "9f4b698b80ebdb7ac1bbad30a28bc906cea3ce81c3432b459446c7745230e4cd",
+      "material": "",
+      "facts": [
+        "공식 상품명: Tシャツ「01_Fussa」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 536,
+    "identity": {
+      "code": "SH-00008",
+      "id": 209043,
+      "name": "ステッカー「Venezia」",
+      "productUrl": "https://asobisystem.shop/products/SH-00008"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00008",
+      "checkedAt": "2026-11-30T15:42:50Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "7b62a5d346518f8acaf6b52efdc04b4488fda1837f973096cd3c23abd6460751",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「Venezia」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 537,
+    "identity": {
+      "code": "SH-00007",
+      "id": 209044,
+      "name": "ステッカー「ROMA」",
+      "productUrl": "https://asobisystem.shop/products/SH-00007"
+    },
+    "status": "mapped",
+    "kind": "sticker_material_unconfirmed",
+    "label": "스티커",
+    "reason": "공식 상품명에서 스티커를 확인했습니다. 상세에 바탕 소재가 기재되지 않아 문구·잡화를 제안합니다.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "바탕 재질과 접착 방식을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SH-00007",
+      "checkedAt": "2026-11-30T15:42:51Z",
+      "descriptionSha256": "03dac267b84f449d4505159a2183b948eb878560f37cc9309308ba63f64fe788",
+      "responseSha256": "004b5843dd07cba32d0bd30424983249c17be49aba336256324911f7fe553f03",
+      "material": "",
+      "facts": [
+        "공식 상품명: ステッカー「ROMA」"
+      ],
+      "sourceCategories": [
+        {
+          "name": "ステッカー"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 538,
+    "identity": {
+      "code": "AGL-00213",
+      "id": 209092,
+      "name": "【青春部限定】かんかん照りの昼は怖いTシャツ〜SUZUKA Birthbay Item〜",
+      "productUrl": "https://asobisystem.shop/products/AGL-00213"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "의류",
+    "reason": "공식 상세 상품명에 표시된 물품 종류를 기준으로 의류 품목을 제안합니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/AGL-00213",
+      "checkedAt": "2026-11-30T15:42:52Z",
+      "descriptionSha256": "00ac2a992d3ef98bb21a07872966c63156676f5fb69f34c0c0a43731d888b24a",
+      "responseSha256": "6fedaae9c812a0858ff2f939ffa7cc0fca97f3dc18e4b700a6014d3bbba5e30e",
+      "material": "",
+      "facts": [
+        "공식 상품명: 【青春部限定】かんかん照りの昼は怖いTシャツ〜SUZUKA Birthbay Item〜"
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 539,
+    "identity": {
+      "code": "AGL-00212",
+      "id": 209095,
+      "name": "【青春部限定】おいでおいでパンティ/レディース〜SUZUKA Birthbay Item〜",
+      "productUrl": "https://asobisystem.shop/products/AGL-00212"
+    },
+    "status": "mapped",
+    "kind": "underwear",
+    "label": "속옷",
+    "reason": "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "8",
+      "label": "브래지어, 거들 등 속옷",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "056",
+      "label": "[목록통관] 언더웨어",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A58:C58"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 조성은 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/AGL-00212",
+      "checkedAt": "2026-11-30T15:42:54Z",
+      "descriptionSha256": "688bb0a3997df7e313bafff9e16fe412ad124df09335b60f93b80747e9b53751",
+      "responseSha256": "00c50fcabdfc08bb8cb63c6b61e445306811f3d8375d1a73441cb13758c81fd2",
+      "material": "",
+      "facts": [
+        "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アパレル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 540,
+    "identity": {
+      "code": "AGL-00211",
+      "id": 209098,
+      "name": "【青春部限定】おいでおいでパンティ/メンズ〜SUZUKA Birthbay Item〜",
+      "productUrl": "https://asobisystem.shop/products/AGL-00211"
+    },
+    "status": "mapped",
+    "kind": "underwear",
+    "label": "속옷",
+    "reason": "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "8",
+      "label": "브래지어, 거들 등 속옷",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "056",
+      "label": "[목록통관] 언더웨어",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A58:C58"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 조성은 상세에 명시되지 않았습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/AGL-00211",
+      "checkedAt": "2026-11-30T15:42:54Z",
+      "descriptionSha256": "57d83ce7c7c0c0420d700361f16b4d4b9acfd6b68c285fe081f19a6043aea3e9",
+      "responseSha256": "2a91ebcc10e3d84cc7af2b22c2bdebe341122708aaf5beb49dd833ea78cc342d",
+      "material": "",
+      "facts": [
+        "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アパレル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 541,
+    "identity": {
+      "code": "LARME-003",
+      "id": 205876,
+      "name": "O-3 ランダムクリアカード MINT（全9種）",
+      "productUrl": "https://asobisystem.shop/products/LARME-003"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 수집 카드",
+    "reason": "변경된 공식 상품명과 상세에서 63 × 88 mm 크기의 폴리프로필렌(PP) 투명 카드를 확인했습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/LARME-003",
+      "checkedAt": "2026-11-30T15:42:56Z",
+      "descriptionSha256": "dc3f93ed104b833ddf230ab272675b663c81f93c606f889412fedc5acd9257e9",
+      "responseSha256": "16f9d0047201b28b15f688d59a0c2f1b73cb021fb908acfd1c612adc5e654e4b",
+      "material": "素材: PP",
+      "facts": [
+        "변경된 공식 상품명과 상세에서 63 × 88 mm 크기의 폴리프로필렌(PP) 투명 카드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "KAWAII LAB."
+        }
+      ]
+    }
   }
 ];

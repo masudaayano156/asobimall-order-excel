@@ -154,6 +154,47 @@ def collect_image_urls(value):
     return found
 
 
+def preserve_previous_catalog_data(result, previous):
+    """Keep verified aliases/galleries for the same public identity.
+
+    A renamed product needs a freshly captured primary English title, but old
+    display titles and image URLs still help match previously placed orders.
+    Never carry this history across a changed ID, SKU or product route.
+    """
+    old_by_id = {str(product.get("id")): product for product in previous.get("products", [])}
+    stats = {"retainedEnglishProducts": 0, "preservedAliasProducts": 0,
+             "preservedGalleryProducts": 0, "renamedIdentityProducts": 0}
+    for product in result.get("products", []):
+        old = old_by_id.get(str(product.get("id")))
+        if not old or any(product.get(field) != old.get(field) for field in ("code", "slug", "productUrl")):
+            continue
+        old_images = [image for image in [*(old.get("images") or []), old.get("imageUrl")] if safe_image(image)]
+        images = list(dict.fromkeys([image for image in [product.get("imageUrl"), *(product.get("images") or []), *old_images] if safe_image(image)]))
+        if len(images) > len(product.get("images") or []):
+            stats["preservedGalleryProducts"] += 1
+        product["images"] = images
+        aliases = list(product.get("aliases") or [])
+        for alias in [*(old.get("aliases") or []), old.get("name"), old.get("enName")]:
+            if isinstance(alias, str) and alias.strip() and alias not in aliases:
+                aliases.append(alias)
+        if aliases != product.get("aliases"):
+            stats["preservedAliasProducts"] += 1
+        product["aliases"] = aliases
+        if old.get("enAliasSources"):
+            product["enAliasSources"] = old["enAliasSources"]
+        unchanged_source = old.get("name") == product.get("name") and old.get("enSourceName") == product.get("name")
+        if unchanged_source and old.get("enName"):
+            for field in ("enName", "enSourceName", "enTranslation"):
+                if field in old:
+                    product[field] = old[field]
+            stats["retainedEnglishProducts"] += 1
+        else:
+            for field in ("enName", "enSourceName", "enTranslation"):
+                product.pop(field, None)
+            stats["renamedIdentityProducts"] += 1
+    return stats
+
+
 def crawl(args):
     client = PublicCatalogClient(args.delay)
     client.load_robots(STOREFRONT)
@@ -270,22 +311,13 @@ def main():
         print(json.dumps(coverage, ensure_ascii=False, indent=2), file=sys.stderr)
         print("Incomplete crawl; existing catalog preserved. --allow-partial explicitly permits incomplete snapshots.", file=sys.stderr)
         return 1
-    # Preserve verified English aliases when a public product's source name has
-    # not changed. New/renamed titles are enriched separately through the same
-    # Google widget used by the storefront, never guessed during the crawl.
+    # Preserve verified display history without pretending a renamed source
+    # title has already received a fresh primary English translation.
     if args.output.exists():
         previous = json.loads(args.output.read_text(encoding="utf-8"))
-        previous_products = {str(product.get("id")): product for product in previous.get("products", [])}
-        retained = 0
-        for product in result["products"]:
-            old = previous_products.get(str(product.get("id")))
-            if not old or old.get("name") != product.get("name") or old.get("enSourceName") != product.get("name") or not old.get("enName"):
-                continue
-            for field in ("enName", "enSourceName", "enTranslation", "enAliasSources"):
-                if field in old:
-                    product[field] = old[field]
-            product["aliases"] = list(dict.fromkeys([*product["aliases"], *(old.get("aliases") or []), old["enName"]]))
-            retained += 1
+        history = preserve_previous_catalog_data(result, previous)
+        retained = history["retainedEnglishProducts"]
+        result["coverage"]["preservedPreviousData"] = history
         if retained:
             result["englishCoverage"] = {**previous.get("englishCoverage", {}),
                 "complete": retained == len(result["products"]), "expectedProducts": len(result["products"]),

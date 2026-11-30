@@ -33,7 +33,7 @@ const sourceFiles = [
   'dist/classification-coverage.json', 'scripts/build-product-classifications.mjs',
   'scripts/merge-classification-reviews.mjs', 'scripts/fetch_classification_details.py', 'scripts/crawl_catalog.py',
   'dist/exporter.mjs', 'dist/navigation.mjs', 'dist/postcode.mjs', 'dist/postcode-search.html', 'dist/item-name.mjs',
-  'dist/product-picker.mjs', 'dist/product-picker.css', 'scripts/build_thumbnails.py', 'dist/phone.mjs',
+  'dist/product-picker.mjs', 'dist/product-picker.css', 'scripts/build_thumbnails.py', 'dist/phone.mjs', 'tests/order-sections.test.mjs',
   'dist/order-sections.mjs', 'dist/order-sections.css', 'scripts/apply-mixed-goods-policy.mjs',
   'dist/jimpass-name.mjs',
   'dist/download-review.mjs', 'dist/download-review.css',

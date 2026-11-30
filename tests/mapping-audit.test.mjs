@@ -15,7 +15,10 @@ const rows = catalog.products.map(product => {
 });
 
 test('all catalog proposals resolve to the correct provider codebooks and no goods use generic steel/plastic ETC', () => {
-  assert.equal(rows.length, 2997);
+  assert.equal(catalog.coverage.complete, true);
+  assert.equal(rows.length, catalog.coverage.expectedProducts);
+  assert.equal(rows.length, registry.reviewScope.catalogProducts);
+  assert.equal(new Set(rows.map(({product}) => product.id)).size, rows.length);
   for (const {product, classification: c} of rows) {
     if (c.nonPhysical) continue;
     if (c.jimpassCode) {
@@ -52,4 +55,18 @@ test('published all-provider coverage counts match live catalog proposals and ex
   assert.equal(report.providerCoverage.postmall.proposed, rows.filter(r => !r.classification.nonPhysical && r.hs).length);
   assert.equal(report.providerCoverage.excludedNonPhysical, rows.filter(r => r.classification.nonPhysical).length);
   assert.equal(report.products.length, rows.length);
+});
+
+test('reviewed postcard frames, photo albums and dimensional stickers do not receive print or flat-film HS codes', () => {
+  const byCode = new Map(rows.map(row => [row.product.code, row]));
+  for (const [code, kind] of [['HC-075','acrylic_photo_frame'], ['HC-076','acrylic_photo_frame'], ['CS-0383','photo_holder'], ['CS-0382','dimensional_sticker']]) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.kind, kind, code);
+    assert.equal(row.classification.source, 'product-detail', code);
+    assert.equal(row.hs, null, code);
+  }
+  assert.equal(byCode.get('FZ-00711').classification.generalCode, '130');
+  assert.equal(byCode.get('CS-0408').hs.code, '691200');
+  assert.equal(byCode.get('LARME-003').classification.evidence.material, '素材: PP');
+  assert.equal(byCode.get('LARME-003').hs, null);
 });

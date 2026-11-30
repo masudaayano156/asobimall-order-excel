@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { parseOrders } from '../dist/parser.mjs';
+import { parseOrders, editableItemOptions } from '../dist/parser.mjs';
 import { findMatches } from '../dist/catalog-match.mjs';
 import { classifyProduct } from '../dist/categories.mjs';
 import { exportWorkbook } from '../dist/exporter.mjs';
@@ -129,6 +129,21 @@ function numericValue(xml, address) {
   assert.doesNotMatch(cell, /t="(?:inlineStr|s|str)"/, `${address} must be stored as a number.`);
   return Number(cell.match(/<v>([^<]+)<\/v>/)?.[1]);
 }
+
+test('member and size reach distinct workbook cells in each forwarder that supports both fields', async () => {
+  const parsed = parseOrders('Order No. SAMPLE-MEMBER-SIZE\nmerchandise\nSAMPLE MEMBER T SHIRT\nMember: Ayano Masuda\nSize: L\nProduct amount: ¥1200\nquantity: 1');
+  assert.deepEqual(parsed.warnings, []);
+  const [item] = parsed.orders[0].items;
+  const row = {...item, ...editableItemOptions(item), unitPrice: item.amount};
+  for (const [template, memberCell, sizeCell] of [['jimpass','C2','D2'], ['general','AN11','AO11'], ['postmall','X4','Y4']]) {
+    const templateBytes = templates[template] ?? new Uint8Array(await fs.readFile(new URL('../dist/templates/postmall.xlsx', import.meta.url)));
+    const config = configs[template] ?? (template === 'postmall' ? JSON.parse(await fs.readFile(new URL('../dist/postmall-config.json', import.meta.url), 'utf8')) : undefined);
+    const files = unzipSync(exportWorkbook({template, templateBytes, config, items: [row], profile: syntheticProfile}));
+    const xml = strFromU8(files['xl/worksheets/sheet1.xml']);
+    assert.equal(textValue(xml, memberCell), 'Ayano Masuda', template);
+    assert.equal(textValue(xml, sizeCell), 'L', template);
+  }
+});
 
 test('real catalog uniquely resolves both English source names without image evidence', () => {
   const order = parsedOrder();

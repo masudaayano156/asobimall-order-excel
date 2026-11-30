@@ -18,6 +18,18 @@ export function safeUrl(value, kind = 'product') {
   }
 }
 
+function productPath(value) {
+  const safe = safeUrl(value);
+  if (!safe) return '';
+  const path = new URL(safe).pathname;
+  const match = /^\/products\/([^/]+)\/?$/.exec(path);
+  if (!match) return '';
+  try {
+    const slug = decodeURIComponent(match[1]);
+    return /[/\\?#]/.test(slug) ? '' : slug;
+  } catch { return ''; }
+}
+
 function imageIdentity(value) {
   const safe = safeUrl(value, 'image');
   if (!safe) return '';
@@ -116,6 +128,7 @@ export function findMatches(item, products) {
   if (!item || !Array.isArray(products)) return [];
   const name = normalizedName(item.name);
   const image = imageIdentity(item.imageUrl);
+  const sourcePath = productPath(item.productUrl);
   const sourceTokens = tokens(name);
   const sourceKind = objectKind(name);
   const entries = products.filter(product => product && typeof product === 'object' && safeUrl(product.productUrl))
@@ -124,6 +137,7 @@ export function findMatches(item, products) {
       const images = [product.imageUrl, ...(Array.isArray(product.images) ? product.images : [])].map(imageIdentity).filter(Boolean);
       return {
         product, index, names,
+        urlMatch: Boolean(sourcePath && sourcePath === productPath(product.productUrl)),
         tokenSets: names.map(tokens),
         kind: objectKind(normalizedName(product.name)) || names.map(objectKind).find(Boolean) || '',
         imageMatch: Boolean(image && images.includes(image)),
@@ -145,15 +159,22 @@ export function findMatches(item, products) {
   const imageMatches = entries.filter(entry => entry.imageMatch);
   const nameMatches = entries.filter(entry => entry.nameMatch);
   let automatic = null;
-  if (imageMatches.length === 1) automatic = imageMatches[0];
+  if (sourcePath) {
+    const linked = entries.filter(entry => entry.urlMatch);
+    if (linked.length === 1) {
+      const candidate = linked[0];
+      if ((!imageMatches.length || candidate.imageMatch) && (!nameMatches.length || candidate.nameMatch)) automatic = candidate;
+    }
+  } else if (imageMatches.length === 1) automatic = imageMatches[0];
   else if (imageMatches.length > 1) {
     const namedImageMatches = imageMatches.filter(entry => entry.nameMatch);
     if (namedImageMatches.length === 1) automatic = namedImageMatches[0];
   } else if (nameMatches.length === 1) automatic = nameMatches[0];
 
-  return entries.filter(entry => entry.imageMatch || entry.nameMatch || entry.similarity >= 0.35 || entry.weightedSimilarity >= 0.35)
+  return entries.filter(entry => entry.urlMatch || entry.imageMatch || entry.nameMatch || entry.similarity >= 0.35 || entry.weightedSimilarity >= 0.35)
     .map(entry => {
       const exact = entry === automatic;
+      if (entry.urlMatch) return {product: entry.product, score: 100, reason: exact ? '공식 상품 URL 일치' : '공식 URL과 다른 상품 정보가 있어 확인이 필요합니다', exact, index: entry.index};
       const penalty = kindPenalty(sourceKind, entry.kind);
       const score = entry.imageMatch ? (exact ? 100 : 98) : entry.nameMatch ? (exact ? 96 : 94) : Math.max(0, Math.min(89, Math.round(30 + entry.weightedSimilarity * 59)) - penalty);
       const reason = entry.imageMatch
