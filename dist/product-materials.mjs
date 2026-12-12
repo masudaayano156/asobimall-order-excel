@@ -2,6 +2,570 @@
 export const PRODUCT_MATERIALS = [
   {
     "identity": {
+      "id": 210316,
+      "code": "FZ-00728",
+      "name": "FRUITS ZIPPER ランダムトレーディングカード -プリンセスルック costume edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00728"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00728",
+    "checkedAt": "2026-12-12T05:24:29Z",
+    "descriptionSha256": "652721dd7ec9b3088f8848f7dc24f304af544f32422eba6579a54842a800f856",
+    "responseSha256": "c9d0c7236a041832b122aa9c4dbac097e2a30cc381cfc24c7957b932045bd150"
+  },
+  {
+    "identity": {
+      "id": 210315,
+      "code": "CT-00380",
+      "name": "CANDY TUNE ランダムトレーディングカード -SOUI Knit 衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00380"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00380",
+    "checkedAt": "2026-12-12T05:24:30Z",
+    "descriptionSha256": "b548591fc6923c7e34e25ddb897dc47788aba50ad2c5359e34d8a054db4660c9",
+    "responseSha256": "8816652ec396338cfbddcc45d99d5f6e4e73edf74ce9a248d3dcefb0d6aea7fe"
+  },
+  {
+    "identity": {
+      "id": 210314,
+      "code": "SS-0261",
+      "name": "SWEET STEADY ランダムトレーディングカード -サマーエレガント衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0261"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0261",
+    "checkedAt": "2026-12-12T05:24:31Z",
+    "descriptionSha256": "c2b0aeabbc4bb5ed1b4f5fccd05974ca5daba2a2f0e6b2ee67d6d8d915c4f0bb",
+    "responseSha256": "5525617d2395adb15c1b2bba5bebb59cac5dac1709cfd35e82265994f29428c5"
+  },
+  {
+    "identity": {
+      "id": 210313,
+      "code": "CS-0433",
+      "name": "CUTIE STREET ランダムトレーディングカード ver.19（全24種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/CS-0433"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0433",
+    "checkedAt": "2026-12-12T05:24:32Z",
+    "descriptionSha256": "a8b98b7332ba2ab5159d4332aa8f294ef251d23ded9ecfc3b5e1ff9d4e469e2e",
+    "responseSha256": "7a379ef852a3f1e1361f86d4feba7f6ba748ae77ade7883fc93fa79c13f5ddfa"
+  },
+  {
+    "identity": {
+      "id": 210312,
+      "code": "MS-00047",
+      "name": "MORE STAR ランダムトレーディングカード -Dreamy衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/MS-00047"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-00047",
+    "checkedAt": "2026-12-12T05:24:33Z",
+    "descriptionSha256": "bbadb75807abaaaebd634f67b51d56ca8db53f0d72b29fef7249b47be1570bd9",
+    "responseSha256": "17b6e315c75c917e96a18fe775da9f78ef508bcacb2c11737c2169e91c864cb9"
+  },
+  {
+    "identity": {
+      "id": 210311,
+      "code": "FZ-00729",
+      "name": "FRUITS ZIPPER クリアトレーディングカード -プリンセスルック costume edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00729"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00729",
+    "checkedAt": "2026-12-12T05:24:34Z",
+    "descriptionSha256": "2e2a580214a63210a8139032dca9b4230f9e4ce0a075004fda538bcac0cc4726",
+    "responseSha256": "f34a7789a5d83e5285ae3a51f3b99658bff4bec7c0e1570388e5c41831773c7b"
+  },
+  {
+    "identity": {
+      "id": 210310,
+      "code": "CT-00381",
+      "name": "CANDY TUNE クリアトレーディングカード -SOUI Knit 衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CT-00381"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00381",
+    "checkedAt": "2026-12-12T05:24:35Z",
+    "descriptionSha256": "3abddac7f087be1cb32f6dff81c519ce0621e15dd65e84a668397b2183b01606",
+    "responseSha256": "7ab14a634ac99663b951558bed0f0daf576ebbfab54a0f9953c35176d87f1259"
+  },
+  {
+    "identity": {
+      "id": 210309,
+      "code": "SS-0262",
+      "name": "SWEET STEADY クリアトレーディングカード -サマーエレガント衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/SS-0262"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0262",
+    "checkedAt": "2026-12-12T05:24:36Z",
+    "descriptionSha256": "334218b741daa800a8156dbb24decc67c52f6e05cfe58b29cf3ed4c289bf5b8e",
+    "responseSha256": "7244f52536efe282bba25e426932141df598a88d72380af0e1bcf186fc359f87"
+  },
+  {
+    "identity": {
+      "id": 210308,
+      "code": "CS-0434",
+      "name": "CUTIE STREET クリアトレーディングカード -CUTIE LAND衣装 edition-（全8種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0434"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0434",
+    "checkedAt": "2026-12-12T05:24:37Z",
+    "descriptionSha256": "1a8bc4d84a26377875acd7d31e9e82a54a7826483f1aaa93ccfca7042bbca415",
+    "responseSha256": "f75014f1751e902596acb755d5fc05454634f7403206959cc57afeea0f2c0149"
+  },
+  {
+    "identity": {
+      "id": 210307,
+      "code": "MS-00048",
+      "name": "MORE STAR クリアトレーディングカード -Dreamy衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/MS-00048"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-00048",
+    "checkedAt": "2026-12-12T05:24:39Z",
+    "descriptionSha256": "d59aa3a60b06bc7536677f30714b64926b9abf89afab7e84ba67dc8be1bc3399",
+    "responseSha256": "9ce942e16887690b63240533913210c6c13175e94ce71d0f00a4e4dba65da494"
+  },
+  {
+    "identity": {
+      "id": 210301,
+      "code": "KL-0030",
+      "name": "5EVER KAWAII OSHI API Tee/XL",
+      "productUrl": "https://asobisystem.shop/products/KL-0030"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KL-0030",
+    "checkedAt": "2026-12-12T05:24:45Z",
+    "descriptionSha256": "77baddf790e7cec7e23a09ae29ca3e53a68bf71df18c52c7b0fff993c5ce3496",
+    "responseSha256": "00584987f6a14a692edf90666aea44a2d16cd05163c8b3a4c12c6b576f67f891"
+  },
+  {
+    "identity": {
+      "id": 210298,
+      "code": "KL-0031",
+      "name": "5EVER KAWAII OSHI API TOWEL",
+      "productUrl": "https://asobisystem.shop/products/KL-0031"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KL-0031",
+    "checkedAt": "2026-12-12T05:24:46Z",
+    "descriptionSha256": "95668792fc605f3a024b26666bd7bae76d557ef5a142210131bfef186c3e262d",
+    "responseSha256": "ef15f174ca436fb1bcf785ac5176140fbc1b70be7237e78cc2153ee97f696cf2"
+  },
+  {
+    "identity": {
+      "id": 210293,
+      "code": "FZ-00731",
+      "name": "FRUITS ZIPPER ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/FZ-00731"
+    },
+    "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00731",
+    "checkedAt": "2026-12-12T05:24:47Z",
+    "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+    "responseSha256": "aabcb375ab01e9918a6141bba5158b9da8365f1ed71b38e509ac9830b4ce67ee"
+  },
+  {
+    "identity": {
+      "id": 210290,
+      "code": "CT-00383",
+      "name": "CANDY TUNE ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/CT-00383"
+    },
+    "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00383",
+    "checkedAt": "2026-12-12T05:24:49Z",
+    "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+    "responseSha256": "5b5b564ff9934ed4d02eef11829f3904c38742f47fc968f9abe66cb47c0a8df6"
+  },
+  {
+    "identity": {
+      "id": 210287,
+      "code": "SS-0264",
+      "name": "SWEET STEADY ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/SS-0264"
+    },
+    "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0264",
+    "checkedAt": "2026-12-12T05:24:50Z",
+    "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+    "responseSha256": "82dc898743758d9df2d560185c6182b0cecd185eb039637beea9f28077c979b7"
+  },
+  {
+    "identity": {
+      "id": 210285,
+      "code": "CS-0436",
+      "name": "CUTIE STREET ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/CS-0436"
+    },
+    "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0436",
+    "checkedAt": "2026-12-12T05:24:51Z",
+    "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+    "responseSha256": "9a7af1e3cdaefb7159272a71f8a114ea237eddd5625abbacdb4f2c0c1ec0efac"
+  },
+  {
+    "identity": {
+      "id": 210282,
+      "code": "MS-00050",
+      "name": "MORE STAR ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/MS-00050"
+    },
+    "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-00050",
+    "checkedAt": "2026-12-12T05:24:52Z",
+    "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+    "responseSha256": "ec8b1c76ebbf06ab5eaabff91a54fd1e9617b604281b64576678369fa23badbd"
+  },
+  {
+    "identity": {
+      "id": 165161,
+      "code": "FZ-00380",
+      "name": "復刻 FRUITS ZIPPER定番タオル",
+      "productUrl": "https://asobisystem.shop/products/FZ-00380"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00380",
+    "checkedAt": "2026-12-12T05:25:07Z",
+    "descriptionSha256": "228a051326f68066328f1e44831438de454f1e99e37603f2747372c9fad7342b",
+    "responseSha256": "03978fa48421e8fe81927bb08183748f43bbfe94d3670588bba264f8cdd7bafc"
+  },
+  {
+    "identity": {
+      "id": 211142,
+      "code": "CT-00385",
+      "name": "CANDY TUNE 定番タオル ver.4",
+      "productUrl": "https://asobisystem.shop/products/CT-00385"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00385",
+    "checkedAt": "2026-12-12T05:24:53Z",
+    "descriptionSha256": "1b5286cf79c26a741e12455415dea21328c8d4511553703de6afe02fd6239b85",
+    "responseSha256": "61dbbdd50d74aa6dec480ca4bcb962a19bcf206b52a1c7133fa3d93f0552bcfb"
+  },
+  {
+    "identity": {
+      "id": 157456,
+      "code": "CS-0005",
+      "name": "CUTIE STREET 定番タオル",
+      "productUrl": "https://asobisystem.shop/products/CS-0005"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0005",
+    "checkedAt": "2026-12-12T05:25:08Z",
+    "descriptionSha256": "e97466be4c989cfb21a3b072b458c3c48751aadfc2faa285cbbd341f023ccc60",
+    "responseSha256": "c4bc174a6e9aa95f9810ccc3c3a105a83bae19281a40edd7ccb53ba6a277a26f"
+  },
+  {
+    "identity": {
+      "id": 144421,
+      "code": "FZ-00186",
+      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT",
+      "productUrl": "https://asobisystem.shop/products/FZ-00186"
+    },
+    "material": "素材: PC、ABS、シリコン",
+    "facts": [
+      "付属あり(アルカリ単4電池3本使用)"
+    ],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00186",
+    "checkedAt": "2026-10-31T09:19:29Z",
+    "descriptionSha256": "de52a12ac973ad353cbf0e234d6104af2c7bca9a2dfd069a9e206668fa888bca",
+    "responseSha256": "b2330369ff4b7bff3aa445f4e8b0239218b789cc4826467df4ffc3baf1be57b0"
+  },
+  {
+    "identity": {
+      "id": 210269,
+      "code": "KL-0032",
+      "name": "5EVER KAWAII Tee/BLACK",
+      "productUrl": "https://asobisystem.shop/products/KL-0032"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KL-0032",
+    "checkedAt": "2026-12-12T05:24:56Z",
+    "descriptionSha256": "b3c128fc443668590498cf1a1d57127a6c98f188bf6a76429052183a7ff3969e",
+    "responseSha256": "a6cd5e83728e8758cb11d8e58af1f06070cb5426aff25dd245f61a1bbf394563"
+  },
+  {
+    "identity": {
+      "id": 210266,
+      "code": "KL-0033",
+      "name": "5EVER KAWAII Tee/WHITE",
+      "productUrl": "https://asobisystem.shop/products/KL-0033"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KL-0033",
+    "checkedAt": "2026-12-12T05:24:57Z",
+    "descriptionSha256": "b3c128fc443668590498cf1a1d57127a6c98f188bf6a76429052183a7ff3969e",
+    "responseSha256": "2a6fdba1b5942de7d4f847e163c7b121546e953151557633fadcae4e54ab0983"
+  },
+  {
+    "identity": {
+      "id": 210263,
+      "code": "KL-0034",
+      "name": "5EVER KAWAII TOWEL",
+      "productUrl": "https://asobisystem.shop/products/KL-0034"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KL-0034",
+    "checkedAt": "2026-12-12T05:24:58Z",
+    "descriptionSha256": "7e0b473fdefc4d92ddf21da52abbb2ef25de4c83e0565d8b9bb94141d77ddea8",
+    "responseSha256": "337c85cb6fb3f89a47a5cc8ae4e8d9f399f0d150a07b612e2be17ff90c941a27"
+  },
+  {
+    "identity": {
+      "id": 210259,
+      "code": "FZ-00732",
+      "name": "FRUITS ZIPPER メンバー別アクスタ -プリンセスルック costume edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00732"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00732",
+    "checkedAt": "2026-12-12T05:25:00Z",
+    "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+    "responseSha256": "641e171ac9a8d2246c526e82cf1b4173acfbaec1ba2d2313f1aa046da5cfcf4c"
+  },
+  {
+    "identity": {
+      "id": 210255,
+      "code": "CT-00384",
+      "name": "CANDY TUNE メンバー別アクスタ -SOUI Knit 衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00384"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00384",
+    "checkedAt": "2026-12-12T05:25:01Z",
+    "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+    "responseSha256": "e90fa02ad73d1cac2db95be0c9a848928e53d4c0f236c4c74361eec3e7b73bde"
+  },
+  {
+    "identity": {
+      "id": 210250,
+      "code": "SS-0265",
+      "name": "SWEET STEADY メンバー別アクスタ -サマーエレガント衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0265"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0265",
+    "checkedAt": "2026-12-12T05:25:02Z",
+    "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+    "responseSha256": "cb342320094db5bf11f34b8f30000471d4f9df1255f1b5a1ff415211fcdb9ec5"
+  },
+  {
+    "identity": {
+      "id": 210249,
+      "code": "CS-0437",
+      "name": "CUTIE STREET メンバー別アクスタ -CUTIE LAND衣装 edition-（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0437"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0437",
+    "checkedAt": "2026-12-12T05:25:03Z",
+    "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+    "responseSha256": "3be9aa7865372d4424bf670720e8fc2c0b5ecaaf8a09a83e3ec3436c53eb4976"
+  },
+  {
+    "identity": {
+      "id": 210247,
+      "code": "MS-00051",
+      "name": "MORE STAR メンバー別アクスタ -Dreamy衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/MS-00051"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-00051",
+    "checkedAt": "2026-12-12T05:25:04Z",
+    "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+    "responseSha256": "1627e60918ecb7ab783e9197b6733376b5f29c423db2ff4676f7748069dc8502"
+  },
+  {
+    "identity": {
+      "id": 202865,
+      "code": "CT-00358",
+      "name": "CANDY CIRCUS フェイスタオル",
+      "productUrl": "https://asobisystem.shop/products/CT-00358"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00358",
+    "checkedAt": "2026-10-31T09:17:37Z",
+    "descriptionSha256": "270ffbc4863fefe6d6e7f373d8009d6c3a6f29c0124cc417080df727079fb7de",
+    "responseSha256": "ab01cb033e874f7d3892a5ec81a36b819919279ba679e35c4fb6ed52ab0e7c17"
+  },
+  {
+    "identity": {
+      "id": 202862,
+      "code": "CT-00359",
+      "name": "CANDY TUNE ランダムクリアトレーディングカード ver.3[全21種]",
+      "productUrl": "https://asobisystem.shop/products/CT-00359"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00359",
+    "checkedAt": "2026-10-31T09:16:08Z",
+    "descriptionSha256": "f0f998e59cfb80b7354a6542d76dad97687093e29c531fc412c161861e5b89f6",
+    "responseSha256": "80c72746a460b5f61c088c67aa13f98e33a77c1d2570baa06900828991271fdd"
+  },
+  {
+    "identity": {
+      "id": 202837,
+      "code": "CT-00363",
+      "name": "CANDY TUNE OSHI API Tote/CT ver.",
+      "productUrl": "https://asobisystem.shop/products/CT-00363"
+    },
+    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00363",
+    "checkedAt": "2026-10-31T09:19:14Z",
+    "descriptionSha256": "8e5542e7ae87877ac0e7e70e3b13a087f849af1a644d1cbd9dd376cdc163f534",
+    "responseSha256": "f6978cd1720cc178840f54e391a02f67375ac5779c52dea4de6e1b4e9f2f5f99"
+  },
+  {
+    "identity": {
+      "id": 202836,
+      "code": "CT-00364",
+      "name": "CANDY TUNE OSHI API UNIFORM/CT ver.",
+      "productUrl": "https://asobisystem.shop/products/CT-00364"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00364",
+    "checkedAt": "2026-10-31T09:12:15Z",
+    "descriptionSha256": "f448ab0ad7771afac455717b56ed7f98299ba0fafddd1ae9e203ae020d809d38",
+    "responseSha256": "2a80a194a8461c60db8d2bad7a607f954e8237fc322ee3551f3ea4a25e929fcb"
+  },
+  {
+    "identity": {
+      "id": 178812,
+      "code": "CT-00242",
+      "name": "CANDY TUNE OSHI API UNIFORM",
+      "productUrl": "https://asobisystem.shop/products/CT-00242"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00242",
+    "checkedAt": "2026-10-31T09:10:56Z",
+    "descriptionSha256": "f61bc5264c0af96284e4f736f5587f745e28cd04efe385c473eb6c86b23ae5f5",
+    "responseSha256": "45b9b93a2c97d044f290963151105a6531fe43e70c8b717fa8006888f4e34b99"
+  },
+  {
+    "identity": {
+      "id": 178823,
+      "code": "CT-00231",
+      "name": "CANDY TUNE OSHI API Tee ver.4",
+      "productUrl": "https://asobisystem.shop/products/CT-00231"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00231",
+    "checkedAt": "2026-10-31T09:10:58Z",
+    "descriptionSha256": "cb199770123165f906602cde50780040de4b8a76a459fed8929a484f29f8b5b7",
+    "responseSha256": "4e61f754869940082c35e1e226624b7b2aec04734c2e028619b97f631408d6fe"
+  },
+  {
+    "identity": {
+      "id": 202835,
+      "code": "CT-00365",
+      "name": "CANDY TUNE OSHI API TOWEL ver.3（全7種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00365"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00365",
+    "checkedAt": "2026-10-31T09:17:37Z",
+    "descriptionSha256": "270ffbc4863fefe6d6e7f373d8009d6c3a6f29c0124cc417080df727079fb7de",
+    "responseSha256": "8b3945b251d4e86a569a342823d0a23f1354dce235e73eb56a58cc48aefedbc6"
+  },
+  {
+    "identity": {
+      "id": 192645,
+      "code": "CT-00298",
+      "name": "CANDY TUNEメンバー別トレカ＆チェキケース（全7種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00298"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00298",
+    "checkedAt": "2026-10-31T09:15:48Z",
+    "descriptionSha256": "5fa3093b3585ea375e6b0d64b7f95f1a1b9e19fcc68806f76c8af5f512853e39",
+    "responseSha256": "a60fe9995a67ccdd62bd68586f5a1bfd429d3eabd0dd2678f6cd5b787c8daf65"
+  },
+  {
+    "identity": {
+      "id": 202832,
+      "code": "CT-00367",
+      "name": "CANDY TUNE LOGO Zip-up hoodie",
+      "productUrl": "https://asobisystem.shop/products/CT-00367"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00367",
+    "checkedAt": "2026-10-31T09:12:14Z",
+    "descriptionSha256": "f5c28bb67e7a113cdec04c7755c98cded631bbeddbcd3ff515f78ff6a93edfc4",
+    "responseSha256": "966460b78304481dca0bc9748c62656dddcbfdad71fc8dabdc34354ffb624215"
+  },
+  {
+    "identity": {
+      "id": 204081,
+      "code": "CT-00370",
+      "name": "CANDY TUNE OSHI API VEST（全7種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00370"
+    },
+    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00370",
+    "checkedAt": "2026-10-31T09:12:30Z",
+    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
+    "responseSha256": "efa80820b8574c4d2c2074a5c7c8508dd79e827315690f018287053459b8a2ae"
+  },
+  {
+    "identity": {
+      "id": 210139,
+      "code": "KPP-90001",
+      "name": "きゃりーぱみゅぱみゅ 6th Album『原宿のマザー』15th Anniversary Edition（特別仕様盤）",
+      "productUrl": "https://asobisystem.shop/products/KPP-90001"
+    },
+    "material": "",
+    "facts": [
+      "・CD(全11曲収録)"
+    ],
+    "sourceUrl": "https://asobisystem.shop/products/KPP-90001",
+    "checkedAt": "2026-12-12T05:25:06Z",
+    "descriptionSha256": "dba71b05c3b7dfe57bcb01ee8fc598c63aa384a9e9589e7f89a3ef0668ec980a",
+    "responseSha256": "e2de3caf3873865564779d4a7fac9fd8380dc6c5f931be5a53ebb4fa24b974d2"
+  },
+  {
+    "identity": {
       "id": 208591,
       "code": "CS-0383",
       "name": "梅田みゆ 生誕祭2026 チェキ帳",
@@ -660,20 +1224,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 204133,
-      "code": "CS-0373",
-      "name": "CUTIE STREET にゃんすとぷっくりシール",
-      "productUrl": "https://asobisystem.shop/products/CS-0373"
-    },
-    "material": "素材: PVC、樹脂、PET",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0373",
-    "checkedAt": "2026-10-31T09:16:27Z",
-    "descriptionSha256": "ef75f620023defd459a5cecb8023bf11f94f2199c7b049fa25736dbb743b1f5c",
-    "responseSha256": "ed1d0c67ecea44f21811223eae366251aec46e190b04b277b6a8f39885e99989"
-  },
-  {
-    "identity": {
       "id": 204132,
       "code": "CS-0374",
       "name": "CUTIE STREET地域別クリアトレーディングカード",
@@ -979,22 +1529,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-11-30T15:40:32Z",
     "descriptionSha256": "2752e52985accf667a7cf69c56ea1d7e652494be0dc43758786dff3a5ae843b0",
     "responseSha256": "4555156f47c0c1ef60a5b0ce74c239d4fc9534d7429877de907397199a457ff9"
-  },
-  {
-    "identity": {
-      "id": 144421,
-      "code": "FZ-00186",
-      "name": "FRUITS ZIPPER OFFICIAL FAN LIGHT",
-      "productUrl": "https://asobisystem.shop/products/FZ-00186"
-    },
-    "material": "素材: PC、ABS、シリコン",
-    "facts": [
-      "付属あり(アルカリ単4電池3本使用)"
-    ],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00186",
-    "checkedAt": "2026-10-31T09:19:29Z",
-    "descriptionSha256": "de52a12ac973ad353cbf0e234d6104af2c7bca9a2dfd069a9e206668fa888bca",
-    "responseSha256": "b2330369ff4b7bff3aa445f4e8b0239218b789cc4826467df4ffc3baf1be57b0"
   },
   {
     "identity": {
@@ -1778,20 +2312,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 204081,
-      "code": "CT-00370",
-      "name": "CANDY TUNE OSHI API VEST（全7種）",
-      "productUrl": "https://asobisystem.shop/products/CT-00370"
-    },
-    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00370",
-    "checkedAt": "2026-10-31T09:12:30Z",
-    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
-    "responseSha256": "efa80820b8574c4d2c2074a5c7c8508dd79e827315690f018287053459b8a2ae"
-  },
-  {
-    "identity": {
       "id": 204080,
       "code": "SS-0245",
       "name": "SWEET STEADY OSHI API VEST（全7種）",
@@ -1887,132 +2407,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-30T14:50:59Z",
     "descriptionSha256": "927cc64847b616f0265cf4ac9893136fdc9ec1febf8bcbd30d67f9d2c287c177",
     "responseSha256": "7096f99b05ccaa247f4ba8049ed386f3fd291efc9b16f2b9f727d7818b2ccfc6"
-  },
-  {
-    "identity": {
-      "id": 202865,
-      "code": "CT-00358",
-      "name": "CANDY CIRCUS フェイスタオル",
-      "productUrl": "https://asobisystem.shop/products/CT-00358"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00358",
-    "checkedAt": "2026-10-31T09:17:37Z",
-    "descriptionSha256": "270ffbc4863fefe6d6e7f373d8009d6c3a6f29c0124cc417080df727079fb7de",
-    "responseSha256": "ab01cb033e874f7d3892a5ec81a36b819919279ba679e35c4fb6ed52ab0e7c17"
-  },
-  {
-    "identity": {
-      "id": 202862,
-      "code": "CT-00359",
-      "name": "CANDY TUNE ランダムクリアトレーディングカード ver.3[全21種]",
-      "productUrl": "https://asobisystem.shop/products/CT-00359"
-    },
-    "material": "素材: PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00359",
-    "checkedAt": "2026-10-31T09:16:08Z",
-    "descriptionSha256": "f0f998e59cfb80b7354a6542d76dad97687093e29c531fc412c161861e5b89f6",
-    "responseSha256": "80c72746a460b5f61c088c67aa13f98e33a77c1d2570baa06900828991271fdd"
-  },
-  {
-    "identity": {
-      "id": 202837,
-      "code": "CT-00363",
-      "name": "CANDY TUNE OSHI API Tote/CT ver.",
-      "productUrl": "https://asobisystem.shop/products/CT-00363"
-    },
-    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00363",
-    "checkedAt": "2026-10-31T09:19:14Z",
-    "descriptionSha256": "8e5542e7ae87877ac0e7e70e3b13a087f849af1a644d1cbd9dd376cdc163f534",
-    "responseSha256": "f6978cd1720cc178840f54e391a02f67375ac5779c52dea4de6e1b4e9f2f5f99"
-  },
-  {
-    "identity": {
-      "id": 202836,
-      "code": "CT-00364",
-      "name": "CANDY TUNE OSHI API UNIFORM/CT ver.",
-      "productUrl": "https://asobisystem.shop/products/CT-00364"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00364",
-    "checkedAt": "2026-10-31T09:12:15Z",
-    "descriptionSha256": "f448ab0ad7771afac455717b56ed7f98299ba0fafddd1ae9e203ae020d809d38",
-    "responseSha256": "2a80a194a8461c60db8d2bad7a607f954e8237fc322ee3551f3ea4a25e929fcb"
-  },
-  {
-    "identity": {
-      "id": 178812,
-      "code": "CT-00242",
-      "name": "CANDY TUNE OSHI API UNIFORM",
-      "productUrl": "https://asobisystem.shop/products/CT-00242"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00242",
-    "checkedAt": "2026-10-31T09:10:56Z",
-    "descriptionSha256": "f61bc5264c0af96284e4f736f5587f745e28cd04efe385c473eb6c86b23ae5f5",
-    "responseSha256": "45b9b93a2c97d044f290963151105a6531fe43e70c8b717fa8006888f4e34b99"
-  },
-  {
-    "identity": {
-      "id": 178823,
-      "code": "CT-00231",
-      "name": "CANDY TUNE OSHI API Tee ver.4",
-      "productUrl": "https://asobisystem.shop/products/CT-00231"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00231",
-    "checkedAt": "2026-10-31T09:10:58Z",
-    "descriptionSha256": "cb199770123165f906602cde50780040de4b8a76a459fed8929a484f29f8b5b7",
-    "responseSha256": "4e61f754869940082c35e1e226624b7b2aec04734c2e028619b97f631408d6fe"
-  },
-  {
-    "identity": {
-      "id": 202835,
-      "code": "CT-00365",
-      "name": "CANDY TUNE OSHI API TOWEL ver.3（全7種）",
-      "productUrl": "https://asobisystem.shop/products/CT-00365"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00365",
-    "checkedAt": "2026-10-31T09:17:37Z",
-    "descriptionSha256": "270ffbc4863fefe6d6e7f373d8009d6c3a6f29c0124cc417080df727079fb7de",
-    "responseSha256": "8b3945b251d4e86a569a342823d0a23f1354dce235e73eb56a58cc48aefedbc6"
-  },
-  {
-    "identity": {
-      "id": 192645,
-      "code": "CT-00298",
-      "name": "CANDY TUNEメンバー別トレカ＆チェキケース（全7種）",
-      "productUrl": "https://asobisystem.shop/products/CT-00298"
-    },
-    "material": "素材: PVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00298",
-    "checkedAt": "2026-10-31T09:15:48Z",
-    "descriptionSha256": "5fa3093b3585ea375e6b0d64b7f95f1a1b9e19fcc68806f76c8af5f512853e39",
-    "responseSha256": "a60fe9995a67ccdd62bd68586f5a1bfd429d3eabd0dd2678f6cd5b787c8daf65"
-  },
-  {
-    "identity": {
-      "id": 202832,
-      "code": "CT-00367",
-      "name": "CANDY TUNE LOGO Zip-up hoodie",
-      "productUrl": "https://asobisystem.shop/products/CT-00367"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00367",
-    "checkedAt": "2026-10-31T09:12:14Z",
-    "descriptionSha256": "f5c28bb67e7a113cdec04c7755c98cded631bbeddbcd3ff515f78ff6a93edfc4",
-    "responseSha256": "966460b78304481dca0bc9748c62656dddcbfdad71fc8dabdc34354ffb624215"
   },
   {
     "identity": {
@@ -3236,20 +3630,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 192653,
-      "code": "CT-00264",
-      "name": "CANDY TUNE OFFICIAL FAN LIGHT CUSTOM PARTS",
-      "productUrl": "https://asobisystem.shop/products/CT-00264"
-    },
-    "material": "素材: シリコン",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00264",
-    "checkedAt": "2026-10-30T14:51:51Z",
-    "descriptionSha256": "9c4a3843db63ec8e925b2f1a163c1686274e6b9caaa9cd8220501fe5509774a9",
-    "responseSha256": "400e607511273f90c84e749c41f5b00cd5fbd311308d35eb996d7521ebb69efb"
-  },
-  {
-    "identity": {
       "id": 192641,
       "code": "CT-00302",
       "name": "CANDY CANDY CANDY PARTY フェイスタオル",
@@ -3852,20 +4232,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:17:26Z",
     "descriptionSha256": "f62dff0fc5a9469d9a60fdaa1183547a0e60376f74f35a42ec87cc9945b9959c",
     "responseSha256": "e762a4d725454e236812c09aa0a4c23936413ab55902faced24072611f7c420a"
-  },
-  {
-    "identity": {
-      "id": 157456,
-      "code": "CS-0005",
-      "name": "CUTIE STREET 定番タオル",
-      "productUrl": "https://asobisystem.shop/products/CS-0005"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CS-0005",
-    "checkedAt": "2026-10-31T09:16:55Z",
-    "descriptionSha256": "3e5501f7ee8e70dd4a1e48a3e9b4e52bc0af5e6cbe681ca801a86c3fa4be93d3",
-    "responseSha256": "f1927106625b0c78b722ef8a7de7a6719e79319f13542274407b255f4729a56b"
   },
   {
     "identity": {
@@ -5797,20 +6163,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 165161,
-      "code": "FZ-00380",
-      "name": "【幕張公演】復刻 FRUITS ZIPPER定番タオル",
-      "productUrl": "https://asobisystem.shop/products/FZ-00380"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FZ-00380",
-    "checkedAt": "2026-10-31T09:16:59Z",
-    "descriptionSha256": "6bf81bd6a8ddfec779247f3ef92626916f9c8ee0a6dd968a0b09f66635db8860",
-    "responseSha256": "fef0e5dafed0477e2f7761a4332a7a445ad45363647e9355839ec73780717f8f"
-  },
-  {
-    "identity": {
       "id": 174395,
       "code": "FZ-00470",
       "name": "【幕張公演】FRUITS ZIPPER クリアトレーディングカード-3rd Anniv. cake costume edition-（全21種/ランダム）",
@@ -7706,20 +8058,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:18:26Z",
     "descriptionSha256": "f0c2090ac549a406e13ac2c386a8bd92996a5488dbefdcc00d08045eba0e4574",
     "responseSha256": "47900613278e5f520f2972d0e8bc41c44ae37dc61d12700b83f7ddc756ca308a"
-  },
-  {
-    "identity": {
-      "id": 158299,
-      "code": "CT-00139",
-      "name": "CANDY TUNE 定番タオル ver.2",
-      "productUrl": "https://asobisystem.shop/products/CT-00139"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/CT-00139",
-    "checkedAt": "2026-10-31T09:16:55Z",
-    "descriptionSha256": "a3fbf664051b51295164066032fa01ab85083b7cbefcb5fc68d7dc1e0f01d8cc",
-    "responseSha256": "255edfa429ad3a16ce4cf7643bd274b58a39ae12beb4f9c4666c24be603e52d2"
   },
   {
     "identity": {
@@ -10521,5 +10859,47 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:17:46Z",
     "descriptionSha256": "50bc7dd9973f07fc9c43369618dfd7352ca86d7e4dedc8c0465c9f0013e08a5a",
     "responseSha256": "381215e533b924073054f89d37d402fb83afd2497f750902fc35a1ed4c3e8c56"
+  },
+  {
+    "identity": {
+      "id": 204133,
+      "code": "CS-0373",
+      "name": "CUTIE STREET にゃんすとぷっくりシール",
+      "productUrl": "https://asobisystem.shop/products/CS-0373"
+    },
+    "material": "素材: PVC、樹脂、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0373",
+    "checkedAt": "2026-10-31T09:16:27Z",
+    "descriptionSha256": "ef75f620023defd459a5cecb8023bf11f94f2199c7b049fa25736dbb743b1f5c",
+    "responseSha256": "ed1d0c67ecea44f21811223eae366251aec46e190b04b277b6a8f39885e99989"
+  },
+  {
+    "identity": {
+      "id": 192653,
+      "code": "CT-00264",
+      "name": "CANDY TUNE OFFICIAL FAN LIGHT CUSTOM PARTS",
+      "productUrl": "https://asobisystem.shop/products/CT-00264"
+    },
+    "material": "素材: シリコン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00264",
+    "checkedAt": "2026-10-30T14:51:51Z",
+    "descriptionSha256": "9c4a3843db63ec8e925b2f1a163c1686274e6b9caaa9cd8220501fe5509774a9",
+    "responseSha256": "400e607511273f90c84e749c41f5b00cd5fbd311308d35eb996d7521ebb69efb"
+  },
+  {
+    "identity": {
+      "id": 158299,
+      "code": "CT-00139",
+      "name": "CANDY TUNE 定番タオル ver.2",
+      "productUrl": "https://asobisystem.shop/products/CT-00139"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00139",
+    "checkedAt": "2026-10-31T09:16:55Z",
+    "descriptionSha256": "a3fbf664051b51295164066032fa01ab85083b7cbefcb5fc68d7dc1e0f01d8cc",
+    "responseSha256": "255edfa429ad3a16ce4cf7643bd274b58a39ae12beb4f9c4666c24be603e52d2"
   }
 ];

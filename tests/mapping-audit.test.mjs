@@ -70,3 +70,23 @@ test('reviewed postcard frames, photo albums and dimensional stickers do not rec
   assert.equal(byCode.get('LARME-003').classification.evidence.material, '素材: PP');
   assert.equal(byCode.get('LARME-003').hs, null);
 });
+
+test('paper and clear trading cards have distinct evidence, and mixed sets keep HS open for review', () => {
+  const byCode = new Map(rows.map(row => [row.product.code, row]));
+  for (const code of ['FZ-00728', 'CT-00380', 'SS-0261', 'CS-0433', 'MS-00047']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.evidence.material, '素材: 紙', code);
+    assert.equal(row.hs?.code, '491191', code);
+  }
+  for (const code of ['FZ-00729', 'CT-00381', 'SS-0262', 'CS-0434', 'MS-00048']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.evidence.material, '素材: PP', code);
+    assert.equal(row.hs, null, code);
+  }
+  for (const code of ['FZ-00730', 'CT-00382', 'SS-0263', 'CS-0435', 'MS-00049', 'KPP-90001']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.source, 'product-detail', code);
+    assert.equal(row.classification.requiresReview, true, code);
+    assert.equal(row.hs, null, code);
+  }
+});

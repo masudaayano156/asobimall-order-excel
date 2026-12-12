@@ -23601,5 +23601,1678 @@ export const PRODUCT_DETAIL_CLASSIFICATIONS = [
         }
       ]
     }
+  },
+  {
+    "inventoryPosition": 542,
+    "identity": {
+      "code": "FZ-00728",
+      "id": 210316,
+      "name": "FRUITS ZIPPER ランダムトレーディングカード -プリンセスルック costume edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00728"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "종이 트레이딩 카드",
+    "reason": "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00728",
+      "checkedAt": "2026-12-12T05:24:29Z",
+      "descriptionSha256": "652721dd7ec9b3088f8848f7dc24f304af544f32422eba6579a54842a800f856",
+      "responseSha256": "c9d0c7236a041832b122aa9c4dbac097e2a30cc381cfc24c7957b932045bd150",
+      "material": "素材: 紙",
+      "facts": [
+        "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 543,
+    "identity": {
+      "code": "CT-00380",
+      "id": 210315,
+      "name": "CANDY TUNE ランダムトレーディングカード -SOUI Knit 衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00380"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "종이 트레이딩 카드",
+    "reason": "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00380",
+      "checkedAt": "2026-12-12T05:24:30Z",
+      "descriptionSha256": "b548591fc6923c7e34e25ddb897dc47788aba50ad2c5359e34d8a054db4660c9",
+      "responseSha256": "8816652ec396338cfbddcc45d99d5f6e4e73edf74ce9a248d3dcefb0d6aea7fe",
+      "material": "素材: 紙",
+      "facts": [
+        "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 544,
+    "identity": {
+      "code": "SS-0261",
+      "id": 210314,
+      "name": "SWEET STEADY ランダムトレーディングカード -サマーエレガント衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0261"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "종이 트레이딩 카드",
+    "reason": "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SS-0261",
+      "checkedAt": "2026-12-12T05:24:31Z",
+      "descriptionSha256": "c2b0aeabbc4bb5ed1b4f5fccd05974ca5daba2a2f0e6b2ee67d6d8d915c4f0bb",
+      "responseSha256": "5525617d2395adb15c1b2bba5bebb59cac5dac1709cfd35e82265994f29428c5",
+      "material": "素材: 紙",
+      "facts": [
+        "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 545,
+    "identity": {
+      "code": "CS-0433",
+      "id": 210313,
+      "name": "CUTIE STREET ランダムトレーディングカード ver.19（全24種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/CS-0433"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "종이 트레이딩 카드",
+    "reason": "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0433",
+      "checkedAt": "2026-12-12T05:24:32Z",
+      "descriptionSha256": "a8b98b7332ba2ab5159d4332aa8f294ef251d23ded9ecfc3b5e1ff9d4e469e2e",
+      "responseSha256": "7a379ef852a3f1e1361f86d4feba7f6ba748ae77ade7883fc93fa79c13f5ddfa",
+      "material": "素材: 紙",
+      "facts": [
+        "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 546,
+    "identity": {
+      "code": "MS-00047",
+      "id": 210312,
+      "name": "MORE STAR ランダムトレーディングカード -Dreamy衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/MS-00047"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "종이 트레이딩 카드",
+    "reason": "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-00047",
+      "checkedAt": "2026-12-12T05:24:33Z",
+      "descriptionSha256": "bbadb75807abaaaebd634f67b51d56ca8db53f0d72b29fef7249b47be1570bd9",
+      "responseSha256": "17b6e315c75c917e96a18fe775da9f78ef508bcacb2c11737c2169e91c864cb9",
+      "material": "素材: 紙",
+      "facts": [
+        "상품 설명에 종이로 만든 약 63 × 88 mm 크기의 트레이딩 카드로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 547,
+    "identity": {
+      "code": "FZ-00729",
+      "id": 210311,
+      "name": "FRUITS ZIPPER クリアトレーディングカード -プリンセスルック costume edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00729"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 트레이딩 카드",
+    "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00729",
+      "checkedAt": "2026-12-12T05:24:34Z",
+      "descriptionSha256": "2e2a580214a63210a8139032dca9b4230f9e4ce0a075004fda538bcac0cc4726",
+      "responseSha256": "f34a7789a5d83e5285ae3a51f3b99658bff4bec7c0e1570388e5c41831773c7b",
+      "material": "素材: PP",
+      "facts": [
+        "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 548,
+    "identity": {
+      "code": "CT-00381",
+      "id": 210310,
+      "name": "CANDY TUNE クリアトレーディングカード -SOUI Knit 衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CT-00381"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 트레이딩 카드",
+    "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00381",
+      "checkedAt": "2026-12-12T05:24:35Z",
+      "descriptionSha256": "3abddac7f087be1cb32f6dff81c519ce0621e15dd65e84a668397b2183b01606",
+      "responseSha256": "7ab14a634ac99663b951558bed0f0daf576ebbfab54a0f9953c35176d87f1259",
+      "material": "素材: PP",
+      "facts": [
+        "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 549,
+    "identity": {
+      "code": "SS-0262",
+      "id": 210309,
+      "name": "SWEET STEADY クリアトレーディングカード -サマーエレガント衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/SS-0262"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 트레이딩 카드",
+    "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SS-0262",
+      "checkedAt": "2026-12-12T05:24:36Z",
+      "descriptionSha256": "334218b741daa800a8156dbb24decc67c52f6e05cfe58b29cf3ed4c289bf5b8e",
+      "responseSha256": "7244f52536efe282bba25e426932141df598a88d72380af0e1bcf186fc359f87",
+      "material": "素材: PP",
+      "facts": [
+        "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 550,
+    "identity": {
+      "code": "CS-0434",
+      "id": 210308,
+      "name": "CUTIE STREET クリアトレーディングカード -CUTIE LAND衣装 edition-（全8種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0434"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 트레이딩 카드",
+    "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0434",
+      "checkedAt": "2026-12-12T05:24:37Z",
+      "descriptionSha256": "1a8bc4d84a26377875acd7d31e9e82a54a7826483f1aaa93ccfca7042bbca415",
+      "responseSha256": "f75014f1751e902596acb755d5fc05454634f7403206959cc57afeea0f2c0149",
+      "material": "素材: PP",
+      "facts": [
+        "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 551,
+    "identity": {
+      "code": "MS-00048",
+      "id": 210307,
+      "name": "MORE STAR クリアトレーディングカード -Dreamy衣装 edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/MS-00048"
+    },
+    "status": "mapped",
+    "kind": "photo_card",
+    "label": "PP 투명 트레이딩 카드",
+    "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+    "jimpass": {
+      "code": "107",
+      "label": "카드류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-00048",
+      "checkedAt": "2026-12-12T05:24:39Z",
+      "descriptionSha256": "d59aa3a60b06bc7536677f30714b64926b9abf89afab7e84ba67dc8be1bc3399",
+      "responseSha256": "9ce942e16887690b63240533913210c6c13175e94ce71d0f00a4e4dba65da494",
+      "material": "素材: PP",
+      "facts": [
+        "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "トレカ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 552,
+    "identity": {
+      "code": "FZ-00730",
+      "id": 210306,
+      "name": "FRUITS ZIPPER ランダムカプセル-standard edition ver.7-（全22種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00730"
+    },
+    "status": "needs_review",
+    "kind": "mixed_random_goods",
+    "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+    "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "127",
+      "label": "[목록통관] 기타 완구",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A129:C129"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00730",
+      "checkedAt": "2026-12-12T05:24:40Z",
+      "descriptionSha256": "2fd4b0fd1ec3f91d6a88f7c2fb840cf6bbaa7863b7acb028347f3b7d4230162b",
+      "responseSha256": "29565cb6bd8e7ee192bcb8411b83a61f6643e249decaa4e48bb5a0e703729a9c",
+      "material": "",
+      "facts": [
+        "고무 케이블 밴드·캔 배지 케이스·캔 배지가 각각 7종이고 점착 메모지는 1종입니다. 총 22종 중 무작위로 발송됩니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    },
+    "policyOriginalReviewReason": "캔 배지와 케이스, 케이블 밴드, 메모지의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+    "mappingPolicy": {
+      "id": "mixed-goods-kind-suggestion-v2",
+      "mode": "automatic-broad-suggestion",
+      "basedOn": "reviewed-composition-facts",
+      "requiresUserReview": true,
+      "officialDetermination": false,
+      "fallbackKind": "other_toy"
+    }
+  },
+  {
+    "inventoryPosition": 553,
+    "identity": {
+      "code": "CT-00382",
+      "id": 210305,
+      "name": "CANDY TUNE ランダムカプセル-standard edition ver.4-（全22種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00382"
+    },
+    "status": "needs_review",
+    "kind": "mixed_random_goods",
+    "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+    "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "127",
+      "label": "[목록통관] 기타 완구",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A129:C129"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00382",
+      "checkedAt": "2026-12-12T05:24:41Z",
+      "descriptionSha256": "2fd4b0fd1ec3f91d6a88f7c2fb840cf6bbaa7863b7acb028347f3b7d4230162b",
+      "responseSha256": "7786fc46eb65a84d14c832ac2c99510de859455561f4f3b9256f644692bb67dc",
+      "material": "",
+      "facts": [
+        "고무 케이블 밴드·캔 배지 케이스·캔 배지가 각각 7종이고 점착 메모지는 1종입니다. 총 22종 중 무작위로 발송됩니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    },
+    "policyOriginalReviewReason": "캔 배지와 케이스, 케이블 밴드, 메모지의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+    "mappingPolicy": {
+      "id": "mixed-goods-kind-suggestion-v2",
+      "mode": "automatic-broad-suggestion",
+      "basedOn": "reviewed-composition-facts",
+      "requiresUserReview": true,
+      "officialDetermination": false,
+      "fallbackKind": "other_toy"
+    }
+  },
+  {
+    "inventoryPosition": 554,
+    "identity": {
+      "code": "SS-0263",
+      "id": 210304,
+      "name": "SWEET STEADY ランダムカプセル-standard edition ver.4-（全22種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0263"
+    },
+    "status": "needs_review",
+    "kind": "mixed_random_goods",
+    "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+    "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "127",
+      "label": "[목록통관] 기타 완구",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A129:C129"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SS-0263",
+      "checkedAt": "2026-12-12T05:24:42Z",
+      "descriptionSha256": "2fd4b0fd1ec3f91d6a88f7c2fb840cf6bbaa7863b7acb028347f3b7d4230162b",
+      "responseSha256": "0e0c6c6b2e88c645f1da22587b5d2040f51679b681de8dbe10686616c348cb46",
+      "material": "",
+      "facts": [
+        "고무 케이블 밴드·캔 배지 케이스·캔 배지가 각각 7종이고 점착 메모지는 1종입니다. 총 22종 중 무작위로 발송됩니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    },
+    "policyOriginalReviewReason": "캔 배지와 케이스, 케이블 밴드, 메모지의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+    "mappingPolicy": {
+      "id": "mixed-goods-kind-suggestion-v2",
+      "mode": "automatic-broad-suggestion",
+      "basedOn": "reviewed-composition-facts",
+      "requiresUserReview": true,
+      "officialDetermination": false,
+      "fallbackKind": "other_toy"
+    }
+  },
+  {
+    "inventoryPosition": 555,
+    "identity": {
+      "code": "CS-0435",
+      "id": 210303,
+      "name": "CUTIE STREET ランダムカプセル-standard edition ver.4-（全25種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0435"
+    },
+    "status": "needs_review",
+    "kind": "mixed_random_goods",
+    "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+    "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "127",
+      "label": "[목록통관] 기타 완구",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A129:C129"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0435",
+      "checkedAt": "2026-12-12T05:24:43Z",
+      "descriptionSha256": "db362b05bf19ceca2233de53159cf138615326a6d8c973b853f80d2f51fd0e61",
+      "responseSha256": "a0f149ed7d9e7101d0deee957d0485e3e63d3e15ed7b44fbf12dba0b6c0aa9a5",
+      "material": "",
+      "facts": [
+        "고무 케이블 밴드·캔 배지 케이스·캔 배지가 각각 8종이고 점착 메모지는 1종입니다. 총 25종 중 무작위로 발송됩니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    },
+    "policyOriginalReviewReason": "캔 배지와 케이스, 케이블 밴드, 메모지의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+    "mappingPolicy": {
+      "id": "mixed-goods-kind-suggestion-v2",
+      "mode": "automatic-broad-suggestion",
+      "basedOn": "reviewed-composition-facts",
+      "requiresUserReview": true,
+      "officialDetermination": false,
+      "fallbackKind": "other_toy"
+    }
+  },
+  {
+    "inventoryPosition": 556,
+    "identity": {
+      "code": "MS-00049",
+      "id": 210302,
+      "name": "MORE STAR ランダムカプセル-standard edition-（全22種）",
+      "productUrl": "https://asobisystem.shop/products/MS-00049"
+    },
+    "status": "needs_review",
+    "kind": "mixed_random_goods",
+    "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+    "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+    "jimpass": {
+      "code": "205",
+      "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+    },
+    "general": {
+      "code": "127",
+      "label": "[목록통관] 기타 완구",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A129:C129"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-00049",
+      "checkedAt": "2026-12-12T05:24:44Z",
+      "descriptionSha256": "2fd4b0fd1ec3f91d6a88f7c2fb840cf6bbaa7863b7acb028347f3b7d4230162b",
+      "responseSha256": "0eb872a0b6902b7b57cf5477a9b65ff18ef725155d04a0cef0d36134e5630722",
+      "material": "",
+      "facts": [
+        "고무 케이블 밴드·캔 배지 케이스·캔 배지가 각각 7종이고 점착 메모지는 1종입니다. 총 22종 중 무작위로 발송됩니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    },
+    "policyOriginalReviewReason": "캔 배지와 케이스, 케이블 밴드, 메모지의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+    "mappingPolicy": {
+      "id": "mixed-goods-kind-suggestion-v2",
+      "mode": "automatic-broad-suggestion",
+      "basedOn": "reviewed-composition-facts",
+      "requiresUserReview": true,
+      "officialDetermination": false,
+      "fallbackKind": "other_toy"
+    }
+  },
+  {
+    "inventoryPosition": 557,
+    "identity": {
+      "code": "KL-0030",
+      "id": 210301,
+      "name": "5EVER KAWAII OSHI API Tee/XL",
+      "productUrl": "https://asobisystem.shop/products/KL-0030"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "면 티셔츠",
+    "reason": "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KL-0030",
+      "checkedAt": "2026-12-12T05:24:45Z",
+      "descriptionSha256": "77baddf790e7cec7e23a09ae29ca3e53a68bf71df18c52c7b0fff993c5ce3496",
+      "responseSha256": "00584987f6a14a692edf90666aea44a2d16cd05163c8b3a4c12c6b576f67f891",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 558,
+    "identity": {
+      "code": "KL-0031",
+      "id": 210298,
+      "name": "5EVER KAWAII OSHI API TOWEL",
+      "productUrl": "https://asobisystem.shop/products/KL-0031"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "면 타월",
+    "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KL-0031",
+      "checkedAt": "2026-12-12T05:24:46Z",
+      "descriptionSha256": "95668792fc605f3a024b26666bd7bae76d557ef5a142210131bfef186c3e262d",
+      "responseSha256": "ef15f174ca436fb1bcf785ac5176140fbc1b70be7237e78cc2153ee97f696cf2",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 559,
+    "identity": {
+      "code": "FZ-00731",
+      "id": 210293,
+      "name": "FRUITS ZIPPER ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/FZ-00731"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "보아 머플러 타월",
+    "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 혼용률과 직조 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00731",
+      "checkedAt": "2026-12-12T05:24:47Z",
+      "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+      "responseSha256": "aabcb375ab01e9918a6141bba5158b9da8365f1ed71b38e509ac9830b4ce67ee",
+      "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+      "facts": [
+        "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 560,
+    "identity": {
+      "code": "CT-00383",
+      "id": 210290,
+      "name": "CANDY TUNE ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/CT-00383"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "보아 머플러 타월",
+    "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 혼용률과 직조 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00383",
+      "checkedAt": "2026-12-12T05:24:49Z",
+      "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+      "responseSha256": "5b5b564ff9934ed4d02eef11829f3904c38742f47fc968f9abe66cb47c0a8df6",
+      "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+      "facts": [
+        "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 561,
+    "identity": {
+      "code": "SS-0264",
+      "id": 210287,
+      "name": "SWEET STEADY ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/SS-0264"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "보아 머플러 타월",
+    "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 혼용률과 직조 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SS-0264",
+      "checkedAt": "2026-12-12T05:24:50Z",
+      "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+      "responseSha256": "82dc898743758d9df2d560185c6182b0cecd185eb039637beea9f28077c979b7",
+      "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+      "facts": [
+        "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 562,
+    "identity": {
+      "code": "CS-0436",
+      "id": 210285,
+      "name": "CUTIE STREET ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/CS-0436"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "보아 머플러 타월",
+    "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 혼용률과 직조 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0436",
+      "checkedAt": "2026-12-12T05:24:51Z",
+      "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+      "responseSha256": "9a7af1e3cdaefb7159272a71f8a114ea237eddd5625abbacdb4f2c0c1ec0efac",
+      "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+      "facts": [
+        "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 563,
+    "identity": {
+      "code": "MS-00050",
+      "id": 210282,
+      "name": "MORE STAR ボアマフラータオル",
+      "productUrl": "https://asobisystem.shop/products/MS-00050"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "보아 머플러 타월",
+    "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "섬유 혼용률과 직조 방식은 확인이 필요합니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-00050",
+      "checkedAt": "2026-12-12T05:24:52Z",
+      "descriptionSha256": "dcfca65a15a70343a49e908d61178708125c3a9be43d5bbce74565059f54375a",
+      "responseSha256": "ec8b1c76ebbf06ab5eaabff91a54fd1e9617b604281b64576678369fa23badbd",
+      "material": "素材: 本体:綿 / ボア部分:ポリエステル",
+      "facts": [
+        "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 564,
+    "identity": {
+      "code": "CT-00385",
+      "id": 211142,
+      "name": "CANDY TUNE 定番タオル ver.4",
+      "productUrl": "https://asobisystem.shop/products/CT-00385"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "면 타월",
+    "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00385",
+      "checkedAt": "2026-12-12T05:24:53Z",
+      "descriptionSha256": "1b5286cf79c26a741e12455415dea21328c8d4511553703de6afe02fd6239b85",
+      "responseSha256": "61dbbdd50d74aa6dec480ca4bcb962a19bcf206b52a1c7133fa3d93f0552bcfb",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 565,
+    "identity": {
+      "code": "MS-0053",
+      "id": 211141,
+      "name": "MORE STAR ロゴタオル ver.2",
+      "productUrl": "https://asobisystem.shop/products/MS-0053"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "로고 타월",
+    "reason": "상품명과 공식 설명에서 약 200 × 1,100 mm 크기의 로고 타월을 확인했습니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "상품 상세에 타월 소재와 직조 방식이 기재되어 있지 않습니다.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-0053",
+      "checkedAt": "2026-12-12T05:24:54Z",
+      "descriptionSha256": "7eae307763efd02e459eb3c6a03fcb2a32d0f607e83973a3f668904e2338871f",
+      "responseSha256": "23b589f634425368cb131a82c88136ee770edf335523a7feab79a1b475415998",
+      "material": "",
+      "facts": [
+        "상품명과 공식 설명에서 약 200 × 1,100 mm 크기의 로고 타월을 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 566,
+    "identity": {
+      "code": "MS-0052",
+      "id": 210423,
+      "name": "MORE STAR ペンライトver.2",
+      "productUrl": "https://asobisystem.shop/products/MS-0052"
+    },
+    "status": "mapped",
+    "kind": "fanlight",
+    "label": "7색 응원봉",
+    "reason": "공식 설명에서 멤버별 색상 7가지로 빛나는 응원봉 본체를 확인했습니다.",
+    "jimpass": {
+      "code": "217",
+      "label": "휴대용전등(랜턴등)",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=194"
+    },
+    "general": {
+      "code": "012",
+      "label": "[목록통관] 휴대용손전등 (제한없음)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A14:C14"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "사용 전원과 배터리 포함 여부, 무선 기능을 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-0052",
+      "checkedAt": "2026-12-12T05:24:55Z",
+      "descriptionSha256": "091ebad97e44869355d2805fb9574e097915af1f934b081eeb83bb92e2e58770",
+      "responseSha256": "7d138c2294ec20ea310b0efa80086e6b8881b42ab2c26d3bc51d71b674329647",
+      "material": "",
+      "facts": [
+        "공식 설명에서 멤버별 색상 7가지로 빛나는 응원봉 본체를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "グッズ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 567,
+    "identity": {
+      "code": "KL-0032",
+      "id": 210269,
+      "name": "5EVER KAWAII Tee/BLACK",
+      "productUrl": "https://asobisystem.shop/products/KL-0032"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "면 티셔츠",
+    "reason": "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KL-0032",
+      "checkedAt": "2026-12-12T05:24:56Z",
+      "descriptionSha256": "b3c128fc443668590498cf1a1d57127a6c98f188bf6a76429052183a7ff3969e",
+      "responseSha256": "a6cd5e83728e8758cb11d8e58af1f06070cb5426aff25dd245f61a1bbf394563",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 568,
+    "identity": {
+      "code": "KL-0033",
+      "id": 210266,
+      "name": "5EVER KAWAII Tee/WHITE",
+      "productUrl": "https://asobisystem.shop/products/KL-0033"
+    },
+    "status": "mapped",
+    "kind": "clothing",
+    "label": "면 티셔츠",
+    "reason": "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다.",
+    "jimpass": {
+      "code": "4",
+      "label": "모든의류",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "053",
+      "label": "[목록통관] 일반 의류",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A55:C55"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KL-0033",
+      "checkedAt": "2026-12-12T05:24:57Z",
+      "descriptionSha256": "b3c128fc443668590498cf1a1d57127a6c98f188bf6a76429052183a7ff3969e",
+      "responseSha256": "2a6fdba1b5942de7d4f847e163c7b121546e953151557633fadcae4e54ab0983",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 티셔츠 카테고리와 상세의 면 100% 표기 및 상의 치수를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "Tシャツ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 569,
+    "identity": {
+      "code": "KL-0034",
+      "id": 210263,
+      "name": "5EVER KAWAII TOWEL",
+      "productUrl": "https://asobisystem.shop/products/KL-0034"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "면 타월",
+    "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KL-0034",
+      "checkedAt": "2026-12-12T05:24:58Z",
+      "descriptionSha256": "7e0b473fdefc4d92ddf21da52abbb2ef25de4c83e0565d8b9bb94141d77ddea8",
+      "responseSha256": "337c85cb6fb3f89a47a5cc8ae4e8d9f399f0d150a07b612e2be17ff90c941a27",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 570,
+    "identity": {
+      "code": "FZ-00732",
+      "id": 210259,
+      "name": "FRUITS ZIPPER メンバー別アクスタ -プリンセスルック costume edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00732"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "멤버별 아크릴 스탠드",
+    "reason": "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00732",
+      "checkedAt": "2026-12-12T05:25:00Z",
+      "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+      "responseSha256": "641e171ac9a8d2246c526e82cf1b4173acfbaec1ba2d2313f1aa046da5cfcf4c",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 571,
+    "identity": {
+      "code": "CT-00384",
+      "id": 210255,
+      "name": "CANDY TUNE メンバー別アクスタ -SOUI Knit 衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00384"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "멤버별 아크릴 스탠드",
+    "reason": "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CT-00384",
+      "checkedAt": "2026-12-12T05:25:01Z",
+      "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+      "responseSha256": "e90fa02ad73d1cac2db95be0c9a848928e53d4c0f236c4c74361eec3e7b73bde",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 572,
+    "identity": {
+      "code": "SS-0265",
+      "id": 210250,
+      "name": "SWEET STEADY メンバー別アクスタ -サマーエレガント衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0265"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "멤버별 아크릴 스탠드",
+    "reason": "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/SS-0265",
+      "checkedAt": "2026-12-12T05:25:02Z",
+      "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+      "responseSha256": "cb342320094db5bf11f34b8f30000471d4f9df1255f1b5a1ff415211fcdb9ec5",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクスタ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 573,
+    "identity": {
+      "code": "CS-0437",
+      "id": 210249,
+      "name": "CUTIE STREET メンバー別アクスタ -CUTIE LAND衣装 edition-（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0437"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "멤버별 아크릴 스탠드",
+    "reason": "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0437",
+      "checkedAt": "2026-12-12T05:25:03Z",
+      "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+      "responseSha256": "3be9aa7865372d4424bf670720e8fc2c0b5ecaaf8a09a83e3ec3436c53eb4976",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 574,
+    "identity": {
+      "code": "MS-00051",
+      "id": 210247,
+      "name": "MORE STAR メンバー別アクスタ -Dreamy衣装 edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/MS-00051"
+    },
+    "status": "mapped",
+    "kind": "acrylic_stand",
+    "label": "멤버별 아크릴 스탠드",
+    "reason": "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다.",
+    "jimpass": {
+      "code": "135",
+      "label": "장식품",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=132"
+    },
+    "general": {
+      "code": "151",
+      "label": "[목록통관] 장식품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A153:C153"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/MS-00051",
+      "checkedAt": "2026-12-12T05:25:04Z",
+      "descriptionSha256": "dc9ccfc72581b89cadefaa1424fbbfd29235f558c6ce3c3d5fa74b9e91930a22",
+      "responseSha256": "1627e60918ecb7ab783e9197b6733376b5f29c423db2ff4676f7748069dc8502",
+      "material": "素材: アクリル",
+      "facts": [
+        "공식 상품 카테고리와 소재란에서 약 115 × 100 mm 크기의 장식용 아크릴 스탠드를 확인했습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "アクリルスタンド"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 575,
+    "identity": {
+      "code": "KLM-0065",
+      "id": 211140,
+      "name": "KAWAII LAB. MATESランダムチェキ -クリスマス2026 edition- ※ランダムサイン入り",
+      "productUrl": "https://asobisystem.shop/products/KLM-0065"
+    },
+    "status": "mapped",
+    "kind": "photo",
+    "label": "랜덤 체키 사진",
+    "reason": "촬영 후 필름으로 출력하는 체키 사진입니다. 일부 사진에는 사인이 들어 있습니다.",
+    "jimpass": {
+      "code": "239",
+      "label": "종이인쇄물",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "105",
+      "label": "[목록통관] 기타 문구/생활용품",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A107:C107"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "사진 전용 품목이 없어 인쇄물 및 문구·생활용품을 제안합니다. 필름 사진에 맞는 품목인지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KLM-0065",
+      "checkedAt": "2026-12-12T05:25:05Z",
+      "descriptionSha256": "53345a1c793cb779d974bcc5bcfcd8b31e9e75a6f25f85000e5ec7e282593e20",
+      "responseSha256": "7c27bd20389efd4f8ba0840a3deef255f8ddb1b87c93cb772bd0b153a1398ba4",
+      "material": "",
+      "facts": [
+        "촬영 후 필름으로 출력하는 체키 사진입니다. 일부 사진에는 사인이 들어 있습니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "チェキ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 576,
+    "identity": {
+      "code": "KPP-90001",
+      "id": 210139,
+      "name": "きゃりーぱみゅぱみゅ 6th Album『原宿のマザー』15th Anniversary Edition（特別仕様盤）",
+      "productUrl": "https://asobisystem.shop/products/KPP-90001"
+    },
+    "status": "mapped",
+    "kind": "mixed_album_set",
+    "label": "음악 CD와 굿즈 세트",
+    "reason": "11곡이 담긴 CD와 티셔츠 1장, 스티커, 엽서, 티셔츠 수납 주머니로 구성된 한정판 앨범입니다. CD 기준으로 음반을 제안합니다.",
+    "jimpass": {
+      "code": "103",
+      "label": "영화 음악 CD DVD",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+    },
+    "general": {
+      "code": "143",
+      "label": "[목록통관] 음반(CD, LP, LD)",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A145:C145"
+      }
+    },
+    "requiresReview": true,
+    "reviewReason": "의류 등 구성품을 개별 품목으로 신고해야 하는지 확인해 주세요.",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/KPP-90001",
+      "checkedAt": "2026-12-12T05:25:06Z",
+      "descriptionSha256": "dba71b05c3b7dfe57bcb01ee8fc598c63aa384a9e9589e7f89a3ef0668ec980a",
+      "responseSha256": "e2de3caf3873865564779d4a7fac9fd8380dc6c5f931be5a53ebb4fa24b974d2",
+      "material": "",
+      "facts": [
+        "11곡이 담긴 CD와 티셔츠 1장, 스티커, 엽서, 티셔츠 수납 주머니로 구성된 한정판 앨범입니다. CD 기준으로 음반을 제안합니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "きゃりーぱみゅぱみゅ"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 577,
+    "identity": {
+      "code": "FZ-00380",
+      "id": 165161,
+      "name": "復刻 FRUITS ZIPPER定番タオル",
+      "productUrl": "https://asobisystem.shop/products/FZ-00380"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "면 타월",
+    "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/FZ-00380",
+      "checkedAt": "2026-12-12T05:25:07Z",
+      "descriptionSha256": "228a051326f68066328f1e44831438de454f1e99e37603f2747372c9fad7342b",
+      "responseSha256": "03978fa48421e8fe81927bb08183748f43bbfe94d3670588bba264f8cdd7bafc",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
+  },
+  {
+    "inventoryPosition": 578,
+    "identity": {
+      "code": "CS-0005",
+      "id": 157456,
+      "name": "CUTIE STREET 定番タオル",
+      "productUrl": "https://asobisystem.shop/products/CS-0005"
+    },
+    "status": "mapped",
+    "kind": "towel",
+    "label": "면 타월",
+    "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다.",
+    "jimpass": {
+      "code": "22",
+      "label": "타월",
+      "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+    },
+    "general": {
+      "code": "069",
+      "label": "[목록통관] 타월/원단",
+      "source": {
+        "file": "General_Excel_Upload.xlsx",
+        "sheet": "카테고리 품목 코드",
+        "range": "A71:C71"
+      }
+    },
+    "requiresReview": false,
+    "reviewReason": "",
+    "evidence": {
+      "sourceUrl": "https://asobisystem.shop/products/CS-0005",
+      "checkedAt": "2026-12-12T05:25:08Z",
+      "descriptionSha256": "e97466be4c989cfb21a3b072b458c3c48751aadfc2faa285cbbd341f023ccc60",
+      "responseSha256": "c4bc174a6e9aa95f9810ccc3c3a105a83bae19281a40edd7ccb53ba6a277a26f",
+      "material": "素材: 綿100%",
+      "facts": [
+        "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다."
+      ],
+      "sourceCategories": [
+        {
+          "name": "タオル"
+        }
+      ]
+    }
   }
 ];

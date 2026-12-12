@@ -165,7 +165,16 @@ function renderItems() {
     if(!selectedMatch)matchField.classList.add('is-unmatched');
     matchField.append(label,picker.element,matchText);
     const productRow=node('div',undefined,'item-product-row'),thumbnail=node('div',undefined,'item-thumbnail');
-    function refreshThumbnail(){thumbnail.replaceChildren();const src=cachedThumbnail(item.imageUrl);if(src){const img=document.createElement('img');img.src=src;img.alt=`${item.name} 상품 이미지`;img.width=144;img.height=144;img.loading='lazy';img.decoding='async';thumbnail.append(img);}else thumbnail.append(node('span','이미지 없음','thumbnail-empty'));}
+    function refreshThumbnail(){
+      thumbnail.replaceChildren();
+      const product=selectedMatch?.product;
+      const previousImage=product?.images?.some(url=>imageKey(url)===imageKey(item.imageUrl));
+      const src=cachedThumbnail(item.imageUrl)||(previousImage?cachedThumbnail(product.imageUrl):'');
+      if(!src){thumbnail.append(node('span','이미지 없음','thumbnail-empty'));return;}
+      const img=document.createElement('img');
+      img.src=src;img.alt=`${item.name} 상품 이미지`;img.width=144;img.height=144;
+      img.loading='lazy';img.decoding='async';thumbnail.append(img);
+    }
     refreshThumbnail();productRow.append(thumbnail,matchField);card.append(productRow);
     requireField(select,'상품을 선택하거나 아래 상품 URL을 직접 입력해 주세요.',()=>!!item.matchedId||!!safeUrl(item.productUrl,'product'),()=>!isNonPhysical()&&effectiveTemplate()!=='hoottown-fast');
     const fields=node('div',undefined,'field-grid item-fields');
@@ -542,7 +551,9 @@ async function init() {
   mode.addEventListener('change',setTemplate);
   $('tracking').parentElement.hidden=true;
   const collectedAt=new Date(catalog.updatedAt),collectedDate=Number.isFinite(collectedAt.getTime())?new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(collectedAt):'';
-  document.querySelector('.catalog-note').textContent=`공개 상품 ${catalog.products.length.toLocaleString()}개의 공식 상품 URL·이미지·이름을 대조합니다. 목록에 없거나 후보가 여러 개면 직접 확인해 주세요.${collectedDate?' 목록 수집: '+collectedDate:''}`;
+  const historical = catalog.coverage?.historicalProducts ?? 0;
+  const historyNote = historical ? `(이전 주문용 ${historical}개 포함)` : '';
+  document.querySelector('.catalog-note').textContent=`상품 ${catalog.products.length.toLocaleString('ko-KR')}개${historyNote}의 URL·이미지·이름을 대조합니다. 목록에 없거나 후보가 여러 개면 직접 확인해 주세요.${collectedDate?' 목록 수집: '+collectedDate:''}`;
   for(const n of document.querySelectorAll('.template-copy strong'))if(n.textContent==='General Excel')n.textContent='훗타운';
   document.querySelector('label[for=general-category]').textContent='훗타운 공통 품목코드 (상품별 자동 분류를 덮어쓸 때)';
   document.querySelector('label[for=jimpass-category]').textContent='짐패스 공통 품목코드 (상품별 자동 분류를 덮어쓸 때)';
