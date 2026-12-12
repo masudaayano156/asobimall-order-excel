@@ -1,6 +1,7 @@
 /** Conditional HS candidates from verified public material/type evidence. */
 import {suggestPostmallHs as currentSuggestion} from './postmall-hs-core.mjs';
 import {resolveProductMaterial} from './material-evidence.mjs';
+import {PRODUCT_DETAIL_CLASSIFICATIONS} from './product-classifications.mjs?v=3';
 
 const checkedAt = '2026-10-31';
 const source = keyword => `https://www.postmall.net/api/hscodes?tag=true&q=${encodeURIComponent(keyword)}`;
@@ -47,8 +48,87 @@ function context({name, product, classification}) {
     details: normalize([material, ...facts].join('\n')), hasProof: Boolean(verified || publicProof), publicProof, evidence};
 }
 
-/** Returns a review-required candidate from type, material or approved goods defaults. */
+// The Postmall finder has separate "other" headings by material and use.
+// Bind reviewed fallback choices to the same product evidence as the catalog.
+const reviewedByCode = new Map(PRODUCT_DETAIL_CLASSIFICATIONS.map(row => [row.identity.code, row]));
+const portraitCards = new Set(['FZ-00729', 'CT-00381', 'SS-0262', 'CS-0434', 'MS-00048']);
+const randomCapsules = new Set(['FZ-00730', 'CT-00382', 'SS-0263', 'CS-0435', 'MS-00049']);
+const cottonTowels = new Set(['KL-0031', 'KL-0034', 'CT-00385']);
+const boaTowels = new Set(['FZ-00731', 'CT-00383', 'SS-0264', 'CS-0436', 'MS-00050']);
+
+function reviewedEstimate(code, label, reason, ruleId, sourceUrl) {
+  return {...proposal(code, label, reason, ruleId, sourceUrl), checkedAt:'2026-12-12', estimated:true};
+}
+
+// Keep unconfirmed choices out of the spreadsheet until the user selects one.
+export function postmallGoodsGuide({product, classification} = {}) {
+  const entry = reviewedByCode.get(product?.code);
+  const evidence = classification?.evidence;
+  if (!entry || classification?.nonPhysical || classification?.source !== 'product-detail'
+    || entry.kind !== classification.kind || entry.identity.id !== product.id
+    || entry.identity.name !== product.name || entry.identity.productUrl !== product.productUrl
+    || evidence?.sourceUrl !== product.productUrl || !evidence.descriptionSha256
+    || evidence.descriptionSha256 !== entry.evidence.descriptionSha256
+    || evidence.material !== entry.evidence.material) return null;
+
+  const sku = product.code;
+  const material = normalize(evidence.material);
+  if (portraitCards.has(sku) && classification.kind === 'photo_card' && /^素材:\s*PP$/i.test(material)) {
+    // Section VII note 2 covers plastic articles whose printed image is their main use.
+    const label = '기타 인쇄물 · 투명 포토카드';
+    const reason = '인물 사진이 주된 용도인 PP 인쇄 카드 기준입니다. 게임용·접착식 카드는 제외합니다.';
+    return {label, reason, suggestion: reviewedEstimate('491191', label, reason, 'printed-pp-portrait-v1', wco('1049'))};
+  }
+  if (sku === 'MS-0052' && classification.kind === 'fanlight') {
+    const label = '기타 오락용품 · 공연 응원봉';
+    const reason = '관세평가분류원의 유사 응원봉 사례를 기준으로 제안합니다. 공연 응원용 본체인지 확인해 주세요.';
+    return {label, reason, suggestion: reviewedEstimate('950590', label, reason, 'concert-light-stick-v1',
+      'https://unipass.customs.go.kr/clip/prlstclsfsrch/retrieveDmstPrlstClsfCaseDtl.do?rrdcNo=0072026004445')};
+  }
+  if (classification.kind === 'towel' && (cottonTowels.has(sku) || boaTowels.has(sku) || sku === 'MS-0053')) {
+    const choices = [
+      ['630260','면 테리 타월 · 표면에 고리나 파일이 있는 경우'],
+      ['630291','기타 면 타월 · 거즈 등 비테리 직물'],
+    ];
+    if (!cottonTowels.has(sku)) choices.push(['630293','인조섬유 타월 · 폴리에스터 등']);
+    const label = '기타 굿즈 · ' + classification.label;
+    if (sku === 'MS-0053') {
+      return {label, choices, reason:'소재 표기가 없어 타월의 세탁 라벨을 보고 선택해 주세요.'};
+    }
+    const boa = boaTowels.has(sku);
+    if (boa ? !/本体:\s*綿.*ボア部分:\s*ポリエステル/.test(material) : !/綿100%/.test(material)) return null;
+    const reason = boa
+      ? '면 본체가 테리 타월이라고 가정한 제안입니다. 보아 부분이 주된 소재이거나 목도리라면 품목을 다시 확인해 주세요.'
+      : '포스트몰 수건/타월 검색값입니다. 면 테리 직물로 가정했으므로 실제 짜임을 확인해 주세요.';
+    return {label, reason, choices, suggestion: reviewedEstimate('630260', '면 테리 타월', reason, 'postmall-cotton-towel-estimate-v1', source('수건/타월'))};
+  }
+  if (randomCapsules.has(sku) && classification.kind === 'mixed_random_goods') {
+    return {
+      label:'기타 굿즈 · 랜덤 캡슐',
+      reason:'받은 구성품에 맞춰 선택해 주세요. 여러 종류가 섞이면 배대지에서 품목별로 나눠 주세요.',
+      choices:[
+        ['711719','금속 캔 배지'],
+        ['392690','플라스틱 배지 보호 커버'],
+        ['401699','가황고무 케이블 밴드'],
+        ['482010','종이 점착 메모지 묶음'],
+      ],
+    };
+  }
+  if (sku === 'KPP-90001' && classification.kind === 'mixed_album_set') {
+    return {
+      label:'기타 굿즈 · 한정판 앨범 세트',
+      reason:'티셔츠와 굿즈가 동봉된 앨범입니다. 음반으로 일괄 신청 가능한 경우에만 CD 코드를 선택해 주세요.',
+      choices:[['852349','음악 CD · 음반으로 신청할 때']],
+    };
+  }
+  return null;
+}
+
 export function suggestPostmallHs(input = {}) {
+  return primaryHsSuggestion(input) ?? postmallGoodsGuide(input)?.suggestion ?? null;
+}
+
+function primaryHsSuggestion(input) {
   const {classification, product} = input;
   const kind = String(classification?.kind ?? '');
   if (!kind || classification?.nonPhysical || classification?.reviewStatus === 'non_physical'

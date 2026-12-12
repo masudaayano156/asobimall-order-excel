@@ -14,8 +14,8 @@
       "pending": 18
     },
     "postmall": {
-      "proposed": 1723,
-      "pending": 1444
+      "proposed": 1737,
+      "pending": 1430
     },
     "excludedNonPhysical": 19
   },
@@ -132,10 +132,10 @@
       "requiresReview": true,
       "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "491191",
+      "postmallRuleId": "printed-pp-portrait-v1",
+      "postmallSourceUrl": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1049_2022e.pdf?la=en",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -150,10 +150,10 @@
       "requiresReview": true,
       "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "491191",
+      "postmallRuleId": "printed-pp-portrait-v1",
+      "postmallSourceUrl": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1049_2022e.pdf?la=en",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -168,10 +168,10 @@
       "requiresReview": true,
       "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "491191",
+      "postmallRuleId": "printed-pp-portrait-v1",
+      "postmallSourceUrl": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1049_2022e.pdf?la=en",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -186,10 +186,10 @@
       "requiresReview": true,
       "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "491191",
+      "postmallRuleId": "printed-pp-portrait-v1",
+      "postmallSourceUrl": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1049_2022e.pdf?la=en",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -204,10 +204,10 @@
       "requiresReview": true,
       "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "491191",
+      "postmallRuleId": "printed-pp-portrait-v1",
+      "postmallSourceUrl": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1049_2022e.pdf?la=en",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -330,10 +330,10 @@
       "requiresReview": false,
       "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -348,10 +348,10 @@
       "requiresReview": true,
       "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -366,10 +366,10 @@
       "requiresReview": true,
       "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -384,10 +384,10 @@
       "requiresReview": true,
       "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -402,10 +402,10 @@
       "requiresReview": true,
       "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -420,10 +420,10 @@
       "requiresReview": true,
       "reason": "약 110 × 20 cm 크기의 머플러 타월입니다. 본체는 면, 보아 부분은 폴리에스테르로 기재되어 있습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -456,10 +456,10 @@
       "requiresReview": false,
       "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -600,10 +600,10 @@
       "requiresReview": true,
       "reason": "공식 설명에서 멤버별 색상 7가지로 빛나는 응원봉 본체를 확인했습니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "950590",
+      "postmallRuleId": "concert-light-stick-v1",
+      "postmallSourceUrl": "https://unipass.customs.go.kr/clip/prlstclsfsrch/retrieveDmstPrlstClsfCaseDtl.do?rrdcNo=0072026004445",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {
@@ -654,10 +654,10 @@
       "requiresReview": false,
       "reason": "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다.",
       "nonPhysical": false,
-      "postmallHsCode": "",
-      "postmallRuleId": "",
-      "postmallSourceUrl": "",
-      "postmallRequiresReview": false,
+      "postmallHsCode": "630260",
+      "postmallRuleId": "postmall-cotton-towel-estimate-v1",
+      "postmallSourceUrl": "https://www.postmall.net/api/hscodes?tag=true&q=%EC%88%98%EA%B1%B4%2F%ED%83%80%EC%9B%94",
+      "postmallRequiresReview": true,
       "mappingPolicyId": ""
     },
     {

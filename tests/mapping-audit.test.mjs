@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {classifyCatalogProduct} from '../dist/categories.mjs';
-import {suggestPostmallHs} from '../dist/postmall-hs.mjs';
+import {postmallGoodsGuide, suggestPostmallHs} from '../dist/postmall-hs.mjs';
 
 const read = file => fs.readFile(new URL('../dist/' + file, import.meta.url), 'utf8').then(JSON.parse);
 const [catalog, registry, general] = await Promise.all(['catalog.json', 'product-classifications.json', 'general-config.json'].map(read));
@@ -38,10 +38,14 @@ test('all HS proposals have verified headings, explicit review status and public
   for (const {product, classification, hs} of rows) {
     if (classification.nonPhysical) { assert.equal(hs, null, product.code); continue; }
     if (!hs) continue;
-    assert.match(hs.code, /^\d{6}$/); assert.ok(verifiedHs.has(hs.code), product.code);
+    assert.match(hs.code, /^\d{6}$/);
+    if(hs.code==='950590'){
+      assert.equal(product.code,'MS-0052');
+      assert.equal(hs.sourceUrl,'https://unipass.customs.go.kr/clip/prlstclsfsrch/retrieveDmstPrlstClsfCaseDtl.do?rrdcNo=0072026004445');
+    }else assert.ok(verifiedHs.has(hs.code), product.code);
     assert.equal(hs.requiresReview, true); assert.ok(hs.reason); assert.ok(hs.ruleId);
     const url = new URL(hs.sourceUrl); assert.equal(url.protocol, 'https:');
-    assert.ok(['www.postmall.net','www.wcoomd.org','www.customs.go.jp'].includes(url.hostname));
+    assert.ok(['www.postmall.net','www.wcoomd.org','www.customs.go.jp','unipass.customs.go.kr'].includes(url.hostname));
     if (/clothing|tshirt|hoodie|sweatshirt|towel|pouch|bag|candy|food|powerbank|perfume|drinkware/.test(classification.kind)) assert.notEqual(hs.ruleId, 'user-requested-other-toy-default-v1', product.code);
   }
 });
@@ -81,12 +85,40 @@ test('paper and clear trading cards have distinct evidence, and mixed sets keep 
   for (const code of ['FZ-00729', 'CT-00381', 'SS-0262', 'CS-0434', 'MS-00048']) {
     const row = byCode.get(code);
     assert.equal(row.classification.evidence.material, '素材: PP', code);
-    assert.equal(row.hs, null, code);
+    assert.equal(row.hs.code, '491191', code);
+    assert.equal(row.hs.estimated, true);
+    assert.equal(row.hs.ruleId, 'printed-pp-portrait-v1');
   }
   for (const code of ['FZ-00730', 'CT-00382', 'SS-0263', 'CS-0435', 'MS-00049', 'KPP-90001']) {
     const row = byCode.get(code);
     assert.equal(row.classification.source, 'product-detail', code);
     assert.equal(row.classification.requiresReview, true, code);
     assert.equal(row.hs, null, code);
+  }
+});
+
+test('reviewed merchandise offers specific choices and preserves uncertain content as a draft', () => {
+  const byCode = new Map(rows.map(row => [row.product.code, row]));
+  for(const code of ['KL-0031','KL-0034','CT-00385','FZ-00731','CT-00383','SS-0264','CS-0436','MS-00050']){
+    const row=byCode.get(code);
+    assert.equal(row.hs.code,'630260',code);
+    assert.equal(row.hs.estimated,true);
+    assert.ok(postmallGoodsGuide(row).choices.some(([value])=>value==='630291'));
+  }
+  const logo=byCode.get('MS-0053');
+  assert.equal(logo.hs,null);
+  assert.deepEqual(postmallGoodsGuide(logo).choices.map(([value])=>value),['630260','630291','630293']);
+  const lamp=byCode.get('MS-0052');
+  assert.equal(lamp.hs.code,'950590');
+  assert.equal(lamp.hs.estimated,true);
+  const capsule=byCode.get('CS-0435');
+  assert.deepEqual(postmallGoodsGuide(capsule).choices.map(([value])=>value),['711719','392690','401699','482010']);
+  assert.equal(postmallGoodsGuide(byCode.get('KPP-90001')).choices[0][0],'852349');
+  for(const row of [capsule,logo,lamp,byCode.get('CS-0434')]){
+    const changed={...row.product,id:0};
+    assert.equal(postmallGoodsGuide({...row,product:changed}),null);
+    const classification=structuredClone(row.classification);
+    classification.evidence.descriptionSha256='0'.repeat(64);
+    assert.equal(postmallGoodsGuide({...row,classification}),null);
   }
 });

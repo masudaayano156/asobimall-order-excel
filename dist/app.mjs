@@ -13,7 +13,7 @@ import {formatJimpassName,isValidJimpassName,jimpassNameLength} from './jimpass-
 import {initDownloadReview} from './download-review.mjs';
 import {CARRIERS,resolveOrderShipping} from './order-shipping.mjs';
 import {getFixedShippingErrors} from './fixed-shipping.mjs';
-import {suggestPostmallHs} from './postmall-hs.mjs?v=3';
+import {suggestPostmallHs, postmallGoodsGuide} from './postmall-hs.mjs?v=4';
 
 const $ = id => document.getElementById(id);
 const dummy = {recipient:'홍길동', phone:'01000000000', postal:'00000', address:'예시 주소 (실제 주소로 변경)', address2:'예시 상세주소', customs:'P000000000000'};
@@ -122,7 +122,9 @@ function assignCategory(item, reference) {
   item.classification=classification;
   if(!item.jimpassCategoryEdited)item.jimpassCategory=classification.jimpassCode??'';
   if(!item.generalCategoryEdited)item.generalCategory=classification.generalCode??'';
-  item.postmallHsSuggestion=suggestPostmallHs({name:item.name,classification,product});
+  const source = {name:item.name, classification, product};
+  item.postmallHsSuggestion=suggestPostmallHs(source);
+  item.postmallGuide=postmallGoodsGuide(source);
   if(!item.postmallHsCodeEdited)item.postmallHsCode=item.postmallHsSuggestion?.code??'';
 }
 function currentCategory(item) {return template()==='postmall'?normalizedHsCode(item.postmallHsCode):template()==='jimpass'?item.jimpassCategory:item.generalCategory;}
@@ -132,9 +134,16 @@ function hoottownCategoryDisplayLabel(category){return `${category.code} · ${ca
 function populateCategories(select,value) {
   selectOptions(select,config.categories.map(c=>({value:c.code,label:hoottownCategoryDisplayLabel(c)})),'미분류 · 직접 선택'); select.value=value??'';
 }
-function itemCategoryLabel(item){return template()==='postmall'?`HS CODE · ${item.classification?.label||'상품별 확인'}`:`품목코드 · ${item.classification?.label||'미분류'}`;}
+function itemCategoryLabel(item){
+  if(template()==='postmall')return `HS CODE · ${item.postmallGuide?.label || item.classification?.label || '상품별 확인'}`;
+  return `품목코드 · ${item.classification?.label || '미분류'}`;
+}
 function itemCategoryNote(item){
   if(template()!=='postmall')return item.classification?.reason||'품목을 직접 확인해 주세요.';
+  if(item.postmallGuide && (!item.postmallHsCodeEdited || item.postmallGuide.choices?.some(([code])=>code===currentCategory(item)))){
+    if(item.postmallHsCodeEdited && item.classification.kind==='towel')return '선택한 타월 소재와 짜임이 실제 상품과 맞는지 확인해 주세요.';
+    return item.postmallGuide.reason;
+  }
   if(item.postmallHsCodeEdited)return currentCategory(item)?'직접 입력한 HS를 유지합니다. 상품이 바뀌었다면 실제 품목·소재와 코드를 다시 확인해 주세요.':'직접 비운 HS 공란을 유지합니다. 실제 업로드 전에 공식 HS 찾기에서 상품별 코드를 확인해 주세요.';
   if(item.postmallHsSuggestion)return `HS 자동 제안입니다. ${item.postmallHsSuggestion.reason}`;
   return '포스트몰 공식 HS 찾기에서 실제 품목·소재를 확인해 입력하세요. 다른 배대지 품목번호는 사용할 수 없습니다. 미확인 공란은 초안이며 실제 업로드 전에 확인해야 합니다.';
@@ -203,19 +212,55 @@ function renderItems() {
     cat.disabled=isNonPhysical();
     if(isNonPhysical()){if(cat.tagName==='SELECT')option(cat,'','배송 대상 아님 · 코드 불필요');else cat.placeholder='배송 대상 아님 · 코드 불필요';}
     else if(template()==='general')populateCategories(cat,item.generalCategory);else{cat.value=currentCategory(item)??'';cat.placeholder=template()==='postmall'?'공식 조회한 숫자 6·8·10자리':'짐패스 품목코드 · 확인 후 입력';}
-    function editCategory(){if(template()==='postmall'){item.postmallHsCode=cat.value;item.postmallHsCodeEdited=true;classificationNote.textContent=itemCategoryNote(item);refreshHsBadge();}else if(template()==='general'){item.generalCategory=cat.value;item.generalCategoryEdited=true;}else{item.jimpassCategory=cat.value;item.jimpassCategoryEdited=true;}updateSummary();}
+    let hsChoices;
+    function editCategory(){
+      if(template()==='postmall'){
+        item.postmallHsCode=cat.value;
+        item.postmallHsCodeEdited=true;
+        if(hsChoices)hsChoices.value=item.postmallGuide.choices.some(([code])=>code===currentCategory(item))?currentCategory(item):'';
+        classificationNote.textContent=itemCategoryNote(item);
+        refreshHsBadge();
+      }else if(template()==='general'){
+        item.generalCategory=cat.value;
+        item.generalCategoryEdited=true;
+      }else{
+        item.jimpassCategory=cat.value;
+        item.jimpassCategoryEdited=true;
+      }
+      updateSummary();
+    }
     cat.addEventListener('change',editCategory);
     if(template()!=='general')cat.addEventListener('input',editCategory);
     if(template()==='postmall'){cat.inputMode='numeric';cat.autocomplete='off';cat.dataset.field='postmall-hs';cat.addEventListener('blur',()=>{item.postmallHsCode=normalizedHsCode(item.postmallHsCode);cat.value=item.postmallHsCode;refreshRequiredFields();});}
     const classificationNote=node('p',itemCategoryNote(item),'field-hint');
     categoryField.append(clabel,cat,classificationNote);fields.append(categoryField);
-    requireField(cat,template()==='postmall'?'HS 미확인 · 공식 HS 찾기에서 상품별 코드를 확인해 주세요. 공란은 초안으로만 작성됩니다.':'필수 선택 · 상품에 맞는 품목코드를 선택하거나 입력해 주세요.',()=>template()==='postmall'?isValidHsCode(item.postmallHsCode):!!currentCategory(item),()=>!isNonPhysical(),!isNonPhysical()&&template()!=='postmall');
+    if(template()==='postmall' && item.postmallGuide?.choices){
+      hsChoices=document.createElement('select');
+      hsChoices.setAttribute('aria-label',`${index+1}번 상품 · ${item.postmallGuide.label} 세부 품목`);
+      option(hsChoices,'','실물에 맞는 품목 선택 또는 아래에 직접 입력');
+      for(const [code,label] of item.postmallGuide.choices){
+        option(hsChoices,code,`${label} (${code})`);
+        if(code===currentCategory(item))hsChoices.value=code;
+      }
+      hsChoices.addEventListener('change',()=>{
+        cat.value=hsChoices.value;
+        cat.dispatchEvent(new Event('input',{bubbles:true}));
+      });
+      cat.before(hsChoices);
+    }
+    const hsError=hsChoices?'품목을 선택하거나 HS 코드를 입력해 주세요. 공란은 초안으로 저장됩니다.':'HS 미확인 · 공식 HS 찾기에서 상품별 코드를 확인해 주세요. 공란은 초안으로만 작성됩니다.';
+    requireField(cat,template()==='postmall'?hsError:'필수 선택 · 상품에 맞는 품목코드를 선택하거나 입력해 주세요.',()=>template()==='postmall'?isValidHsCode(item.postmallHsCode):!!currentCategory(item),()=>!isNonPhysical(),!isNonPhysical()&&template()!=='postmall');
     function refreshHsBadge(){
       if(template()!=='postmall')return;
       let badge=clabel.querySelector('.required-text,.optional');if(isNonPhysical()){badge?.remove();return;}
       if(!badge){badge=node('span');clabel.append(badge);}
       const valid=isValidHsCode(item.postmallHsCode);badge.className=valid?'optional':'required-text';
-      badge.textContent=valid?(item.postmallHsCodeEdited?'  직접 입력':item.postmallHsSuggestion?'  자동 제안':'  입력됨'):'  확인 필요';
+      if(!valid)badge.textContent='  확인 필요';
+      else if(item.postmallHsCodeEdited)badge.textContent=hsChoices?.value?'  선택한 품목':'  직접 입력';
+      else if(item.postmallHsSuggestion?.estimated){
+        badge.className='required-text';
+        badge.textContent='  추정 · 확인 필요';
+      }else badge.textContent=item.postmallHsSuggestion?'  자동 제안':'  입력됨';
     }
     if(template()==='postmall'){
       refreshHsBadge();
@@ -449,6 +494,10 @@ async function download() {
   refreshRequiredFields();
   if(errors.length){status('export-status',errors.join('\n'),true);return;}
   const revision=stateRevision,kind=effectiveTemplate();
+  const hsReminder=$('download-review-hs');
+  const estimates=kind==='postmall'?rows.filter(row=>row.postmallHsSuggestion?.estimated&&!row.postmallHsCodeEdited).length:0;
+  hsReminder.hidden=!estimates;
+  hsReminder.textContent=estimates?`HS 코드 ${estimates}건은 추정값입니다. 포스트몰에 올리기 전에 실제 품목·소재와 맞는지 확인해 주세요.`:'';
   reviewPending=true;let confirmed=false;
   try{confirmed=await confirmDownloadReview();}
   catch{if(downloadStateCurrent(revision))status('export-status','다운로드 확인 창을 열지 못했습니다. 다시 시도해 주세요.',true);return;}
