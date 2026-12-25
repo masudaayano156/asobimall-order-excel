@@ -1,5 +1,5 @@
 /** Product-kind suggestions tied to each forwarder's own documented code list. */
-import {PRODUCT_DETAIL_CLASSIFICATIONS} from './product-classifications.mjs?v=3';
+import {PRODUCT_DETAIL_CLASSIFICATIONS} from './product-classifications.mjs?v=4';
 
 const JIMPASS = 'https://www.jimpass.com/tool/agencyCategory.php?category=';
 const GENERAL_FILE = 'General_Excel_Upload.xlsx';

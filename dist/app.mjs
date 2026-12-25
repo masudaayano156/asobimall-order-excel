@@ -1,6 +1,6 @@
 import {parseOrders,editableItemOptions} from './parser.mjs';
 import {findMatches, safeUrl} from './catalog-match.mjs';
-import {classifyProduct,classifyCatalogProduct} from './categories.mjs?v=3';
+import {classifyProduct,classifyCatalogProduct} from './categories.mjs?v=4';
 import {exportWorkbook} from './exporter.mjs';
 import {initNavigation} from './navigation.mjs';
 import {loadJson,loadTemplate} from './data.mjs?v=3';
@@ -13,7 +13,7 @@ import {formatJimpassName,isValidJimpassName,jimpassNameLength} from './jimpass-
 import {initDownloadReview} from './download-review.mjs';
 import {CARRIERS,resolveOrderShipping} from './order-shipping.mjs';
 import {getFixedShippingErrors} from './fixed-shipping.mjs';
-import {suggestPostmallHs, postmallGoodsGuide} from './postmall-hs.mjs?v=4';
+import {suggestPostmallHs, postmallGoodsGuide} from './postmall-hs.mjs?v=5';
 
 const $ = id => document.getElementById(id);
 const dummy = {recipient:'홍길동', phone:'01000000000', postal:'00000', address:'예시 주소 (실제 주소로 변경)', address2:'예시 상세주소', customs:'P000000000000'};

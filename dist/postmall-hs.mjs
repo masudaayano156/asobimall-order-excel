@@ -1,7 +1,7 @@
 /** Conditional HS candidates from verified public material/type evidence. */
 import {suggestPostmallHs as currentSuggestion} from './postmall-hs-core.mjs';
-import {resolveProductMaterial} from './material-evidence.mjs';
-import {PRODUCT_DETAIL_CLASSIFICATIONS} from './product-classifications.mjs?v=3';
+import {resolveProductMaterial} from './material-evidence.mjs?v=2';
+import {PRODUCT_DETAIL_CLASSIFICATIONS} from './product-classifications.mjs?v=4';
 
 const checkedAt = '2026-10-31';
 const source = keyword => `https://www.postmall.net/api/hscodes?tag=true&q=${encodeURIComponent(keyword)}`;
@@ -51,10 +51,14 @@ function context({name, product, classification}) {
 // The Postmall finder has separate "other" headings by material and use.
 // Bind reviewed fallback choices to the same product evidence as the catalog.
 const reviewedByCode = new Map(PRODUCT_DETAIL_CLASSIFICATIONS.map(row => [row.identity.code, row]));
-const portraitCards = new Set(['FZ-00729', 'CT-00381', 'SS-0262', 'CS-0434', 'MS-00048']);
+const portraitCards = new Set([
+  'FZ-00729', 'CT-00381', 'SS-0262', 'CS-0434', 'MS-00048',
+  'FZ-00737', 'CT-00390', 'SS-0270', 'CS-0442', 'MS-0058',
+]);
 const randomCapsules = new Set(['FZ-00730', 'CT-00382', 'SS-0263', 'CS-0435', 'MS-00049']);
 const cottonTowels = new Set(['KL-0031', 'KL-0034', 'CT-00385']);
 const boaTowels = new Set(['FZ-00731', 'CT-00383', 'SS-0264', 'CS-0436', 'MS-00050']);
+const unmaterialedTowels = new Set(['MS-0053', 'ASB-LY0044-1', 'ASB-LY0044', 'ASB-LY0008-1', 'ASB-SS0082']);
 
 function reviewedEstimate(code, label, reason, ruleId, sourceUrl) {
   return {...proposal(code, label, reason, ruleId, sourceUrl), checkedAt:'2026-12-12', estimated:true};
@@ -85,14 +89,14 @@ export function postmallGoodsGuide({product, classification} = {}) {
     return {label, reason, suggestion: reviewedEstimate('950590', label, reason, 'concert-light-stick-v1',
       'https://unipass.customs.go.kr/clip/prlstclsfsrch/retrieveDmstPrlstClsfCaseDtl.do?rrdcNo=0072026004445')};
   }
-  if (classification.kind === 'towel' && (cottonTowels.has(sku) || boaTowels.has(sku) || sku === 'MS-0053')) {
+  if (classification.kind === 'towel' && (cottonTowels.has(sku) || boaTowels.has(sku) || unmaterialedTowels.has(sku))) {
     const choices = [
       ['630260','면 테리 타월 · 표면에 고리나 파일이 있는 경우'],
       ['630291','기타 면 타월 · 거즈 등 비테리 직물'],
     ];
     if (!cottonTowels.has(sku)) choices.push(['630293','인조섬유 타월 · 폴리에스터 등']);
     const label = '기타 굿즈 · ' + classification.label;
-    if (sku === 'MS-0053') {
+    if (unmaterialedTowels.has(sku)) {
       return {label, choices, reason:'소재 표기가 없어 타월의 세탁 라벨을 보고 선택해 주세요.'};
     }
     const boa = boaTowels.has(sku);
@@ -111,6 +115,18 @@ export function postmallGoodsGuide({product, classification} = {}) {
         ['392690','플라스틱 배지 보호 커버'],
         ['401699','가황고무 케이블 밴드'],
         ['482010','종이 점착 메모지 묶음'],
+      ],
+    };
+  }
+  if (sku === 'SS-0258' && classification.kind === 'mixed_random_goods') {
+    return {
+      label:'기타 굿즈 · 랜덤 캡슐',
+      reason:'받은 구성품에 맞춰 선택해 주세요. 여러 종류가 섞이면 배대지에서 품목별로 나눠 주세요.',
+      choices:[
+        ['711719','금속 캔 배지'],
+        ['420292','천 주머니·파우치 (巾着)'],
+        ['961511','플라스틱 앞머리 클립'],
+        ['392690','플라스틱 미니 포토 케이스'],
       ],
     };
   }

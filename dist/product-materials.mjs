@@ -2,6 +2,1560 @@
 export const PRODUCT_MATERIALS = [
   {
     "identity": {
+      "id": 211578,
+      "code": "FZ-00737",
+      "name": "FRUITS ZIPPER クリアトレーディングカード -2026 Christmas edition-（全6種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00737"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00737",
+    "checkedAt": "2026-12-25T01:04:54Z",
+    "descriptionSha256": "0ee9abdf6ab62b1d6ff9693160b259f968e29994fb105ee033eba81386473189",
+    "responseSha256": "7e5f9949ddb8b98f29e6020df660fdfe754a94b04fd3429210d2002344e0c793"
+  },
+  {
+    "identity": {
+      "id": 211582,
+      "code": "FZ-00733",
+      "name": "FRUITS ZIPPER メンバー別アクスタ -2026 Christmas edition- （全6種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00733"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00733",
+    "checkedAt": "2026-12-25T01:04:57Z",
+    "descriptionSha256": "9be411602a079e520c0835186dec604a0f3a2a510742f9c5356617be169b4248",
+    "responseSha256": "86172dcbd6f72a2f37635755c5148158be54d78240714bea1d3d889905449fc8"
+  },
+  {
+    "identity": {
+      "id": 211580,
+      "code": "FZ-00735",
+      "name": "FRUITS ZIPPER ランダムトレーディングカード -2026 Christmas edition- （全18種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00735"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00735",
+    "checkedAt": "2026-12-25T01:04:57Z",
+    "descriptionSha256": "d5cd6f87081a39efc710e75de4879d1be5eee4468368a02a1dff9218aad92fa6",
+    "responseSha256": "c8f9b011e079d468519f6709800a8a14c4a80938ca1c8286bac51bd2df229fcf"
+  },
+  {
+    "identity": {
+      "id": 211581,
+      "code": "FZ-00734",
+      "name": "FRUITS ZIPPER 写真L判2枚セット -2026 Christmas edition- （全6種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00734"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00734",
+    "checkedAt": "2026-12-25T01:04:59Z",
+    "descriptionSha256": "7be65959c0b626e57aefd86fdc5e4d1589764f3bc4d532b4456e6b1fe686f16f",
+    "responseSha256": "939b2157ab5ab7d0139efc81247f9bd5127de54d6cccbc88696daf28c013056c"
+  },
+  {
+    "identity": {
+      "id": 211621,
+      "code": "FZ-00634",
+      "name": "FRUITS ZIPPER ランダムトレーディングカード -KAWAII LAB. 4th ANNIV.衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00634"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00634",
+    "checkedAt": "2026-12-25T01:05:00Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "9b6183a6f5112c2e4483ccac0f227ff17210efbc7f961af066e32e4cd0e278cd"
+  },
+  {
+    "identity": {
+      "id": 211573,
+      "code": "CT-00390",
+      "name": "CANDY TUNE クリアトレーディングカード -2026 Christmas edition-（全6種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CT-00390"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00390",
+    "checkedAt": "2026-12-25T01:05:04Z",
+    "descriptionSha256": "33484a58906b9f90a072bff0395ab822fbd63c43f9b750d083b7afcf54037302",
+    "responseSha256": "0bbcc7d0eba239cab6ef88a9af4362b6f11a3bb36b96177ca0bca31c89eeaaa9"
+  },
+  {
+    "identity": {
+      "id": 211577,
+      "code": "CT-00386",
+      "name": "CANDY TUNE メンバー別アクスタ -2026 Christmas edition- （全6種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00386"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00386",
+    "checkedAt": "2026-12-25T01:05:06Z",
+    "descriptionSha256": "4d1af1857fd9c783a7e3dca2343a1752d67048695ab23236c25c46b5779c73f7",
+    "responseSha256": "ae95e27110676b22f73c869e55bc82fc4576afa6994ca8aa221f2510ca0cd690"
+  },
+  {
+    "identity": {
+      "id": 211575,
+      "code": "CT-00388",
+      "name": "CANDY TUNE ランダムトレーディングカード -2026 Christmas edition- （全18種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00388"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00388",
+    "checkedAt": "2026-12-25T01:05:07Z",
+    "descriptionSha256": "07becc1a24831e7e22884c7d321ee614b105d2bf7d5d2f02201b51a8a061ff83",
+    "responseSha256": "9f1b42cf483acced37c35303e5ecb2e2942d12c91e89052836b00d3188417969"
+  },
+  {
+    "identity": {
+      "id": 211576,
+      "code": "CT-00387",
+      "name": "CANDY TUNE 写真L判2枚セット -2026 Christmas edition- （全6種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00387"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00387",
+    "checkedAt": "2026-12-25T01:05:08Z",
+    "descriptionSha256": "55e9df3714a3a64926f3b8b837d4f2c88338bac04c61fa4f27d32b2d10e87ee2",
+    "responseSha256": "f07db927da92274917973863c5e76c3dd19775be404d7f69f3ddfb4063f86138"
+  },
+  {
+    "identity": {
+      "id": 211619,
+      "code": "CT-00304",
+      "name": "CANDY TUNE ランダムトレーディングカード -KAWAII LAB. 4th ANNIV.衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/CT-00304"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CT-00304",
+    "checkedAt": "2026-12-25T01:05:09Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "08c8e9ef041f4614802b8c59ae2afeba64008afab757baf84b1a11d4ae76a1b4"
+  },
+  {
+    "identity": {
+      "id": 211568,
+      "code": "SS-0270",
+      "name": "SWEET STEADY クリアトレーディングカード -2026 Christmas edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/SS-0270"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0270",
+    "checkedAt": "2026-12-25T01:05:13Z",
+    "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+    "responseSha256": "6dd5455f9c23b48a38e9e05a4baed619f3b9b014a109ea8a5047bda55a200aec"
+  },
+  {
+    "identity": {
+      "id": 211572,
+      "code": "SS-0266",
+      "name": "SWEET STEADY メンバー別アクスタ -2026 Christmas edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0266"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0266",
+    "checkedAt": "2026-12-25T01:05:15Z",
+    "descriptionSha256": "c71e3298819a2f50690335864b322e72151cd46de9b86499e1c8c74357615c37",
+    "responseSha256": "c84c9814fca06ff0f5c7bacb645ded82299c416c3723d06fe7cfeca7e1cbae4f"
+  },
+  {
+    "identity": {
+      "id": 211570,
+      "code": "SS-0268",
+      "name": "SWEET STEADY ランダムトレーディングカード -2026 Christmas edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0268"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0268",
+    "checkedAt": "2026-12-25T01:05:16Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "b8f90872753ec9269ded929b6089be7bef15d3094340c9e59c74670778996801"
+  },
+  {
+    "identity": {
+      "id": 211571,
+      "code": "SS-0267",
+      "name": "SWEET STEADY 写真L判2枚セット -2026 Christmas edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0267"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0267",
+    "checkedAt": "2026-12-25T01:05:17Z",
+    "descriptionSha256": "2859a4e6e2039fe0fe727c85babfc9a5f7ebce795521f43dc7c7db7b5d78f48f",
+    "responseSha256": "e6048f2a27c0c5285a60eaa6b423e10986e8dc7dca0975aa40f81322b9a3d819"
+  },
+  {
+    "identity": {
+      "id": 211617,
+      "code": "SS-0271",
+      "name": "SWEET STEADY ランダムトレーディングカード -KAWAII LAB. 4th ANNIV.衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0271"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0271",
+    "checkedAt": "2026-12-25T01:05:19Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "5712a948f83e673135d8632af35d8ba51f4e50df10334731eaea10e70c3a1b29"
+  },
+  {
+    "identity": {
+      "id": 211563,
+      "code": "CS-0442",
+      "name": "CUTIE STREET クリアトレーディングカード -2026 Christmas edition-（全8種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/CS-0442"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0442",
+    "checkedAt": "2026-12-25T01:05:23Z",
+    "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+    "responseSha256": "090d7bfb7d2d82aa7face3f6d9804ddcdd556f8cdf9780d7ef154ccac65939d1"
+  },
+  {
+    "identity": {
+      "id": 211567,
+      "code": "CS-0438",
+      "name": "CUTIE STREET メンバー別アクスタ -2026 Christmas edition-（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0438"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0438",
+    "checkedAt": "2026-12-25T01:05:25Z",
+    "descriptionSha256": "c71e3298819a2f50690335864b322e72151cd46de9b86499e1c8c74357615c37",
+    "responseSha256": "f8dd22e7884518e0ce2fcc79195d7b19220db37e05674b97c3bb0f97d467201b"
+  },
+  {
+    "identity": {
+      "id": 211565,
+      "code": "CS-0440",
+      "name": "CUTIE STREET ランダムトレーディングカード -2026 Christmas edition- （全24種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0440"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0440",
+    "checkedAt": "2026-12-25T01:05:26Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "c2917454af4e40a316e961cd6697b2b00b2d9911c48f37f11eaddc747de908f2"
+  },
+  {
+    "identity": {
+      "id": 211566,
+      "code": "CS-0439",
+      "name": "CUTIE STREET 写真L判2枚セット -2026 Christmas edition-（全8種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0439"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0439",
+    "checkedAt": "2026-12-25T01:05:27Z",
+    "descriptionSha256": "2859a4e6e2039fe0fe727c85babfc9a5f7ebce795521f43dc7c7db7b5d78f48f",
+    "responseSha256": "1d5f29e40a67ff4689aa15771c774eafa91e3bfe5a2020f1fbd8ae24e7b64fe1"
+  },
+  {
+    "identity": {
+      "id": 211615,
+      "code": "CS-0443",
+      "name": "CUTIE STREET ランダムトレーディングカード -KAWAII LAB. 4th ANNIV.衣装 edition- （全24種）",
+      "productUrl": "https://asobisystem.shop/products/CS-0443"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/CS-0443",
+    "checkedAt": "2026-12-25T01:05:28Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "8253f5c106a8113a4a3e157794842c9dedf6a031ddeb43c5676bc199b6ecc2ba"
+  },
+  {
+    "identity": {
+      "id": 211558,
+      "code": "MS-0058",
+      "name": "MORE STAR クリアトレーディングカード -2026 Christmas edition-（全7種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/MS-0058"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-0058",
+    "checkedAt": "2026-12-25T01:05:32Z",
+    "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+    "responseSha256": "201b8505e2d5468184ea659148c0c9e639823a6882ece1d526c4b3d01416a3d7"
+  },
+  {
+    "identity": {
+      "id": 211562,
+      "code": "MS-0054",
+      "name": "MORE STAR メンバー別アクスタ -2026 Christmas edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/MS-0054"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-0054",
+    "checkedAt": "2026-12-25T01:05:34Z",
+    "descriptionSha256": "c71e3298819a2f50690335864b322e72151cd46de9b86499e1c8c74357615c37",
+    "responseSha256": "0cb5b9b1d0702d37745c910ed81118a1823c36eb97a63ea96424bb1d97cb0df4"
+  },
+  {
+    "identity": {
+      "id": 211560,
+      "code": "MS-0056",
+      "name": "MORE STAR ランダムトレーディングカード -2026 Christmas edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/MS-0056"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-0056",
+    "checkedAt": "2026-12-25T01:05:35Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "ba214dec580187fc8798fd4e2607f9f72f07736da9e6e44c091279094b1a6a9a"
+  },
+  {
+    "identity": {
+      "id": 211561,
+      "code": "MS-0055",
+      "name": "MORE STAR 写真L判2枚セット -2026 Christmas edition-（全7種）",
+      "productUrl": "https://asobisystem.shop/products/MS-0055"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-0055",
+    "checkedAt": "2026-12-25T01:05:36Z",
+    "descriptionSha256": "2859a4e6e2039fe0fe727c85babfc9a5f7ebce795521f43dc7c7db7b5d78f48f",
+    "responseSha256": "0b51a2ee6ee3724f209f73088044976694a2a16b283ab3074f274e955e7748c9"
+  },
+  {
+    "identity": {
+      "id": 211613,
+      "code": "MS-0013",
+      "name": "MORE STAR ランダムトレーディングカード -KAWAII LAB. 4th ANNIV.衣装 edition- （全21種）",
+      "productUrl": "https://asobisystem.shop/products/MS-0013"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/MS-0013",
+    "checkedAt": "2026-12-25T01:05:38Z",
+    "descriptionSha256": "c5e1358d2b24694703e0776227dd459d8877c9b6bcecd39b44cd034b98bda927",
+    "responseSha256": "88287b42f2322e0125abe2783554744bbd76cf278edad0554cc1d5d82b4f91d0"
+  },
+  {
+    "identity": {
+      "id": 211660,
+      "code": "KLF-0046",
+      "name": "ふるーつちゃん ぬいぐるみマスコット （全7種)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0046"
+    },
+    "material": "素材: 本体:ポリエステル / ボールチェーン:鉄",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0046",
+    "checkedAt": "2026-12-25T01:05:39Z",
+    "descriptionSha256": "4ba8f097a28a6356a973cd91cdccd338100df48072575d52b9af881ed7c11e2c",
+    "responseSha256": "c34aa975be9bd915c603d82e13e09b2f3ed992dd9b326795ec5518d441d0fe37"
+  },
+  {
+    "identity": {
+      "id": 211659,
+      "code": "KLF-0047",
+      "name": "にゃんすと ぬいぐるみマスコット （全8種)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0047"
+    },
+    "material": "素材: 本体:ポリエステル / パーツ:アクリル / ボールチェーン:鉄",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0047",
+    "checkedAt": "2026-12-25T01:05:41Z",
+    "descriptionSha256": "0a86e0dd19fb64587628a7968b96f74084a5dc6010822fd9157126f2f99c3a56",
+    "responseSha256": "f9c32bd95d5bd24d224db3a2575d527a90dc9300337a4fa6c8c691b71f36422e"
+  },
+  {
+    "identity": {
+      "id": 211658,
+      "code": "KLF-0048",
+      "name": "トレーディングキラキラ缶バッジ ふわもこ・うぃんたーver. ふるーつちゃん （全7種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0048"
+    },
+    "material": "素材: スチール、紙、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0048",
+    "checkedAt": "2026-12-25T01:05:42Z",
+    "descriptionSha256": "d6255b6cede1f1c428db0e26596e182bfbe906a7838f809440a44ee3d1a350df",
+    "responseSha256": "b69a905562b3041b6d7763a9dbe5c2789edcbd16eb4618704f2268a586f60578"
+  },
+  {
+    "identity": {
+      "id": 211657,
+      "code": "KLF-0049",
+      "name": "トレーディングキラキラ缶バッジ ふわもこ・うぃんたーver. あめちゅん （全7種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0049"
+    },
+    "material": "素材: スチール、紙、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0049",
+    "checkedAt": "2026-12-25T01:05:43Z",
+    "descriptionSha256": "d6255b6cede1f1c428db0e26596e182bfbe906a7838f809440a44ee3d1a350df",
+    "responseSha256": "416c0f0198353a7f4531502cee7111d98e027e86af51fc71a2275baaf57ca69c"
+  },
+  {
+    "identity": {
+      "id": 211656,
+      "code": "KLF-0050",
+      "name": "トレーディングキラキラ缶バッジ ふわもこ・うぃんたーver. ぶーけちゃん （全7種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0050"
+    },
+    "material": "素材: スチール、紙、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0050",
+    "checkedAt": "2026-12-25T01:05:44Z",
+    "descriptionSha256": "d6255b6cede1f1c428db0e26596e182bfbe906a7838f809440a44ee3d1a350df",
+    "responseSha256": "c7ee3c2f3371c2f543aa9767ff1a1abe643812be16af939942dedcdffd19868e"
+  },
+  {
+    "identity": {
+      "id": 211655,
+      "code": "KLF-0051",
+      "name": "トレーディングキラキラ缶バッジ ふわもこ・うぃんたーver. にゃんすと （全8種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0051"
+    },
+    "material": "素材: スチール、紙、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0051",
+    "checkedAt": "2026-12-25T01:05:45Z",
+    "descriptionSha256": "d6255b6cede1f1c428db0e26596e182bfbe906a7838f809440a44ee3d1a350df",
+    "responseSha256": "c0949a64c18fd0fa4f561faff3ddec7c2872a2f8176211672d282a638a0e3c12"
+  },
+  {
+    "identity": {
+      "id": 211654,
+      "code": "KLF-0052",
+      "name": "トレーディングキラキラ缶バッジ ふわもこ・うぃんたーver. とぅいんくる☆ （全7種/ランダム)",
+      "productUrl": "https://asobisystem.shop/products/KLF-0052"
+    },
+    "material": "素材: スチール、紙、PET",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0052",
+    "checkedAt": "2026-12-25T01:05:46Z",
+    "descriptionSha256": "d6255b6cede1f1c428db0e26596e182bfbe906a7838f809440a44ee3d1a350df",
+    "responseSha256": "7e0f4044bad3452457a599338b620a73379fac83e8e452ef43188264fd88b6fc"
+  },
+  {
+    "identity": {
+      "id": 211653,
+      "code": "KLF-0053",
+      "name": "マグカップ Merry KAWAII X'mas ver. ふるーつちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0053"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0053",
+    "checkedAt": "2026-12-25T01:05:47Z",
+    "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+    "responseSha256": "5a667870a431e493c3147e70d9cf6ea4e4520cb0da63731dd60b4e0ea8d7a2b8"
+  },
+  {
+    "identity": {
+      "id": 211652,
+      "code": "KLF-0054",
+      "name": "マグカップ Merry KAWAII X'mas ver. あめちゅん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0054"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0054",
+    "checkedAt": "2026-12-25T01:05:48Z",
+    "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+    "responseSha256": "a86381e5bfef8a0ff0a43207a44da93312a81e01515bdc0981f04b378e17c75d"
+  },
+  {
+    "identity": {
+      "id": 211651,
+      "code": "KLF-0055",
+      "name": "マグカップ Merry KAWAII X'mas ver. ぶーけちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0055"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0055",
+    "checkedAt": "2026-12-25T01:05:49Z",
+    "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+    "responseSha256": "d65956135acae1b027598dfde7972cd8949a38d8eb5ff6ba9424e319f0de2fa6"
+  },
+  {
+    "identity": {
+      "id": 211650,
+      "code": "KLF-0056",
+      "name": "マグカップ Merry KAWAII X'mas ver. にゃんすと",
+      "productUrl": "https://asobisystem.shop/products/KLF-0056"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0056",
+    "checkedAt": "2026-12-25T01:05:50Z",
+    "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+    "responseSha256": "23da8a9ed70936d673c81b81537c53628b3238eda504b02e5ccab9e9936b7617"
+  },
+  {
+    "identity": {
+      "id": 211649,
+      "code": "KLF-0057",
+      "name": "マグカップ Merry KAWAII X'mas ver. とぅいんくる☆",
+      "productUrl": "https://asobisystem.shop/products/KLF-0057"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0057",
+    "checkedAt": "2026-12-25T01:05:51Z",
+    "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+    "responseSha256": "7437d14163526d573b506f6edacf870917be0cf3ab804b4e25ea5616008fc034"
+  },
+  {
+    "identity": {
+      "id": 211648,
+      "code": "KLF-0058",
+      "name": "巾着 Merry KAWAII X'mas ver. ふるーつちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0058"
+    },
+    "material": "素材: ポリエステルツイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0058",
+    "checkedAt": "2026-12-25T01:05:52Z",
+    "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+    "responseSha256": "425f7bdce0c1c0b203fde75f8790bdfd4daebd161431aa69daba911f2253c6f2"
+  },
+  {
+    "identity": {
+      "id": 211647,
+      "code": "KLF-0059",
+      "name": "巾着 Merry KAWAII X'mas ver. あめちゅん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0059"
+    },
+    "material": "素材: ポリエステルツイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0059",
+    "checkedAt": "2026-12-25T01:05:53Z",
+    "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+    "responseSha256": "d011f955d3abe9c5921fd8562b2aee1d5975a0531d6459cee24aa24b50084f6d"
+  },
+  {
+    "identity": {
+      "id": 211646,
+      "code": "KLF-0060",
+      "name": "巾着 Merry KAWAII X'mas ver. ぶーけちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0060"
+    },
+    "material": "素材: ポリエステルツイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0060",
+    "checkedAt": "2026-12-25T01:05:54Z",
+    "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+    "responseSha256": "5177835f1971e43e6eb5690bbd3897a4c6116c0dc06423165d2d872de2b609b7"
+  },
+  {
+    "identity": {
+      "id": 211645,
+      "code": "KLF-0061",
+      "name": "巾着 Merry KAWAII X'mas ver. にゃんすと",
+      "productUrl": "https://asobisystem.shop/products/KLF-0061"
+    },
+    "material": "素材: ポリエステルツイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0061",
+    "checkedAt": "2026-12-25T01:05:55Z",
+    "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+    "responseSha256": "11a64c46fdccc15df05c219842acda66141f43a833419d75c4aa2478221fcf0b"
+  },
+  {
+    "identity": {
+      "id": 211644,
+      "code": "KLF-0062",
+      "name": "巾着 Merry KAWAII X'mas ver. とぅいんくる☆",
+      "productUrl": "https://asobisystem.shop/products/KLF-0062"
+    },
+    "material": "素材: ポリエステルツイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0062",
+    "checkedAt": "2026-12-25T01:05:56Z",
+    "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+    "responseSha256": "49d715881060e328c49b490d8b30a36c71d517ba106ccbacfe571376295415a1"
+  },
+  {
+    "identity": {
+      "id": 211643,
+      "code": "KLF-0063",
+      "name": "トートバッグ ふわもこ・うぃんたーver. ふるーつちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0063"
+    },
+    "material": "素材: コットン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0063",
+    "checkedAt": "2026-12-25T01:05:57Z",
+    "descriptionSha256": "fa15d21f95d1344facb1209ca049a73ef97f1cab94fad7c60dd7c914eb886b5e",
+    "responseSha256": "3bb9a6dd0e072d219ba99089f475dc2573690e3e3d05c40baef74fee911d34e8"
+  },
+  {
+    "identity": {
+      "id": 211642,
+      "code": "KLF-0064",
+      "name": "トートバッグ ふわもこ・うぃんたーver. あめちゅん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0064"
+    },
+    "material": "素材: コットン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0064",
+    "checkedAt": "2026-12-25T01:05:59Z",
+    "descriptionSha256": "fa15d21f95d1344facb1209ca049a73ef97f1cab94fad7c60dd7c914eb886b5e",
+    "responseSha256": "c89f19db9245268885a06ef0a39b4eff037e03126056e9cf95ebc4d4f0376726"
+  },
+  {
+    "identity": {
+      "id": 211641,
+      "code": "KLF-0065",
+      "name": "トートバッグ ふわもこ・うぃんたーver. ぶーけちゃん",
+      "productUrl": "https://asobisystem.shop/products/KLF-0065"
+    },
+    "material": "素材: コットン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0065",
+    "checkedAt": "2026-12-25T01:06:00Z",
+    "descriptionSha256": "fa15d21f95d1344facb1209ca049a73ef97f1cab94fad7c60dd7c914eb886b5e",
+    "responseSha256": "fa0dc91a68cd4121b109c6ba54147f40bf314bc235f3fbdf8581ee7570757387"
+  },
+  {
+    "identity": {
+      "id": 211640,
+      "code": "KLF-0066",
+      "name": "トートバッグ ふわもこ・うぃんたーver. にゃんすと",
+      "productUrl": "https://asobisystem.shop/products/KLF-0066"
+    },
+    "material": "素材: コットン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0066",
+    "checkedAt": "2026-12-25T01:06:01Z",
+    "descriptionSha256": "fa15d21f95d1344facb1209ca049a73ef97f1cab94fad7c60dd7c914eb886b5e",
+    "responseSha256": "d405796ab73e69bcde47fc73d486df624ca9b91396fd7b1c6d37cc57c727666e"
+  },
+  {
+    "identity": {
+      "id": 211639,
+      "code": "KLF-0067",
+      "name": "トートバッグ ふわもこ・うぃんたーver. とぅいんくる☆",
+      "productUrl": "https://asobisystem.shop/products/KLF-0067"
+    },
+    "material": "素材: コットン",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/KLF-0067",
+    "checkedAt": "2026-12-25T01:06:02Z",
+    "descriptionSha256": "fa15d21f95d1344facb1209ca049a73ef97f1cab94fad7c60dd7c914eb886b5e",
+    "responseSha256": "b5f52533b83298f7bf688fef2b58f643d5e5a52ab85d6a3ce6cd0592cbc3d22e"
+  },
+  {
+    "identity": {
+      "id": 211187,
+      "code": "ASB-CT0064",
+      "name": "Bite My Heart アクスタ",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0064"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0064",
+    "checkedAt": "2026-12-25T01:06:04Z",
+    "descriptionSha256": "55ec3f3cdc3f80bd88dfce71cc63b5589ae79c79ea6f73a86cc0136edb64c16b",
+    "responseSha256": "aad783f3546c3dcb3b72e09d123fdf1d68d11db847952ce88fa924237ffafa3e"
+  },
+  {
+    "identity": {
+      "id": 211635,
+      "code": "ASB-CT0063",
+      "name": "CANDY TUNE アクリルチャーム -びびver.-",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0063"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0063",
+    "checkedAt": "2026-12-25T01:06:05Z",
+    "descriptionSha256": "e2c0663eb045e80c6c107b3d2e3049dd96a1d8afc4551e4e31a951a7d8f82ce3",
+    "responseSha256": "42f70362d89a95d7a340fa18f0b4bf74d64a03f3847e7507c21cfc7c31c74fb7"
+  },
+  {
+    "identity": {
+      "id": 211186,
+      "code": "ASB-CT0073",
+      "name": "村川緋杏生誕祭2026 ソロアクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0073"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0073",
+    "checkedAt": "2026-12-25T01:06:06Z",
+    "descriptionSha256": "f9687366f80543fd072db784ce3dd755b1726b62cbed0ccf93f729e56c2b9512",
+    "responseSha256": "d9a64360915ad7aba16aea443c735ad14a52e8e5550a64aa0d953ef5e3a955ac"
+  },
+  {
+    "identity": {
+      "id": 211185,
+      "code": "ASB-CT0075",
+      "name": "【他メンバー ver.】村川緋杏生誕祭2026 アクリルスタンド(全6種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0075"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0075",
+    "checkedAt": "2026-12-25T01:06:07Z",
+    "descriptionSha256": "f9687366f80543fd072db784ce3dd755b1726b62cbed0ccf93f729e56c2b9512",
+    "responseSha256": "3c54d0f6d4d95ac7a6f20402a4e036e831bfd056bbe646ae172dfd3e1773ce32"
+  },
+  {
+    "identity": {
+      "id": 211184,
+      "code": "ASB-CT0074",
+      "name": "【村川緋杏ver】村川緋杏生誕祭2026 ランダムトレーディングカード (全5種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0074"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0074",
+    "checkedAt": "2026-12-25T01:06:08Z",
+    "descriptionSha256": "8acc87d9dfa7e16fc5ee6a528b615a66c6e66c722f5e12edbd9dac4166f0d641",
+    "responseSha256": "799f467bd4816b0ac4760630e29b7182950fa95c4c6f0fa0a442079e17287272"
+  },
+  {
+    "identity": {
+      "id": 211183,
+      "code": "ASB-CT0076",
+      "name": "【他メンバー ver.】村川緋杏生誕祭2026 ランダムトレーディングカード (全18種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0076"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0076",
+    "checkedAt": "2026-12-25T01:06:09Z",
+    "descriptionSha256": "8acc87d9dfa7e16fc5ee6a528b615a66c6e66c722f5e12edbd9dac4166f0d641",
+    "responseSha256": "d31da239ae0642b447abf8367977489bd267ec1c101a91db19c65b7fb096c745"
+  },
+  {
+    "identity": {
+      "id": 211631,
+      "code": "ASB-CT0066",
+      "name": "ZIP UP vitality HOODIE",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0066"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0066",
+    "checkedAt": "2026-12-25T01:06:10Z",
+    "descriptionSha256": "2cc5438b9281a3cf0bbfc6fdf34b93abe7daa3a97ba9bb1edffc1401acdf279a",
+    "responseSha256": "f173647cfefbfa00e076f0085819d5cc54e9305d7464b170e963cfc353314660"
+  },
+  {
+    "identity": {
+      "id": 211629,
+      "code": "ASB-CT0069",
+      "name": "PERSONAL MARKER CHARM CANDY TUNE アクリルチャーム -りのまるver.-",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0069"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0069",
+    "checkedAt": "2026-12-25T01:06:11Z",
+    "descriptionSha256": "20a7dd34dc54f6a65c27dbd51cbbe3e8a1b571f899842efe525cf08672a5107d",
+    "responseSha256": "c47f772380e65d4011654bb5b947e54e3e0990a45db4b547403a457ad97f8967"
+  },
+  {
+    "identity": {
+      "id": 211628,
+      "code": "ASB-CT0072",
+      "name": "SPECIAL BOOKLET ″vitality″",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0072"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0072",
+    "checkedAt": "2026-12-25T01:06:12Z",
+    "descriptionSha256": "69d90db557ea964fd48c8c59b9371b83fa08d33afe2a5f469c9575d92f59bb76",
+    "responseSha256": "762454395a0c37a754b4ee8846839f061e3a77e3cb8e8e823077a6ed65423251"
+  },
+  {
+    "identity": {
+      "id": 211626,
+      "code": "ASB-CT0077",
+      "name": "福山梨乃生誕祭2026 ソロアクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0077"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0077",
+    "checkedAt": "2026-12-25T01:06:13Z",
+    "descriptionSha256": "973c874ea90ac9d79f16c7172103a721d1001515d639b6032b4bfd37a7e7313d",
+    "responseSha256": "c18839fe17c8a99e917f62131fc713b95ea9762619f0a7f71853f4720162391d"
+  },
+  {
+    "identity": {
+      "id": 211625,
+      "code": "ASB-CT0078",
+      "name": "【福山梨乃ver】福山梨乃生誕祭2026 ランダムトレーディングカード (全5種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0078"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0078",
+    "checkedAt": "2026-12-25T01:06:14Z",
+    "descriptionSha256": "f951e81bd1b971f845743cc8eebeb380bdadbc6d9e90a502180e0462b5e4d0e4",
+    "responseSha256": "4f72faaf2dcc17469ef307ae118e70ee926d18a7a527df600d8beb3dc9ebac32"
+  },
+  {
+    "identity": {
+      "id": 211624,
+      "code": "ASB-CT0079",
+      "name": "【他メンバー ver.】福山梨乃生誕祭2026 アクリルスタンド (全5種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0079"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0079",
+    "checkedAt": "2026-12-25T01:06:15Z",
+    "descriptionSha256": "973c874ea90ac9d79f16c7172103a721d1001515d639b6032b4bfd37a7e7313d",
+    "responseSha256": "555868981b10496f1e93af98d3d3741e9a0e0f270c6e31a8a1c29db79f607d14"
+  },
+  {
+    "identity": {
+      "id": 211623,
+      "code": "ASB-CT0080",
+      "name": "【他メンバー ver.】福山梨乃生誕祭2026 ランダムトレーディングカード (全15種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-CT0080"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-CT0080",
+    "checkedAt": "2026-12-25T01:06:16Z",
+    "descriptionSha256": "6a1a6a2a9c53bbe2c93d744b96e2f456d01641b4bd61fef03eab32512abe10c4",
+    "responseSha256": "73676318ebf734b6339a03502b550b0548afc2a47a37576618363b26c5884d39"
+  },
+  {
+    "identity": {
+      "id": 211375,
+      "code": "ASB-LY0022",
+      "name": "log you 集合アクスタ - 2026 ハロウィン edition -",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0022"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0022",
+    "checkedAt": "2026-12-25T01:06:27Z",
+    "descriptionSha256": "8a6773e09ce23899bdbddf9b7b06e01c52fd92390623c536f95c529f538f2024",
+    "responseSha256": "791f8fb8a6e54a0b82affeb7f12fa6a98da9551be9d5d527a26bb1b0157b77b4"
+  },
+  {
+    "identity": {
+      "id": 211374,
+      "code": "ASB-LY0023-V",
+      "name": "log you メンバー別アクスタ - 2026 ハロウィン edition -",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0023-V"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0023-V",
+    "checkedAt": "2026-12-25T01:06:28Z",
+    "descriptionSha256": "df60ca12e2003d6ce1fe59c14af3c216bb059cbbe405efabb8420e8dad451dc0",
+    "responseSha256": "d1cf91cce45126ca1950a71d87cfa144e26faa279be41746f8acb6604fc00fec"
+  },
+  {
+    "identity": {
+      "id": 211228,
+      "code": "ASB-LY0031",
+      "name": "log you 1周年記念Tシャツ",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0031"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0031",
+    "checkedAt": "2026-12-25T01:06:29Z",
+    "descriptionSha256": "15c92b4428f0c2dfc512257380255406b706f9a7d306d1f58500bc0e1484108e",
+    "responseSha256": "d40c9df0750613e47b75c9ba494d7744c6cbb5e6205f8a5b8ef1c27e3cd22d64"
+  },
+  {
+    "identity": {
+      "id": 211227,
+      "code": "ASB-LY0032",
+      "name": "1周年衣装アクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0032"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0032",
+    "checkedAt": "2026-12-25T01:06:30Z",
+    "descriptionSha256": "90348c4f9ee9e28b873ddf5f80de160c79126aed9f489813cfd30c05299a659d",
+    "responseSha256": "38a6ee0078f83863f658e8eb8d0c531ebcf1e280d40f74d8d334fa9380214cd1"
+  },
+  {
+    "identity": {
+      "id": 211226,
+      "code": "ASB-LY0033",
+      "name": "1周年衣装アクリルスタンド 集合",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0033"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0033",
+    "checkedAt": "2026-12-25T01:06:31Z",
+    "descriptionSha256": "8a6773e09ce23899bdbddf9b7b06e01c52fd92390623c536f95c529f538f2024",
+    "responseSha256": "c8eb84959edffd31044a6d65370a27561a14bef03f5e905e1e0dee10e562b093"
+  },
+  {
+    "identity": {
+      "id": 211225,
+      "code": "ASB-LY0035",
+      "name": "スマホに挟める！はぴはぴトレカ（ランダム9種）",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0035"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0035",
+    "checkedAt": "2026-12-25T01:06:32Z",
+    "descriptionSha256": "5e549af9bdff429f766e570c4bd7d67125bad70b5fe1d9a4a72cfc28cee742ff",
+    "responseSha256": "576c957bc11fc85164880f738d0ebf6bf414b9321ded29882ba7b234f2faba22"
+  },
+  {
+    "identity": {
+      "id": 211224,
+      "code": "ASB-LY0037",
+      "name": "真顔＆キメ顔のろぐゆーちゃんチャーム",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0037"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0037",
+    "checkedAt": "2026-12-25T01:06:33Z",
+    "descriptionSha256": "efad555f736875cb58dc311a3db00077df00d76b53ed7a8a7442b4731112da1d",
+    "responseSha256": "234755077849b102987179519b8c5bbe7fb82175bdd7310365a5fe9574397d76"
+  },
+  {
+    "identity": {
+      "id": 211218,
+      "code": "ASB-LY0011",
+      "name": "どこに行っても結婚♡アクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0011"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0011",
+    "checkedAt": "2026-12-25T01:06:36Z",
+    "descriptionSha256": "ce09f44666957de674734a0054b6b93091e2260c99560cdcf8a1e4a25351b313",
+    "responseSha256": "fa0c6b0747b35f4cf77a36c4db240adc585fff899c84b9bd58de5560981cf376"
+  },
+  {
+    "identity": {
+      "id": 211217,
+      "code": "ASB-LY0012",
+      "name": "夏には暑いけどみんな買ってパーカー",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0012"
+    },
+    "material": "素材: 綿100%/裏パイル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0012",
+    "checkedAt": "2026-12-25T01:06:37Z",
+    "descriptionSha256": "7eb1497ff29941de594377ea7989dc1cc3c5afe190daf6b6af8074137c0a6f94",
+    "responseSha256": "cf7d5333e7a6eaed65c99def9a0f8dd1b3b3bb62a2743aee29991f29d80c0991"
+  },
+  {
+    "identity": {
+      "id": 211216,
+      "code": "ASB-LY0007",
+      "name": "RemilandのわんころTシャツ",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0007"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0007",
+    "checkedAt": "2026-12-25T01:06:38Z",
+    "descriptionSha256": "71dd63e01be5a2ee5f214ae16f6b2cd89761620ddad690148966323b8d65081f",
+    "responseSha256": "652da296c6607e866eeb990b681338e4dc68daa631517ef1bbd040df84994c44"
+  },
+  {
+    "identity": {
+      "id": 211214,
+      "code": "ASB-LY0009",
+      "name": "Remilandコンジュ(공주)トレカ",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0009"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0009",
+    "checkedAt": "2026-12-25T01:06:41Z",
+    "descriptionSha256": "72120f9daaaaea997786b302818b0b3dbfbe1b9b92b2996d6e20db5789db34e7",
+    "responseSha256": "cb4d779c122c2557f964892a84a16dd90c92884117b20409654c20be6c9ddb71"
+  },
+  {
+    "identity": {
+      "id": 211213,
+      "code": "ASB-LY0013",
+      "name": "れなちゃんこんなにおっきくなったよちゃーむ",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0013"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0013",
+    "checkedAt": "2026-12-25T01:06:42Z",
+    "descriptionSha256": "500d45f9a0cec71b3b13c57f231b636c1737bcf05303d723b1f849084b50434e",
+    "responseSha256": "5267e530ba31fcaa377ab297f2468fd2a5c29c32086e2ac8d481b8aa8e7877d2"
+  },
+  {
+    "identity": {
+      "id": 211212,
+      "code": "ASB-LY0015",
+      "name": "60種も!?ブロマイド（数枚限定でれなやねんのお気持ち入り）",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0015"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0015",
+    "checkedAt": "2026-12-25T01:06:43Z",
+    "descriptionSha256": "b57a5dc6a0a5814c6e4a6e5aa2141c7948a1563882be88e073620560ad7b5ecb",
+    "responseSha256": "91b0b9913e634d6306083ab686a65289a885633e60bf52a9eb64d0b6f3cb15f2"
+  },
+  {
+    "identity": {
+      "id": 211211,
+      "code": "ASB-LY0019",
+      "name": "今も昔もよく寝る姿のかなうTシャツ",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0019"
+    },
+    "material": "素材: 綿 100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0019",
+    "checkedAt": "2026-12-25T01:06:44Z",
+    "descriptionSha256": "0c7081992f568fe8288901a71d5af30bee53d0176cc1f6c41b40b6d960162b9a",
+    "responseSha256": "56ea8cfa2eee8a7573b29d89d6cee985330046d736d93805f54ab109c7abdb7a"
+  },
+  {
+    "identity": {
+      "id": 211209,
+      "code": "ASB-LY0016",
+      "name": "にゃんにゃんロゴTシャツ🐾",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0016"
+    },
+    "material": "素材: 綿 100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0016",
+    "checkedAt": "2026-12-25T01:06:46Z",
+    "descriptionSha256": "377c6f76983f467d6edeb524010d7763e6e193b6f3c3a0fc9f6a5f396bc90b79",
+    "responseSha256": "1515566921a6c977df7d9f60cd0df30349b49197a1c2a35fb086b4157a62d8ef"
+  },
+  {
+    "identity": {
+      "id": 211208,
+      "code": "ASB-LY0017",
+      "name": "マタタビでご機嫌めじるしチャーム♪♪",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0017"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0017",
+    "checkedAt": "2026-12-25T01:06:47Z",
+    "descriptionSha256": "f5399ee6ef7307e3f68fdb94919430339efcab5e46392575ba3a48944cd90b6d",
+    "responseSha256": "c192902e928fad62634d2ba0153cc87220198ffa739f14e384de2e8373687eaa"
+  },
+  {
+    "identity": {
+      "id": 211207,
+      "code": "ASB-LY0018",
+      "name": "いっぱい集めて♡猫まみれトレカ（ランダム6種）",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0018"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0018",
+    "checkedAt": "2026-12-25T01:06:48Z",
+    "descriptionSha256": "d64a86f450273c7977f672c6ab48b6813ac5527cb8217214783410dff2b9df9a",
+    "responseSha256": "7e4fa3a54a412c8c7f1f2dcc21d4fd1b513d5c62be8eba51d590e0ab55346e38"
+  },
+  {
+    "identity": {
+      "id": 211206,
+      "code": "ASB-LY0038",
+      "name": "世界の縁に座って月音と月を見下ろそうTシャツ🌙♡",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0038"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0038",
+    "checkedAt": "2026-12-25T01:06:49Z",
+    "descriptionSha256": "4cfcb89f1bdf214fc83a14a653119b98dc6a3ec55c2f1ffb08386fd4638a80d5",
+    "responseSha256": "33b8c12af362c1e4aef66e12f278c990d679fb9e856a6f102790d06ef6b758d2"
+  },
+  {
+    "identity": {
+      "id": 211205,
+      "code": "ASB-LY0039",
+      "name": "全60種!!♡3衣装色んな月音が見れるよブロマイド",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0039"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0039",
+    "checkedAt": "2026-12-25T01:06:50Z",
+    "descriptionSha256": "e30ea6faff6b0dc15257639a1a5db12c8f290777cec67cbf965779696643fff4",
+    "responseSha256": "90f84db1162aa600312403fd65c0d37e1652758ec999d7c366a3ce760f0aba46"
+  },
+  {
+    "identity": {
+      "id": 211203,
+      "code": "ASB-LY0041",
+      "name": "しゃとねとりきねちゃんTシャツ♡",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0041"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0041",
+    "checkedAt": "2026-12-25T01:06:51Z",
+    "descriptionSha256": "d19dab84beb3e05c32289c5bd8dbd8468d3c36a75e8cb3c9d0dbc69a29d0b2d9",
+    "responseSha256": "0f006b98e7572fe52dd55baa91f460663906e68cc3b9f3858542e47e14dcc8b8"
+  },
+  {
+    "identity": {
+      "id": 211202,
+      "code": "ASB-LY0042",
+      "name": "わんわんしゃとねアクスタ♡",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0042"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0042",
+    "checkedAt": "2026-12-25T01:06:52Z",
+    "descriptionSha256": "5451f4fa9c4ead2b6a8ee9d03caf952ad3628913f0c84c9a2c9cef72d969b65c",
+    "responseSha256": "941d907a339f9ecf47ea5c3ae708627c404552389970e9898207538736d9acba"
+  },
+  {
+    "identity": {
+      "id": 211201,
+      "code": "ASB-LY0043",
+      "name": "しゃとを怒らせないで！チャーム♡",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0043"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0043",
+    "checkedAt": "2026-12-25T01:06:53Z",
+    "descriptionSha256": "85e08509c4ec58fdb5ab958b8fefd400d04082f5936f45287ab15f2dc076cd16",
+    "responseSha256": "1d87a4c20af1661e679226292d4d178e713e73865cd436f4b21e50a519deab85"
+  },
+  {
+    "identity": {
+      "id": 211197,
+      "code": "ASB-SS0100",
+      "name": "いい女（？）白石の詰め合わせトレカ",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0100"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0100",
+    "checkedAt": "2026-12-25T01:06:56Z",
+    "descriptionSha256": "12a9c0ef2a74f3b4b29854047510802bc1fe57726ff4732cdea08962e3e5f679",
+    "responseSha256": "ca24a872768e2828694ee0786b5729c4dd8b6ab7b627909f885656941761fb9c"
+  },
+  {
+    "identity": {
+      "id": 211196,
+      "code": "ASB-SS0090",
+      "name": "すいすてのおたんじょうびシール 白石ver.",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0090"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0090",
+    "checkedAt": "2026-12-25T01:06:57Z",
+    "descriptionSha256": "d14d4e794402708b0cc2081766d6087849cdcb9df71b9c8a97928ff445d8b150",
+    "responseSha256": "5c91f5e9b23a2f77283aee25d675f3d17cbf06bedc96c25f0a180cc3bf814df2"
+  },
+  {
+    "identity": {
+      "id": 211194,
+      "code": "ASB-SS0125",
+      "name": "白石まゆみ生誕祭2026 ソロアクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0125"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0125",
+    "checkedAt": "2026-12-25T01:06:58Z",
+    "descriptionSha256": "4729caad390c2d4c32f7cfae70571e225cd8fe4a09f76baad4544e683ee49635",
+    "responseSha256": "f4f05da2bcf12055a3967a85de0341840d8dc54ea92ee6cfbf29f1b5b93beff3"
+  },
+  {
+    "identity": {
+      "id": 211193,
+      "code": "ASB-SS0102",
+      "name": "【他メンバー ver.】白石まゆみ生誕祭2026 アクリルスタンド（全6種）",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0102"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0102",
+    "checkedAt": "2026-12-25T01:06:59Z",
+    "descriptionSha256": "4729caad390c2d4c32f7cfae70571e225cd8fe4a09f76baad4544e683ee49635",
+    "responseSha256": "1a7e8b20fe3a205922f632d7c8afa4e6475b49c7e605a9bfa2df280e56686c3b"
+  },
+  {
+    "identity": {
+      "id": 211192,
+      "code": "ASB-SS0103",
+      "name": "【白石まゆみver】白石まゆみ生誕祭2026ランダムトレーディングカード (全5種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0103"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0103",
+    "checkedAt": "2026-12-25T01:07:01Z",
+    "descriptionSha256": "94b7e8a9d38f11dc7550107822e4e7ce9e8c0c7fe71d2362db0aca92b52e4a09",
+    "responseSha256": "100b6b13507a316aef5c0d7841ba246b1c2036b8ea44f4521e83c657730ba90b"
+  },
+  {
+    "identity": {
+      "id": 211191,
+      "code": "ASB-SS0104",
+      "name": "【他メンバー ver.】白石まゆみ生誕祭2026 ランダムトレーディングカード (全18種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0104"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0104",
+    "checkedAt": "2026-12-25T01:07:02Z",
+    "descriptionSha256": "94b7e8a9d38f11dc7550107822e4e7ce9e8c0c7fe71d2362db0aca92b52e4a09",
+    "responseSha256": "5c450ca809f9d3301b0d50c3c8d321cdfd27a98e702696903a52416534a83a18"
+  },
+  {
+    "identity": {
+      "id": 208081,
+      "code": "SS-0254",
+      "name": "なぎゅのルーブル級ふぇいすハンカチ♡",
+      "productUrl": "https://asobisystem.shop/products/SS-0254"
+    },
+    "material": "素材: コットン100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0254",
+    "checkedAt": "2026-12-25T01:07:02Z",
+    "descriptionSha256": "41c462159206b32210d2ee7d9d13c4ec9e680139950dd08e9bd7e3393e379395",
+    "responseSha256": "a69220e27cc92c4a8e9df11bc275d40c035fd8a046299258b0d58e4c9b88c611"
+  },
+  {
+    "identity": {
+      "id": 208080,
+      "code": "SS-0255",
+      "name": "すいすてのおたんじょうびシール なぎゅver.",
+      "productUrl": "https://asobisystem.shop/products/SS-0255"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0255",
+    "checkedAt": "2026-12-25T01:07:04Z",
+    "descriptionSha256": "8ecef24984e44e914bda71a48f66bba91fcddccf0314ebb0ed5304126559c708",
+    "responseSha256": "4466ccfdd7779be56e3acc70e2b33a53e7d3c70fe7c012adb2bbd418d7be946b"
+  },
+  {
+    "identity": {
+      "id": 208079,
+      "code": "SS-0256",
+      "name": "DOKI DOKI生誕ビジュアルアクスタ♡",
+      "productUrl": "https://asobisystem.shop/products/SS-0256"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0256",
+    "checkedAt": "2026-12-25T01:07:05Z",
+    "descriptionSha256": "cdc0a94fd9d291968df1941e78b2c7710db29469bb95597139fa84ce7609e237",
+    "responseSha256": "987ccfa48c296d465d701f9603a8d70a4d8d2dca6c56fcd66c6a2289c16330e0"
+  },
+  {
+    "identity": {
+      "id": 208078,
+      "code": "ASB-SS0083",
+      "name": "庄司なぎさ生誕祭2026 ソロアクリルスタンド",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0083"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0083",
+    "checkedAt": "2026-12-25T01:07:06Z",
+    "descriptionSha256": "260e00058a69ba4b624f158e74735aff2a44e981fa22ce27d0cf919763be7b3d",
+    "responseSha256": "8c71eb78994e5baf99db999d384161d94839cf4f7183087b90ac3a261441ec2b"
+  },
+  {
+    "identity": {
+      "id": 208077,
+      "code": "ASB-SS0084",
+      "name": "【他メンバー ver.】庄司なぎさ生誕祭2026 アクリルスタンド（全6種）",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0084"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0084",
+    "checkedAt": "2026-12-25T01:07:07Z",
+    "descriptionSha256": "260e00058a69ba4b624f158e74735aff2a44e981fa22ce27d0cf919763be7b3d",
+    "responseSha256": "51e8bb98f1258480ab8ca769dfadba9776afe6f0275b7354878cf556595e1eeb"
+  },
+  {
+    "identity": {
+      "id": 208076,
+      "code": "ASB-SS0085",
+      "name": "【庄司なぎさver】庄司なぎさ生誕祭2026ランダムトレーディングカード (全5種)",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0085"
+    },
+    "material": "素材: アート紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0085",
+    "checkedAt": "2026-12-25T01:07:08Z",
+    "descriptionSha256": "98177790a5f214cf7e33c866c7d926ea3c889a921091fd878d89a349c7cd23d4",
+    "responseSha256": "839aefd6dff4d5055ad74337e2ca0dc345440a8e9e69a247ffb527723010fe84"
+  },
+  {
+    "identity": {
+      "id": 204972,
+      "code": "ASB-SS0045",
+      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- Tシャツ（BLACK）",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0045"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0045",
+    "checkedAt": "2026-10-31T09:12:36Z",
+    "descriptionSha256": "56f0b623f19adb26a5adbf9b1304c4a36fd58125486b5155afc1ea51b5acb6db",
+    "responseSha256": "d8acbca68782c817fd69f9708c793762a58238ed87d3a0f8842c7d1a1cee7183"
+  },
+  {
+    "identity": {
+      "id": 204973,
+      "code": "ASB-SS0046",
+      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- Tシャツ（バニラホワイト）",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0046"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0046",
+    "checkedAt": "2026-10-31T09:12:36Z",
+    "descriptionSha256": "7baed5bac52a96c5ee52a10fb516d97f6b045c70e808f67e8c57ebd93268c947",
+    "responseSha256": "b4799cfcd5306a604bd967a0f489c5ed7975d99fd610b6d29ac1e84b132f091a"
+  },
+  {
+    "identity": {
+      "id": 204971,
+      "code": "ASB-SS0044",
+      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- フェイスタオル",
+      "productUrl": "https://asobisystem.shop/products/m2ncdi41dr"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/m2ncdi41dr",
+    "checkedAt": "2026-10-31T09:17:45Z",
+    "descriptionSha256": "fbcc4b6d7ff9aab34c1e5bb0c86f86c94456df5f8eb42e5ccf85da95b5507687",
+    "responseSha256": "08c5974b8171db7eadf4b36f44604d4996bfcf9138a0d22eda5447da647245ae"
+  },
+  {
+    "identity": {
+      "id": 204785,
+      "code": "ASB-SS0028",
+      "name": "OSHI API Tote / SS Ver.",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0028"
+    },
+    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0028",
+    "checkedAt": "2026-10-31T09:19:18Z",
+    "descriptionSha256": "a75d50b46f3c66e489ca142f97b2ddb6e67d7279eceab6f9e66f41813df2b8d8",
+    "responseSha256": "85d88d07cda637c83b099886dd6df2bbde9b95191edda4f06e12348c03eaa5dc"
+  },
+  {
+    "identity": {
+      "id": 204080,
+      "code": "SS-0245",
+      "name": "SWEET STEADY OSHI API VEST（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0245"
+    },
+    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0245",
+    "checkedAt": "2026-10-31T09:12:30Z",
+    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
+    "responseSha256": "010c6d0ecf742f78195ae95271eeb391176fe0d9aa70536e761ec47516a6335c"
+  },
+  {
+    "identity": {
+      "id": 204983,
+      "code": "ASB-SS0047",
+      "name": "SWEET STEADY OSHI API UNIFORM",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0047"
+    },
+    "material": "素材: ポリエステル100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0047",
+    "checkedAt": "2026-10-31T09:12:37Z",
+    "descriptionSha256": "acea26f2d00e8c47d2a3eda7bb16ced1e24d7a006ec9139c7e49b4a30953aac3",
+    "responseSha256": "61a49e0ed61995bb7ba43241e77d00d9a3c94451168b673dc452fb72e85744a9"
+  },
+  {
+    "identity": {
+      "id": 204790,
+      "code": "ASB-SS0042",
+      "name": "SWEET STEADY クリアトレーディングカードver.4（全21種/ランダム）",
+      "productUrl": "https://asobisystem.shop/products/ASB-SS0042"
+    },
+    "material": "素材: PP",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0042",
+    "checkedAt": "2026-10-31T09:16:28Z",
+    "descriptionSha256": "e56144c1525b54c8a75702b29489d1a90c7dcf7c4f86e0a9bf65279daf281dd1",
+    "responseSha256": "98f4b0f4c7416886cb4bfcbb6443a7c09ce883cedc507778a07f9673cc07ac20"
+  },
+  {
+    "identity": {
+      "id": 192184,
+      "code": "SS-0222",
+      "name": "SWEET STEADY OSHI API TOWEL ver.3（全7種）",
+      "productUrl": "https://asobisystem.shop/products/SS-0222"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/SS-0222",
+    "checkedAt": "2026-10-31T09:17:25Z",
+    "descriptionSha256": "eebc758d06c900057dbd8f3f11f974785606d9406989bbc013861cb6b98a4df1",
+    "responseSha256": "cd5fb36c2b56fb2ccbdbf5a39946aa972b99bf5eb258b63f0b838036b349990e"
+  },
+  {
+    "identity": {
+      "id": 210238,
+      "code": "FZ-00718",
+      "name": "早瀬ノエル生誕祭2026 tomato-is-best cap",
+      "productUrl": "https://asobisystem.shop/products/FZ-00718"
+    },
+    "material": "素材: 綿",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00718",
+    "checkedAt": "2026-12-25T01:07:15Z",
+    "descriptionSha256": "1d969d75ef55fcaa1ded5bb6c8f5646ab88f463b3673ed23cf32f46541aa5de6",
+    "responseSha256": "f1e24d3c1e8952d16659f9421a5196359b1fdc94b1398ff0e1de5dffde3cba66"
+  },
+  {
+    "identity": {
+      "id": 210237,
+      "code": "FZ-00719",
+      "name": "早瀬ノエル生誕祭2026 happy set - can badges(缶バッチ3個セット)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00719"
+    },
+    "material": "素材: ブリキ、紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00719",
+    "checkedAt": "2026-12-25T01:07:16Z",
+    "descriptionSha256": "7969f17d90b2da6082c66185ba4b3f437f78441df565050f19037867ea7864a7",
+    "responseSha256": "bad3301a0aaa544478178fa67cf65935077589a48bbcd3fb24ad717692189a8c"
+  },
+  {
+    "identity": {
+      "id": 210236,
+      "code": "FZ-00720",
+      "name": "早瀬ノエル生誕祭2026 starry sky mug",
+      "productUrl": "https://asobisystem.shop/products/FZ-00720"
+    },
+    "material": "素材: 陶器",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00720",
+    "checkedAt": "2026-12-25T01:07:17Z",
+    "descriptionSha256": "7f8b4f4a82238718cf17dd8146dc69d6f47407b1b6217db083f4bb1398ea1dc4",
+    "responseSha256": "e9dd3f3d460b95b733e4866a0d3747712125fc2ed7abf28845f54e3de28ae00c"
+  },
+  {
+    "identity": {
+      "id": 210235,
+      "code": "FZ-00721",
+      "name": "早瀬ノエル生誕祭2026 birthday girl keychain",
+      "productUrl": "https://asobisystem.shop/products/FZ-00721"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00721",
+    "checkedAt": "2026-12-25T01:07:18Z",
+    "descriptionSha256": "b941d145cb1c23335018af950f137d2ea024f1bee7e449fd2ba1ffa06242184a",
+    "responseSha256": "343642273433bc0784bb0cf75ad589e440b612e6c88b9a736a4b6434a7b17e41"
+  },
+  {
+    "identity": {
+      "id": 210234,
+      "code": "FZ-00722",
+      "name": "早瀬ノエル生誕祭2026 your birthday girl(アクスタ)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00722"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00722",
+    "checkedAt": "2026-12-25T01:07:19Z",
+    "descriptionSha256": "dd0dc6e6d600f09d31f75b3a90e379bde12fa082f24ea71d27ea37e4bab2813f",
+    "responseSha256": "f4bebc129ce3763d772a28ffe78540fbda006374995c04299edcf6fd1e0108a3"
+  },
+  {
+    "identity": {
+      "id": 210233,
+      "code": "FZ-00723",
+      "name": "早瀬ノエル生誕祭2026 don’t trade me card(トレカ/ランダム5種)",
+      "productUrl": "https://asobisystem.shop/products/FZ-00723"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00723",
+    "checkedAt": "2026-12-25T01:07:21Z",
+    "descriptionSha256": "6b040687665c55687bc4dc8875428dc2cc992b7bc7d244c14592b3a606c064a7",
+    "responseSha256": "4cfca919ceab3bdad57aed8f71a4a290b832bd5057844443b449888246f1b64d"
+  },
+  {
+    "identity": {
+      "id": 210232,
+      "code": "FZ-00724",
+      "name": "早瀬ノエル生誕祭2026 puku-puku birthday sticker",
+      "productUrl": "https://asobisystem.shop/products/FZ-00724"
+    },
+    "material": "素材: PVC、スポンジ",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00724",
+    "checkedAt": "2026-12-25T01:07:21Z",
+    "descriptionSha256": "9d99ab58d79c94c60ec35677580e01202f7f46f1600e7bd09042759d58832e45",
+    "responseSha256": "63ac0bd75b849268d3463e7a760eff3379c1261a76fedaf7946877811063a2f4"
+  },
+  {
+    "identity": {
+      "id": 210231,
+      "code": "FZ-00725",
+      "name": "【事後通販】早瀬ノエル生誕祭2026 生誕衣装アクスタ",
+      "productUrl": "https://asobisystem.shop/products/FZ-00725"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00725",
+    "checkedAt": "2026-12-25T01:07:22Z",
+    "descriptionSha256": "dd0dc6e6d600f09d31f75b3a90e379bde12fa082f24ea71d27ea37e4bab2813f",
+    "responseSha256": "3b8f0df9130c38fde64846653133c07c751a35bed709bfd8317dc17cac7a6d88"
+  },
+  {
+    "identity": {
+      "id": 210230,
+      "code": "FZ-00726",
+      "name": "【事後通販】早瀬ノエル生誕祭2026 生誕衣装トレカ（ランダム5種）",
+      "productUrl": "https://asobisystem.shop/products/FZ-00726"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FZ-00726",
+    "checkedAt": "2026-12-25T01:07:23Z",
+    "descriptionSha256": "6b040687665c55687bc4dc8875428dc2cc992b7bc7d244c14592b3a606c064a7",
+    "responseSha256": "37ded92dab5d62d3d65a787f8527414aeff047f43a82aa56048c0295d08d69c1"
+  },
+  {
+    "identity": {
       "id": 210316,
       "code": "FZ-00728",
       "name": "FRUITS ZIPPER ランダムトレーディングカード -プリンセスルック costume edition- （全21種）",
@@ -164,9 +1718,9 @@ export const PRODUCT_MATERIALS = [
     "material": "素材: 綿100%",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/KL-0031",
-    "checkedAt": "2026-12-12T05:24:46Z",
-    "descriptionSha256": "95668792fc605f3a024b26666bd7bae76d557ef5a142210131bfef186c3e262d",
-    "responseSha256": "ef15f174ca436fb1bcf785ac5176140fbc1b70be7237e78cc2153ee97f696cf2"
+    "checkedAt": "2026-12-25T01:07:25Z",
+    "descriptionSha256": "621fb0dcbe23526528a17fe1150d6b64e45f6e62dcf3386b1778f7f0fc7dec13",
+    "responseSha256": "bbdfc1fc7fb2b9dc7da280cc55ceae9f007a846d5c5c29383c9e40e157c5163d"
   },
   {
     "identity": {
@@ -547,6 +2101,34 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:12:30Z",
     "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
     "responseSha256": "efa80820b8574c4d2c2074a5c7c8508dd79e827315690f018287053459b8a2ae"
+  },
+  {
+    "identity": {
+      "id": 210540,
+      "code": "ASB-LY0045",
+      "name": "log you メンバー別アクスタ - 2026 X'mas edition",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0045"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0045",
+    "checkedAt": "2026-12-25T01:07:26Z",
+    "descriptionSha256": "d8692864b160a39481c3adb9d1bca3776b8d5184b40b22cb85cfe11c60160dec",
+    "responseSha256": "0b108f234d405de645537251b1111b0fd739a5c793aa7b5e6fba9b8e9020d572"
+  },
+  {
+    "identity": {
+      "id": 210538,
+      "code": "ASB-LY0046",
+      "name": "log you 集合アクスタ - 2026 X'mas edition",
+      "productUrl": "https://asobisystem.shop/products/ASB-LY0046"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-LY0046",
+    "checkedAt": "2026-12-25T01:07:27Z",
+    "descriptionSha256": "db275e8107f1c53192814c89e93ec768210a409fb0be20eb078bf2255c1d9b73",
+    "responseSha256": "92b26c65f3896c26599951abf218facce1c1b6645b4fbd6a5dba9c5e5b70185c"
   },
   {
     "identity": {
@@ -1826,20 +3408,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 207443,
-      "code": "ASB-FM0028",
-      "name": "fav meメンバー別アクリルスタンド(ハロウィン衣装)",
-      "productUrl": "https://asobisystem.shop/products/ASB-FM0021"
-    },
-    "material": "素材: アクリル",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-FM0021",
-    "checkedAt": "2026-11-30T15:40:17Z",
-    "descriptionSha256": "a77252736cb94a3adf1102824c8f6f48822eb2ba0904880e31b582ee0093371f",
-    "responseSha256": "2a537c4ef2b9fc9ecdd376fbd1121ecb7dccc9f7d3bbd02e782475fae3c309fa"
-  },
-  {
-    "identity": {
       "id": 206948,
       "code": "TI-0122",
       "name": "Toi Toi Toi メンバー アクリルスタンド 第１４弾（ウルフ衣装ver.）",
@@ -2158,90 +3726,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 204972,
-      "code": "ASB-SS0045",
-      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- Tシャツ（BLACK）",
-      "productUrl": "https://asobisystem.shop/products/ASB-SS0045"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0045",
-    "checkedAt": "2026-10-31T09:12:36Z",
-    "descriptionSha256": "56f0b623f19adb26a5adbf9b1304c4a36fd58125486b5155afc1ea51b5acb6db",
-    "responseSha256": "d8acbca68782c817fd69f9708c793762a58238ed87d3a0f8842c7d1a1cee7183"
-  },
-  {
-    "identity": {
-      "id": 204973,
-      "code": "ASB-SS0046",
-      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- Tシャツ（バニラホワイト）",
-      "productUrl": "https://asobisystem.shop/products/ASB-SS0046"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0046",
-    "checkedAt": "2026-10-31T09:12:36Z",
-    "descriptionSha256": "7baed5bac52a96c5ee52a10fb516d97f6b045c70e808f67e8c57ebd93268c947",
-    "responseSha256": "b4799cfcd5306a604bd967a0f489c5ed7975d99fd610b6d29ac1e84b132f091a"
-  },
-  {
-    "identity": {
-      "id": 204971,
-      "code": "ASB-SS0044",
-      "name": "SWEET STEADY JAPAN TOUR 2026 -WINTER- フェイスタオル",
-      "productUrl": "https://asobisystem.shop/products/m2ncdi41dr"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/m2ncdi41dr",
-    "checkedAt": "2026-10-31T09:17:45Z",
-    "descriptionSha256": "fbcc4b6d7ff9aab34c1e5bb0c86f86c94456df5f8eb42e5ccf85da95b5507687",
-    "responseSha256": "08c5974b8171db7eadf4b36f44604d4996bfcf9138a0d22eda5447da647245ae"
-  },
-  {
-    "identity": {
-      "id": 204790,
-      "code": "ASB-SS0042",
-      "name": "SWEET STEADY クリアトレーディングカードver.4（全21種/ランダム）",
-      "productUrl": "https://asobisystem.shop/products/ASB-SS0042"
-    },
-    "material": "素材: PP",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0042",
-    "checkedAt": "2026-10-31T09:16:28Z",
-    "descriptionSha256": "e56144c1525b54c8a75702b29489d1a90c7dcf7c4f86e0a9bf65279daf281dd1",
-    "responseSha256": "98f4b0f4c7416886cb4bfcbb6443a7c09ce883cedc507778a07f9673cc07ac20"
-  },
-  {
-    "identity": {
-      "id": 204785,
-      "code": "ASB-SS0028",
-      "name": "OSHI API Tote / SS Ver.",
-      "productUrl": "https://asobisystem.shop/products/ASB-SS0028"
-    },
-    "material": "素材: 本体/綿、持ち手・底面/合皮、ポケットPVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0028",
-    "checkedAt": "2026-10-31T09:19:18Z",
-    "descriptionSha256": "a75d50b46f3c66e489ca142f97b2ddb6e67d7279eceab6f9e66f41813df2b8d8",
-    "responseSha256": "85d88d07cda637c83b099886dd6df2bbde9b95191edda4f06e12348c03eaa5dc"
-  },
-  {
-    "identity": {
-      "id": 204983,
-      "code": "ASB-SS0047",
-      "name": "SWEET STEADY OSHI API UNIFORM",
-      "productUrl": "https://asobisystem.shop/products/ASB-SS0047"
-    },
-    "material": "素材: ポリエステル100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/ASB-SS0047",
-    "checkedAt": "2026-10-31T09:12:37Z",
-    "descriptionSha256": "acea26f2d00e8c47d2a3eda7bb16ced1e24d7a006ec9139c7e49b4a30953aac3",
-    "responseSha256": "61a49e0ed61995bb7ba43241e77d00d9a3c94451168b673dc452fb72e85744a9"
-  },
-  {
-    "identity": {
       "id": 198844,
       "code": "ASB-SS0018",
       "name": "SWEET STEADY ARENA LIVE 2026 -SUMMER- Tシャツ（BLACK）",
@@ -2270,20 +3754,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 192184,
-      "code": "SS-0222",
-      "name": "SWEET STEADY OSHI API TOWEL ver.3（全7種）",
-      "productUrl": "https://asobisystem.shop/products/SS-0222"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/SS-0222",
-    "checkedAt": "2026-10-31T09:17:25Z",
-    "descriptionSha256": "eebc758d06c900057dbd8f3f11f974785606d9406989bbc013861cb6b98a4df1",
-    "responseSha256": "cd5fb36c2b56fb2ccbdbf5a39946aa972b99bf5eb258b63f0b838036b349990e"
-  },
-  {
-    "identity": {
       "id": 204815,
       "code": "ASB-FM0016",
       "name": "こまり印",
@@ -2309,20 +3779,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:12:31Z",
     "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
     "responseSha256": "c84f0aedcb63bebee4f7a6f196f069ee71eb5a514a995bc37d8c873f98d24bbf"
-  },
-  {
-    "identity": {
-      "id": 204080,
-      "code": "SS-0245",
-      "name": "SWEET STEADY OSHI API VEST（全7種）",
-      "productUrl": "https://asobisystem.shop/products/SS-0245"
-    },
-    "material": "素材: 本体/ポリエステル、リブ部分/ポリエステル98%・ポリウレタン2%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/SS-0245",
-    "checkedAt": "2026-10-31T09:12:30Z",
-    "descriptionSha256": "37d7f806a64e6d8f3600cbf2dab28943b172a316a8f8657c53a8291a887f2130",
-    "responseSha256": "010c6d0ecf742f78195ae95271eeb391176fe0d9aa70536e761ec47516a6335c"
   },
   {
     "identity": {
@@ -2972,43 +4428,43 @@ export const PRODUCT_MATERIALS = [
     "identity": {
       "id": 203737,
       "code": "AGL-00210",
-      "name": "【青春部限定】Onaka Yummyエプロン＆ミトン～RIN Birthbay Item～",
+      "name": "【青春部限定】Onaka Yummyエプロン＆ミトン～RIN Birthday Item～",
       "productUrl": "https://asobisystem.shop/products/AGL-00210"
     },
     "material": "素材: 本体リネン、糸ポリエステル",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/AGL-00210",
-    "checkedAt": "2026-10-30T14:51:20Z",
+    "checkedAt": "2026-12-25T01:07:45Z",
     "descriptionSha256": "3eeb4fa9d97a02a54bf77cd06f5d3d3107a196b4282555f8943cf81698dbfaed",
-    "responseSha256": "44af834d24ab6e94e42eac8381c1d91183ee576b15c0f7f58d956dbd9395fbe4"
+    "responseSha256": "15b1e9a88e9781056c458ce3332b623da6a3ab97a30a561a597332a11ff9b0c6"
   },
   {
     "identity": {
       "id": 203738,
       "code": "AGL-00209",
-      "name": "【青春部限定】Onaka Yummyミトン～RIN Birthbay Item～",
+      "name": "【青春部限定】Onaka Yummyミトン～RIN Birthday Item～",
       "productUrl": "https://asobisystem.shop/products/AGL-00209"
     },
     "material": "素材: 本体リネン、糸ポリエステル",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/AGL-00209",
-    "checkedAt": "2026-10-30T14:51:22Z",
+    "checkedAt": "2026-12-25T01:07:46Z",
     "descriptionSha256": "620f1add06f8ca931c8b20011a357b50dc30dba8343a54455fda6b0072d6748a",
-    "responseSha256": "44025105523654c8e0d8bfe73e8428f0fb26c998d52d3edfe14bb3fea5edf883"
+    "responseSha256": "b98cbf022d601af92ac8ca528faaaec8f0272e3aa683be89c0e42dee73052c69"
   },
   {
     "identity": {
       "id": 203739,
       "code": "AGL-00208",
-      "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthbay Item～",
+      "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthday Item～",
       "productUrl": "https://asobisystem.shop/products/AGL-00208"
     },
     "material": "素材: 本体リネン、糸ポリエステル",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/AGL-00208",
-    "checkedAt": "2026-10-30T14:51:21Z",
+    "checkedAt": "2026-12-25T01:07:47Z",
     "descriptionSha256": "d6e3ffef4d3019921fe33fd871b69fd7ac1f8aa24b67cbd74f900bd9356a09ba",
-    "responseSha256": "de332e5fa5b1a0989a1447caedec20de9f7c4c0e96cd5815cf006fe7a77c60a4"
+    "responseSha256": "2ac71b04be6d0454bdd4ed30de0232ea8bc95a950a2e2a014e79601b03dd7187"
   },
   {
     "identity": {
@@ -5273,34 +6729,6 @@ export const PRODUCT_MATERIALS = [
   },
   {
     "identity": {
-      "id": 184288,
-      "code": "FM-0019",
-      "name": "澪川舞香 生誕祭2025 らぶまかしゃん♡ろんてぃー",
-      "productUrl": "https://asobisystem.shop/products/FM-0019"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0019",
-    "checkedAt": "2026-10-30T14:54:04Z",
-    "descriptionSha256": "d3a27240bebfea7c9c3fb1f374a96bb6ed7a1ef4fdea57d35176b0496afee1a6",
-    "responseSha256": "94ae2a550b82c267a80aae2b6c7f9a722c3baf6096d55fcda3995cd97edfe124"
-  },
-  {
-    "identity": {
-      "id": 184287,
-      "code": "FM-0020",
-      "name": "澪川舞香 生誕祭2025 まかしゃん つれてって♡ ケース",
-      "productUrl": "https://asobisystem.shop/products/FM-0020"
-    },
-    "material": "素材: PVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0020",
-    "checkedAt": "2026-10-30T14:54:05Z",
-    "descriptionSha256": "82051a48b2be616db0e4c36ea6836e27361efd77bebf30cf092fb6be331197be",
-    "responseSha256": "1a46b62cf77ae51a0b05c09716661c6d1200905b40ffd67f6ead6e91dc07ed1d"
-  },
-  {
-    "identity": {
       "id": 184240,
       "code": "FM-0023",
       "name": "瀬乃まりん 生誕祭2025 キュアまりん 20th♡ メモリアルTシャツ",
@@ -5312,34 +6740,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:11:18Z",
     "descriptionSha256": "8e5e1e5a307664fdd8a9d3167d35a4a37d2e96a39655c567911f67d6cd873613",
     "responseSha256": "bc8053de1b683734f62564ce2d8070bb08e2d5d6327c7c533749cbe9bf956acd"
-  },
-  {
-    "identity": {
-      "id": 184239,
-      "code": "FM-0024",
-      "name": "瀬乃まりん 生誕祭2025 おでかけ♡まりんケース",
-      "productUrl": "https://asobisystem.shop/products/FM-0024"
-    },
-    "material": "素材: PVC",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0024",
-    "checkedAt": "2026-10-30T14:54:06Z",
-    "descriptionSha256": "fd532ca04f3ff4d41605a883814dc514e599c64a88899af84baf3fdef819fa53",
-    "responseSha256": "e58826748fa41623e1b01072fd103a62b25b58f73b97621358bccb362488a38d"
-  },
-  {
-    "identity": {
-      "id": 183862,
-      "code": "FM-0026",
-      "name": "中本こまり 生誕祭2025 コマヨー海賊団 クルーTシャツ",
-      "productUrl": "https://asobisystem.shop/products/FM-0026"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0026",
-    "checkedAt": "2026-10-31T09:11:17Z",
-    "descriptionSha256": "c3acf3b79b2cdbcfdad7a2760003d66916957650a31a2162677d75cc44ec1fc5",
-    "responseSha256": "ee265821b1276fc9f956ed9f4869246aecfcfd7fa821810f7e0b738a46ebf848"
   },
   {
     "identity": {
@@ -5736,20 +7136,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:18:40Z",
     "descriptionSha256": "dec777dc87f09f2fa4db6cadbad9fed9cbf5b626825ee7ec5dbdf9e205a3fcac",
     "responseSha256": "495c5c6e8be097797e141bc2feab0b5014c7a988ad42428df0be39f9834e5ad8"
-  },
-  {
-    "identity": {
-      "id": 182101,
-      "code": "FM-0017",
-      "name": "fav me 推しアピT-shirt ふぁんみー ver.1",
-      "productUrl": "https://asobisystem.shop/products/FM-0017"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0017",
-    "checkedAt": "2026-10-31T09:11:06Z",
-    "descriptionSha256": "8652f54f1135243abcbc6553aa71277b41475145dab61261d220dcf217df8b44",
-    "responseSha256": "fb2fc473f4f7a0c696e8997a7fe38bbc1f9cbb5e49f64e5cc185914d5a669235"
   },
   {
     "identity": {
@@ -6342,34 +7728,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:10:51Z",
     "descriptionSha256": "83974f9926c969f5a38f9656173f7907197ccb6b293bddb3a696413a3395a9b2",
     "responseSha256": "5c3092fbd518a23167be54bd691aa35ea54a58853ddab897a91c94fe936b7d16"
-  },
-  {
-    "identity": {
-      "id": 178033,
-      "code": "FM-0014",
-      "name": "fav me 推しアピ T-shirt ver.1",
-      "productUrl": "https://asobisystem.shop/products/FM-0014"
-    },
-    "material": "素材: 綿100%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0014",
-    "checkedAt": "2026-10-31T09:10:51Z",
-    "descriptionSha256": "d5b22c2cf31ecf59735fd7dc425a5fde9dcee51bc6cca7a51b34f87a7f042dac",
-    "responseSha256": "68b3999af74cac752a903c965fc42a96d669c3936c0944f6b8c4ca1a4b712679"
-  },
-  {
-    "identity": {
-      "id": 178031,
-      "code": "FM-0016",
-      "name": "fav me 推しアピタオル",
-      "productUrl": "https://asobisystem.shop/products/FM-0016"
-    },
-    "material": "素材: ポリエステル55%、綿45%",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0016",
-    "checkedAt": "2026-10-31T09:17:10Z",
-    "descriptionSha256": "7a216419a1e666a81bd4d518f5cb0347d3026579fd0aaf4da7cde9bf4d7ac0cc",
-    "responseSha256": "776ff136923657b7fff69b5e22c6923219f95846bc6a7aff53ae093d97c6c3bc"
   },
   {
     "identity": {
@@ -7503,29 +8861,29 @@ export const PRODUCT_MATERIALS = [
     "identity": {
       "id": 186689,
       "code": "AGL-00170",
-      "name": "【青春部限定】AG!パジャマ（校章ver.）〜KANON Birthbay Item 2026〜",
+      "name": "【青春部限定】AG!パジャマ（校章ver.）～KANON Birthday Item 2026～",
       "productUrl": "https://asobisystem.shop/products/AGL-00170"
     },
     "material": "素材: ポリエステル",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/AGL-00170",
-    "checkedAt": "2026-10-31T09:11:28Z",
+    "checkedAt": "2026-12-25T01:07:50Z",
     "descriptionSha256": "6f6b2db04d554c9ce947857d3d364cef499e9688e7c26a4f8b6725bf99112795",
-    "responseSha256": "c2049e87537a40facd77ce2378c696207d0734bf559420f8c759e6317ca07a99"
+    "responseSha256": "2dddba5357f0978232e8a4aa7c33a9e99427d258815b43246321fcde03bf5671"
   },
   {
     "identity": {
       "id": 186687,
       "code": "AGL-00171",
-      "name": "【青春部限定】AG!パジャマ（イラストver.）〜KANON Birthbay Item 2026〜",
+      "name": "【青春部限定】AG!パジャマ（イラストver.）～KANON Birthday Item 2026～",
       "productUrl": "https://asobisystem.shop/products/AGL-00171"
     },
     "material": "素材: ポリエステル",
     "facts": [],
     "sourceUrl": "https://asobisystem.shop/products/AGL-00171",
-    "checkedAt": "2026-10-31T09:11:27Z",
+    "checkedAt": "2026-12-25T01:07:51Z",
     "descriptionSha256": "31bc7d09f2ae68a41722d22d2999bb760406bd564fb9c2b1cf9dcc8aeba04a70",
-    "responseSha256": "399e53157dd31243b7f53c4c3d2ce75e3819edabd0adb19cf6de9facbda74d6b"
+    "responseSha256": "4e38afe8cd9b3df275701c8763a32f135d7d5dfd3de8c6d64287ecb275b218fb"
   },
   {
     "identity": {
@@ -7890,20 +9248,6 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:18:30Z",
     "descriptionSha256": "ebf64327c4f529a6f86846aea642b2b413ec2b15c3756a632603d7a843836ac7",
     "responseSha256": "3e5c8b212228cdd26278edc13a81fa97e0f6825ba60be7e197c166eb7a7f3198"
-  },
-  {
-    "identity": {
-      "id": 173497,
-      "code": "FM-0008",
-      "name": "川岸瑠那生誕ステッカー3点セット",
-      "productUrl": "https://asobisystem.shop/products/FM-0008"
-    },
-    "material": "素材: 紙",
-    "facts": [],
-    "sourceUrl": "https://asobisystem.shop/products/FM-0008",
-    "checkedAt": "2026-10-31T09:14:43Z",
-    "descriptionSha256": "57782bdddb36a05097859bbbe78b542b675ba0143ec04df87182ab5e0b1b2b7e",
-    "responseSha256": "d2210dfe050122e9accc87712970ade2063b74dadbd812175bf820545477e9e1"
   },
   {
     "identity": {
@@ -10859,6 +12203,132 @@ export const PRODUCT_MATERIALS = [
     "checkedAt": "2026-10-31T09:17:46Z",
     "descriptionSha256": "50bc7dd9973f07fc9c43369618dfd7352ca86d7e4dedc8c0465c9f0013e08a5a",
     "responseSha256": "381215e533b924073054f89d37d402fb83afd2497f750902fc35a1ed4c3e8c56"
+  },
+  {
+    "identity": {
+      "id": 207443,
+      "code": "ASB-FM0028",
+      "name": "fav meメンバー別アクリルスタンド(ハロウィン衣装)",
+      "productUrl": "https://asobisystem.shop/products/ASB-FM0021"
+    },
+    "material": "素材: アクリル",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/ASB-FM0021",
+    "checkedAt": "2026-11-30T15:40:17Z",
+    "descriptionSha256": "a77252736cb94a3adf1102824c8f6f48822eb2ba0904880e31b582ee0093371f",
+    "responseSha256": "2a537c4ef2b9fc9ecdd376fbd1121ecb7dccc9f7d3bbd02e782475fae3c309fa"
+  },
+  {
+    "identity": {
+      "id": 184288,
+      "code": "FM-0019",
+      "name": "澪川舞香 生誕祭2025 らぶまかしゃん♡ろんてぃー",
+      "productUrl": "https://asobisystem.shop/products/FM-0019"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0019",
+    "checkedAt": "2026-10-30T14:54:04Z",
+    "descriptionSha256": "d3a27240bebfea7c9c3fb1f374a96bb6ed7a1ef4fdea57d35176b0496afee1a6",
+    "responseSha256": "94ae2a550b82c267a80aae2b6c7f9a722c3baf6096d55fcda3995cd97edfe124"
+  },
+  {
+    "identity": {
+      "id": 184287,
+      "code": "FM-0020",
+      "name": "澪川舞香 生誕祭2025 まかしゃん つれてって♡ ケース",
+      "productUrl": "https://asobisystem.shop/products/FM-0020"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0020",
+    "checkedAt": "2026-10-30T14:54:05Z",
+    "descriptionSha256": "82051a48b2be616db0e4c36ea6836e27361efd77bebf30cf092fb6be331197be",
+    "responseSha256": "1a46b62cf77ae51a0b05c09716661c6d1200905b40ffd67f6ead6e91dc07ed1d"
+  },
+  {
+    "identity": {
+      "id": 184239,
+      "code": "FM-0024",
+      "name": "瀬乃まりん 生誕祭2025 おでかけ♡まりんケース",
+      "productUrl": "https://asobisystem.shop/products/FM-0024"
+    },
+    "material": "素材: PVC",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0024",
+    "checkedAt": "2026-10-30T14:54:06Z",
+    "descriptionSha256": "fd532ca04f3ff4d41605a883814dc514e599c64a88899af84baf3fdef819fa53",
+    "responseSha256": "e58826748fa41623e1b01072fd103a62b25b58f73b97621358bccb362488a38d"
+  },
+  {
+    "identity": {
+      "id": 183862,
+      "code": "FM-0026",
+      "name": "中本こまり 生誕祭2025 コマヨー海賊団 クルーTシャツ",
+      "productUrl": "https://asobisystem.shop/products/FM-0026"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0026",
+    "checkedAt": "2026-10-31T09:11:17Z",
+    "descriptionSha256": "c3acf3b79b2cdbcfdad7a2760003d66916957650a31a2162677d75cc44ec1fc5",
+    "responseSha256": "ee265821b1276fc9f956ed9f4869246aecfcfd7fa821810f7e0b738a46ebf848"
+  },
+  {
+    "identity": {
+      "id": 182101,
+      "code": "FM-0017",
+      "name": "fav me 推しアピT-shirt ふぁんみー ver.1",
+      "productUrl": "https://asobisystem.shop/products/FM-0017"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0017",
+    "checkedAt": "2026-10-31T09:11:06Z",
+    "descriptionSha256": "8652f54f1135243abcbc6553aa71277b41475145dab61261d220dcf217df8b44",
+    "responseSha256": "fb2fc473f4f7a0c696e8997a7fe38bbc1f9cbb5e49f64e5cc185914d5a669235"
+  },
+  {
+    "identity": {
+      "id": 178033,
+      "code": "FM-0014",
+      "name": "fav me 推しアピ T-shirt ver.1",
+      "productUrl": "https://asobisystem.shop/products/FM-0014"
+    },
+    "material": "素材: 綿100%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0014",
+    "checkedAt": "2026-10-31T09:10:51Z",
+    "descriptionSha256": "d5b22c2cf31ecf59735fd7dc425a5fde9dcee51bc6cca7a51b34f87a7f042dac",
+    "responseSha256": "68b3999af74cac752a903c965fc42a96d669c3936c0944f6b8c4ca1a4b712679"
+  },
+  {
+    "identity": {
+      "id": 178031,
+      "code": "FM-0016",
+      "name": "fav me 推しアピタオル",
+      "productUrl": "https://asobisystem.shop/products/FM-0016"
+    },
+    "material": "素材: ポリエステル55%、綿45%",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0016",
+    "checkedAt": "2026-10-31T09:17:10Z",
+    "descriptionSha256": "7a216419a1e666a81bd4d518f5cb0347d3026579fd0aaf4da7cde9bf4d7ac0cc",
+    "responseSha256": "776ff136923657b7fff69b5e22c6923219f95846bc6a7aff53ae093d97c6c3bc"
+  },
+  {
+    "identity": {
+      "id": 173497,
+      "code": "FM-0008",
+      "name": "川岸瑠那生誕ステッカー3点セット",
+      "productUrl": "https://asobisystem.shop/products/FM-0008"
+    },
+    "material": "素材: 紙",
+    "facts": [],
+    "sourceUrl": "https://asobisystem.shop/products/FM-0008",
+    "checkedAt": "2026-10-31T09:14:43Z",
+    "descriptionSha256": "57782bdddb36a05097859bbbe78b542b675ba0143ec04df87182ab5e0b1b2b7e",
+    "responseSha256": "d2210dfe050122e9accc87712970ade2063b74dadbd812175bf820545477e9e1"
   },
   {
     "identity": {

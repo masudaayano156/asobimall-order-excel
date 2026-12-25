@@ -1260,7 +1260,7 @@
       "identity": {
         "code": "AGL-00210",
         "id": 203737,
-        "name": "【青春部限定】Onaka Yummyエプロン＆ミトン～RIN Birthbay Item～",
+        "name": "【青春部限定】Onaka Yummyエプロン＆ミトン～RIN Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00210"
       },
       "status": "needs_review",
@@ -1273,12 +1273,13 @@
       "reviewReason": "상의류와 장갑이 함께 있어 어느 한 품목으로 일괄 확정하지 않습니다.",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00210",
-        "checkedAt": "2026-10-31",
+        "checkedAt": "2026-12-25T01:07:45Z",
         "material": "・エプロン / 本体リネン、糸ポリエステル\n・ミトン / 本体リネン、糸ポリエステル",
         "facts": [
           "리넨/폴리에스테르 앞치마와 같은 소재의 미톤을 함께 판매하는 세트입니다."
         ],
-        "descriptionSha256": "3eeb4fa9d97a02a54bf77cd06f5d3d3107a196b4282555f8943cf81698dbfaed"
+        "descriptionSha256": "3eeb4fa9d97a02a54bf77cd06f5d3d3107a196b4282555f8943cf81698dbfaed",
+        "responseSha256": "15b1e9a88e9781056c458ce3332b623da6a3ab97a30a561a597332a11ff9b0c6"
       }
     },
     {
@@ -1286,7 +1287,7 @@
       "identity": {
         "code": "AGL-00208",
         "id": 203739,
-        "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthbay Item～",
+        "name": "【青春部限定】Onaka Yummyエプロン～RIN Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00208"
       },
       "status": "mapped",
@@ -1311,14 +1312,14 @@
       "reviewReason": "",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00208",
-        "checkedAt": "2026-10-30T14:51:21Z",
+        "checkedAt": "2026-12-25T01:07:47Z",
         "material": "폴리에스터 / 리넨",
         "facts": [
           "본문에서 앞치마 용도·형태를 설명함.",
           "본체는 리넨, 실은 폴리에스터이며 약 1000×960mm."
         ],
         "descriptionSha256": "d6e3ffef4d3019921fe33fd871b69fd7ac1f8aa24b67cbd74f900bd9356a09ba",
-        "responseSha256": "de332e5fa5b1a0989a1447caedec20de9f7c4c0e96cd5815cf006fe7a77c60a4"
+        "responseSha256": "2ac71b04be6d0454bdd4ed30de0232ea8bc95a950a2e2a014e79601b03dd7187"
       }
     },
     {
@@ -1326,7 +1327,7 @@
       "identity": {
         "code": "AGL-00209",
         "id": 203738,
-        "name": "【青春部限定】Onaka Yummyミトン～RIN Birthbay Item～",
+        "name": "【青春部限定】Onaka Yummyミトン～RIN Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00209"
       },
       "status": "mapped",
@@ -1351,12 +1352,13 @@
       "reviewReason": "가죽 아닌 섬유 장갑 기준 제안입니다.",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00209",
-        "checkedAt": "2026-10-31",
+        "checkedAt": "2026-12-25T01:07:46Z",
         "material": "本体リネン、糸ポリエステル",
         "facts": [
           "앞치마와 함께 쓰는 미톤이며 리넨 본체·폴리에스테르 실, 170×280mm 크기를 명시합니다."
         ],
-        "descriptionSha256": "620f1add06f8ca931c8b20011a357b50dc30dba8343a54455fda6b0072d6748a"
+        "descriptionSha256": "620f1add06f8ca931c8b20011a357b50dc30dba8343a54455fda6b0072d6748a",
+        "responseSha256": "b98cbf022d601af92ac8ca528faaaec8f0272e3aa683be89c0e42dee73052c69"
       }
     },
     {
@@ -23433,7 +23435,7 @@
       "identity": {
         "code": "AGL-00213",
         "id": 209092,
-        "name": "【青春部限定】かんかん照りの昼は怖いTシャツ〜SUZUKA Birthbay Item〜",
+        "name": "【青春部限定】かんかん照りの昼は怖いTシャツ～SUZUKA Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00213"
       },
       "status": "mapped",
@@ -23458,9 +23460,9 @@
       "reviewReason": "",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00213",
-        "checkedAt": "2026-11-30T15:42:52Z",
+        "checkedAt": "2026-12-25T01:07:43Z",
         "descriptionSha256": "00ac2a992d3ef98bb21a07872966c63156676f5fb69f34c0c0a43731d888b24a",
-        "responseSha256": "6fedaae9c812a0858ff2f939ffa7cc0fca97f3dc18e4b700a6014d3bbba5e30e",
+        "responseSha256": "7c482a64a673d7364ce6ca4b710bb955a4c35ca4f77ef221bc725690e8c13995",
         "material": "",
         "facts": [
           "공식 상품명: 【青春部限定】かんかん照りの昼は怖いTシャツ〜SUZUKA Birthbay Item〜"
@@ -23477,7 +23479,7 @@
       "identity": {
         "code": "AGL-00212",
         "id": 209095,
-        "name": "【青春部限定】おいでおいでパンティ/レディース〜SUZUKA Birthbay Item〜",
+        "name": "【青春部限定】おいでおいでパンティ/レディース～SUZUKA Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00212"
       },
       "status": "mapped",
@@ -23502,9 +23504,9 @@
       "reviewReason": "섬유 조성은 상세에 명시되지 않았습니다.",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00212",
-        "checkedAt": "2026-11-30T15:42:54Z",
+        "checkedAt": "2026-12-25T01:07:43Z",
         "descriptionSha256": "688bb0a3997df7e313bafff9e16fe412ad124df09335b60f93b80747e9b53751",
-        "responseSha256": "00c50fcabdfc08bb8cb63c6b61e445306811f3d8375d1a73441cb13758c81fd2",
+        "responseSha256": "dc2874930b35042047f8bdb607d9d69c99ce0e957ea349159f3b528e475d17ff",
         "material": "",
         "facts": [
           "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다."
@@ -23521,7 +23523,7 @@
       "identity": {
         "code": "AGL-00211",
         "id": 209098,
-        "name": "【青春部限定】おいでおいでパンティ/メンズ〜SUZUKA Birthbay Item〜",
+        "name": "【青春部限定】おいでおいでパンティ/メンズ～SUZUKA Birthday Item～",
         "productUrl": "https://asobisystem.shop/products/AGL-00211"
       },
       "status": "mapped",
@@ -23546,9 +23548,9 @@
       "reviewReason": "섬유 조성은 상세에 명시되지 않았습니다.",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/AGL-00211",
-        "checkedAt": "2026-11-30T15:42:54Z",
+        "checkedAt": "2026-12-25T01:07:42Z",
         "descriptionSha256": "57d83ce7c7c0c0420d700361f16b4d4b9acfd6b68c285fe081f19a6043aea3e9",
-        "responseSha256": "2a91ebcc10e3d84cc7af2b22c2bdebe341122708aaf5beb49dd833ea78cc342d",
+        "responseSha256": "369d24f9ce94d48cf26d58c57b521688c819fbbc3905637bbf1fc55bb28aa5b4",
         "material": "",
         "facts": [
           "상품명에 팬티라고 기재되어 있고 공식 상세에서 허리·밑위 치수를 확인했습니다."
@@ -24383,9 +24385,9 @@
       "reviewReason": "",
       "evidence": {
         "sourceUrl": "https://asobisystem.shop/products/KL-0031",
-        "checkedAt": "2026-12-12T05:24:46Z",
-        "descriptionSha256": "95668792fc605f3a024b26666bd7bae76d557ef5a142210131bfef186c3e262d",
-        "responseSha256": "ef15f174ca436fb1bcf785ac5176140fbc1b70be7237e78cc2153ee97f696cf2",
+        "checkedAt": "2026-12-25T01:07:25Z",
+        "descriptionSha256": "621fb0dcbe23526528a17fe1150d6b64e45f6e62dcf3386b1778f7f0fc7dec13",
+        "responseSha256": "bbdfc1fc7fb2b9dc7da280cc55ceae9f007a846d5c5c29383c9e40e157c5163d",
         "material": "素材: 綿100%",
         "facts": [
           "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 84 × 34 cm입니다."
@@ -25271,6 +25273,1335 @@
           "공식 상품 상세에 면 100% 타월로 기재되어 있으며 크기는 약 200 × 1,100 mm입니다."
         ],
         "sourceCategories": [
+          {
+            "name": "タオル"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 579,
+      "identity": {
+        "code": "KLF-0053",
+        "id": 211653,
+        "name": "マグカップ Merry KAWAII X'mas ver. ふるーつちゃん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0053"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0053",
+        "checkedAt": "2026-12-25T01:05:47Z",
+        "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+        "responseSha256": "5a667870a431e493c3147e70d9cf6ea4e4520cb0da63731dd60b4e0ea8d7a2b8",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "マグカップ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 580,
+      "identity": {
+        "code": "KLF-0054",
+        "id": 211652,
+        "name": "マグカップ Merry KAWAII X'mas ver. あめちゅん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0054"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0054",
+        "checkedAt": "2026-12-25T01:05:48Z",
+        "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+        "responseSha256": "a86381e5bfef8a0ff0a43207a44da93312a81e01515bdc0981f04b378e17c75d",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "マグカップ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 581,
+      "identity": {
+        "code": "KLF-0055",
+        "id": 211651,
+        "name": "マグカップ Merry KAWAII X'mas ver. ぶーけちゃん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0055"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0055",
+        "checkedAt": "2026-12-25T01:05:49Z",
+        "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+        "responseSha256": "d65956135acae1b027598dfde7972cd8949a38d8eb5ff6ba9424e319f0de2fa6",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "マグカップ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 582,
+      "identity": {
+        "code": "KLF-0056",
+        "id": 211650,
+        "name": "マグカップ Merry KAWAII X'mas ver. にゃんすと",
+        "productUrl": "https://asobisystem.shop/products/KLF-0056"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0056",
+        "checkedAt": "2026-12-25T01:05:50Z",
+        "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+        "responseSha256": "23da8a9ed70936d673c81b81537c53628b3238eda504b02e5ccab9e9936b7617",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "マグカップ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 583,
+      "identity": {
+        "code": "KLF-0057",
+        "id": 211649,
+        "name": "マグカップ Merry KAWAII X'mas ver. とぅいんくる☆",
+        "productUrl": "https://asobisystem.shop/products/KLF-0057"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0057",
+        "checkedAt": "2026-12-25T01:05:51Z",
+        "descriptionSha256": "29bd35dbcf9c9830fc243557ca39fdc052ba092f065165bdca4393792332e0dd",
+        "responseSha256": "7437d14163526d573b506f6edacf870917be0cf3ab804b4e25ea5616008fc034",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 지름 80 × 높이 92 mm(약 300 ml) 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "マグカップ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 584,
+      "identity": {
+        "code": "FZ-00720",
+        "id": 210236,
+        "name": "早瀬ノエル生誕祭2026 starry sky mug",
+        "productUrl": "https://asobisystem.shop/products/FZ-00720"
+      },
+      "status": "mapped",
+      "kind": "ceramic_mug",
+      "label": "도자기 머그컵",
+      "reason": "공식 상세에 구경 81 mm, 높이 92 mm, 용량 330 cc의 도자기(陶器) 머그컵으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "180",
+        "label": "그릇/식기/컵(도자기,유리제품)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=177"
+      },
+      "general": {
+        "code": "131",
+        "label": "[목록통관] 식기/주방용품 (자기)",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A133:C133"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/FZ-00720",
+        "checkedAt": "2026-12-25T01:07:17Z",
+        "descriptionSha256": "7f8b4f4a82238718cf17dd8146dc69d6f47407b1b6217db083f4bb1398ea1dc4",
+        "responseSha256": "e9dd3f3d460b95b733e4866a0d3747712125fc2ed7abf28845f54e3de28ae00c",
+        "material": "素材: 陶器",
+        "facts": [
+          "공식 상세에 구경 81 mm, 높이 92 mm, 용량 330 cc의 도자기(陶器) 머그컵으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "FRUITS ZIPPER（KAWAII LAB)"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 585,
+      "identity": {
+        "code": "ASB-CT0072",
+        "id": 211628,
+        "name": "SPECIAL BOOKLET ″vitality″",
+        "productUrl": "https://asobisystem.shop/products/ASB-CT0072"
+      },
+      "status": "mapped",
+      "kind": "printed_book",
+      "label": "인쇄 소책자",
+      "reason": "공식 상세에 A5 크기, 전체 24쪽, 아트지(アート紙) 인쇄 책자로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "102",
+        "label": "서책 및 잡지류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "139",
+        "label": "[목록통관] 책/잡지류",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A141:C141"
+        }
+      },
+      "requiresReview": false,
+      "reviewReason": "",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-CT0072",
+        "checkedAt": "2026-12-25T01:06:12Z",
+        "descriptionSha256": "69d90db557ea964fd48c8c59b9371b83fa08d33afe2a5f469c9575d92f59bb76",
+        "responseSha256": "762454395a0c37a754b4ee8846839f061e3a77e3cb8e8e823077a6ed65423251",
+        "material": "素材: アート紙",
+        "facts": [
+          "공식 상세에 A5 크기, 전체 24쪽, 아트지 인쇄 책자로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "CANDY TUNE"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 586,
+      "identity": {
+        "code": "ASB-LY0013",
+        "id": 211213,
+        "name": "れなちゃんこんなにおっきくなったよちゃーむ",
+        "productUrl": "https://asobisystem.shop/products/ASB-LY0013"
+      },
+      "status": "mapped",
+      "kind": "acrylic_charm",
+      "label": "아크릴 참",
+      "reason": "공식 상세에 아크릴 소재의 장식 참으로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "258",
+        "label": "기타 악세사리",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "076",
+        "label": "[목록통관] 기타 악세서리",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A78:C78"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "아크릴 본체 참 기준 제안입니다. 열쇠고리 용도이면 짐패스 키링 240번을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-LY0013",
+        "checkedAt": "2026-12-25T01:06:42Z",
+        "descriptionSha256": "500d45f9a0cec71b3b13c57f231b636c1737bcf05303d723b1f849084b50434e",
+        "responseSha256": "5267e530ba31fcaa377ab297f2468fd2a5c29c32086e2ac8d481b8aa8e7877d2",
+        "material": "素材: アクリル",
+        "facts": [
+          "공식 상세에 약 31×52 mm 및 22×31 mm 크기의 아크릴 참으로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "log you"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 587,
+      "identity": {
+        "code": "ASB-LY0021",
+        "id": 211210,
+        "name": "おはようからおやすみまでいつもきらきらしーる",
+        "productUrl": "https://asobisystem.shop/products/ASB-LY0021"
+      },
+      "status": "mapped",
+      "kind": "paper_sticker",
+      "label": "아트택 스티커",
+      "reason": "공식 상세에 W91 × H55 mm 크기의 아트택(アートタック) 점착지 스티커로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "239",
+        "label": "종이인쇄물",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "아트택 점착지 기준 제안입니다. 표면 라미네이팅·홀로그램 코팅 여부에 따라 실제 소재를 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-LY0021",
+        "checkedAt": "2026-12-25T01:06:45Z",
+        "descriptionSha256": "081b1f42dd26bcf3850486aedd0d88833b0e19d1067d15de9c0648f10a9ff9c0",
+        "responseSha256": "a1d626caa4c8c344f263550c86ac33a905737fde6630a9b1513fcfc0afeb5449",
+        "material": "素材: アートタック",
+        "facts": [
+          "공식 상세에 W91 × H55 mm 크기의 아트택(アートタック) 스티커로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "log you"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 588,
+      "identity": {
+        "code": "SS-0258",
+        "id": 211338,
+        "name": "SWEET STEADY ランダムカプセル-standard edition ver.3-（全22種）",
+        "productUrl": "https://asobisystem.shop/products/SS-0258"
+      },
+      "status": "needs_review",
+      "kind": "mixed_random_goods",
+      "label": "랜덤 캡슐 굿즈 · 기타 완구 제안",
+      "reason": "상세 구성에 확인된 수집용 랜덤 캡슐 굿즈를 기타 완구로 제안했습니다. 실제 수령 구성과 배대지 분류를 확인해 주세요.",
+      "jimpass": {
+        "code": "205",
+        "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+      },
+      "general": {
+        "code": "127",
+        "label": "[목록통관] 기타 완구",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A129:C129"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "자동 제안된 넓은 분류입니다. 실제 수령품과 배대지 안내를 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/SS-0258",
+        "checkedAt": "2026-12-25T01:07:11Z",
+        "descriptionSha256": "8576b9714e58d0bba7254872912b50fde9d9c404b47d681e10c71b85c5db639c",
+        "responseSha256": "e04cb3f7f8d2fd2e21cecf8780c747005ff5c3535094f9dee48735a7b24e1076",
+        "material": "",
+        "facts": [
+          "상품 설명에 캔 배지(7종), 巾着 주머니(7종), 앞머리 클립(1종), 미니 포토 케이스(7종) 총 22종 랜덤 캡슐로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "SWEET STEADY"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      },
+      "policyOriginalReviewReason": "캔 배지, 주머니, 앞머리 클립, 미니 포토 케이스의 품목이 다르므로 실제 수령품을 확인해 주세요.",
+      "mappingPolicy": {
+        "id": "mixed-goods-kind-suggestion-v2",
+        "mode": "automatic-broad-suggestion",
+        "basedOn": "reviewed-composition-facts",
+        "requiresUserReview": true,
+        "officialDetermination": false,
+        "fallbackKind": "other_toy"
+      }
+    },
+    {
+      "inventoryPosition": 589,
+      "identity": {
+        "code": "FZ-00717",
+        "id": 210239,
+        "name": "早瀬ノエル生誕祭2026 keep-you-warm fleece",
+        "productUrl": "https://asobisystem.shop/products/FZ-00717"
+      },
+      "status": "mapped",
+      "kind": "clothing",
+      "label": "플리스 의류",
+      "reason": "공식 상품 카테고리가 어패럴이며 상세에 L·XL 의류 치수(신장·품·어깨·소매)가 기재된 플리스입니다.",
+      "jimpass": {
+        "code": "4",
+        "label": "모든의류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "053",
+        "label": "[목록통관] 일반 의류",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A55:C55"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "상세에 섬유 소재와 혼용률이 기재되어 있지 않습니다. 포스트몰 HS는 실물 라벨을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/FZ-00717",
+        "checkedAt": "2026-12-25T01:07:14Z",
+        "descriptionSha256": "0b223820cb48f777cbbb7cefc3e13655845000410bde6055852c05cc060b82e6",
+        "responseSha256": "3de39bf290ec830c4d9dd3d234963a241058e10c4fe2662b3df1322f79ea974c",
+        "material": "",
+        "facts": [
+          "어패럴 카테고리 상품으로 L/XL 의류 치수가 기재된 플리스입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "FRUITS ZIPPER（KAWAII LAB)"
+          },
+          {
+            "name": "アパレル"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 590,
+      "identity": {
+        "code": "DAF-0035",
+        "id": 210184,
+        "name": "コンパクトミラー_NANA",
+        "productUrl": "https://asobisystem.shop/products/DAF-0035"
+      },
+      "status": "mapped",
+      "kind": "portable_mirror",
+      "label": "컴팩트 거울",
+      "reason": "공식 카테고리가 거울(ミラー)이며 접었을 때 70 × 70 × 10 mm 크기의 휴대용 컴팩트 거울입니다.",
+      "jimpass": {
+        "code": "197",
+        "label": "가정용소품",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=194"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "별도 손거울 코드가 없어 생활소품 후보를 제안합니다. 외장 소재와 배대지 세부 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/DAF-0035",
+        "checkedAt": "2026-12-25T01:07:40Z",
+        "descriptionSha256": "9d003ed0ae8c913e51fcae2a14a61cce2084a265997c5543a5c6fdffe14203b3",
+        "responseSha256": "813d5f624a3711fc1d4a7c61ec520c29100f9981219143a3e2158a157bc30035",
+        "material": "",
+        "facts": [
+          "공식 카테고리가 ミラー이며 펼친 크기 142×70×5 mm, 접은 크기 70×70×10 mm 휴대용 거울입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "DAF"
+          },
+          {
+            "name": "ミラー"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 591,
+      "identity": {
+        "code": "FZ-00724",
+        "id": 210232,
+        "name": "早瀬ノエル生誕祭2026 puku-puku birthday sticker",
+        "productUrl": "https://asobisystem.shop/products/FZ-00724"
+      },
+      "status": "mapped",
+      "kind": "dimensional_sticker",
+      "label": "입체 스티커",
+      "reason": "공식 상세에 PVC와 스펀지(スポンジ) 소재의 입체(puku-puku) 스티커로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "205",
+        "label": "잡화(문구류/ 장식품/빗등 잡화류)",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=204"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "PVC·스펀지 입체 스티커이므로 평면 종이·필름 스티커와 구분해 실제 품목과 HS를 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/FZ-00724",
+        "checkedAt": "2026-12-25T01:07:21Z",
+        "descriptionSha256": "9d99ab58d79c94c60ec35677580e01202f7f46f1600e7bd09042759d58832e45",
+        "responseSha256": "63ac0bd75b849268d3463e7a760eff3379c1261a76fedaf7946877811063a2f4",
+        "material": "素材: PVC、スポンジ",
+        "facts": [
+          "공식 상세에 약 H116 × W150 mm, PVC·스펀지 소재의 입체 스티커로 기재되어 있습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "FRUITS ZIPPER（KAWAII LAB)"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ステッカー"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 592,
+      "identity": {
+        "code": "FZ-00737",
+        "id": 211578,
+        "name": "FRUITS ZIPPER クリアトレーディングカード -2026 Christmas edition-（全6種/ランダム）",
+        "productUrl": "https://asobisystem.shop/products/FZ-00737"
+      },
+      "status": "mapped",
+      "kind": "photo_card",
+      "label": "PP 투명 트레이딩 카드",
+      "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+      "jimpass": {
+        "code": "107",
+        "label": "카드류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/FZ-00737",
+        "checkedAt": "2026-12-25T01:04:54Z",
+        "descriptionSha256": "0ee9abdf6ab62b1d6ff9693160b259f968e29994fb105ee033eba81386473189",
+        "responseSha256": "7e5f9949ddb8b98f29e6020df660fdfe754a94b04fd3429210d2002344e0c793",
+        "material": "素材: PP",
+        "facts": [
+          "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "FRUITS ZIPPER（KAWAII LAB)"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "トレカ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 593,
+      "identity": {
+        "code": "CT-00390",
+        "id": 211573,
+        "name": "CANDY TUNE クリアトレーディングカード -2026 Christmas edition-（全6種/ランダム）",
+        "productUrl": "https://asobisystem.shop/products/CT-00390"
+      },
+      "status": "mapped",
+      "kind": "photo_card",
+      "label": "PP 투명 트레이딩 카드",
+      "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+      "jimpass": {
+        "code": "107",
+        "label": "카드류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/CT-00390",
+        "checkedAt": "2026-12-25T01:05:04Z",
+        "descriptionSha256": "33484a58906b9f90a072bff0395ab822fbd63c43f9b750d083b7afcf54037302",
+        "responseSha256": "0bbcc7d0eba239cab6ef88a9af4362b6f11a3bb36b96177ca0bca31c89eeaaa9",
+        "material": "素材: PP",
+        "facts": [
+          "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "CANDY TUNE"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "トレカ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 594,
+      "identity": {
+        "code": "SS-0270",
+        "id": 211568,
+        "name": "SWEET STEADY クリアトレーディングカード -2026 Christmas edition-（全7種/ランダム）",
+        "productUrl": "https://asobisystem.shop/products/SS-0270"
+      },
+      "status": "mapped",
+      "kind": "photo_card",
+      "label": "PP 투명 트레이딩 카드",
+      "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+      "jimpass": {
+        "code": "107",
+        "label": "카드류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/SS-0270",
+        "checkedAt": "2026-12-25T01:05:13Z",
+        "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+        "responseSha256": "6dd5455f9c23b48a38e9e05a4baed619f3b9b014a109ea8a5047bda55a200aec",
+        "material": "素材: PP",
+        "facts": [
+          "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "SWEET STEADY"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "トレカ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 595,
+      "identity": {
+        "code": "CS-0442",
+        "id": 211563,
+        "name": "CUTIE STREET クリアトレーディングカード -2026 Christmas edition-（全8種/ランダム）",
+        "productUrl": "https://asobisystem.shop/products/CS-0442"
+      },
+      "status": "mapped",
+      "kind": "photo_card",
+      "label": "PP 투명 트레이딩 카드",
+      "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+      "jimpass": {
+        "code": "107",
+        "label": "카드류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/CS-0442",
+        "checkedAt": "2026-12-25T01:05:23Z",
+        "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+        "responseSha256": "090d7bfb7d2d82aa7face3f6d9804ddcdd556f8cdf9780d7ef154ccac65939d1",
+        "material": "素材: PP",
+        "facts": [
+          "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "CUTIE STREET"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "トレカ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 596,
+      "identity": {
+        "code": "MS-0058",
+        "id": 211558,
+        "name": "MORE STAR クリアトレーディングカード -2026 Christmas edition-（全7種/ランダム）",
+        "productUrl": "https://asobisystem.shop/products/MS-0058"
+      },
+      "status": "mapped",
+      "kind": "photo_card",
+      "label": "PP 투명 트레이딩 카드",
+      "reason": "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다.",
+      "jimpass": {
+        "code": "107",
+        "label": "카드류",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=100"
+      },
+      "general": {
+        "code": "105",
+        "label": "[목록통관] 기타 문구/생활용품",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A107:C107"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "훗타운은 포토카드 전용 항목이 없어 문구·생활용품을 제안합니다. 실제 상품과 맞는지 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/MS-0058",
+        "checkedAt": "2026-12-25T01:05:32Z",
+        "descriptionSha256": "3900c7cd4c7f07bc409be6fe0c53ec20c6a32e7bc0d05b1da10f9b9caf273b34",
+        "responseSha256": "201b8505e2d5468184ea659148c0c9e639823a6882ece1d526c4b3d01416a3d7",
+        "material": "素材: PP",
+        "facts": [
+          "상품 설명에 약 63 × 88 mm 크기의 투명 트레이딩 카드로 기재되어 있으며 소재는 폴리프로필렌(PP)입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "MORE STAR"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "トレカ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 597,
+      "identity": {
+        "code": "KLF-0058",
+        "id": 211648,
+        "name": "巾着 Merry KAWAII X'mas ver. ふるーつちゃん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0058"
+      },
+      "status": "mapped",
+      "kind": "drawstring_pouch",
+      "label": "폴리에스터 조임끈 파우치",
+      "reason": "공식 카테고리가 파우치(ポーチ)이며 상세에 H205 × W180 mm 폴리에스터 트윌 소재로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "6",
+        "label": "가방 및 지갑",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "059",
+        "label": "[목록통관] 가방",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A61:C61"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "가방·지갑·생활잡화 중 용도와 소재에 맞는 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0058",
+        "checkedAt": "2026-12-25T01:05:52Z",
+        "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+        "responseSha256": "425f7bdce0c1c0b203fde75f8790bdfd4daebd161431aa69daba911f2253c6f2",
+        "material": "素材: ポリエステルツイル",
+        "facts": [
+          "공식 카테고리가 ポーチ이며 약 H205 × W180 mm, 폴리에스터 트윌(ポリエステルツイル) 소재의 조임끈 주머니입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ポーチ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 598,
+      "identity": {
+        "code": "KLF-0059",
+        "id": 211647,
+        "name": "巾着 Merry KAWAII X'mas ver. あめちゅん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0059"
+      },
+      "status": "mapped",
+      "kind": "drawstring_pouch",
+      "label": "폴리에스터 조임끈 파우치",
+      "reason": "공식 카테고리가 파우치(ポーチ)이며 상세에 H205 × W180 mm 폴리에스터 트윌 소재로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "6",
+        "label": "가방 및 지갑",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "059",
+        "label": "[목록통관] 가방",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A61:C61"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "가방·지갑·생활잡화 중 용도와 소재에 맞는 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0059",
+        "checkedAt": "2026-12-25T01:05:53Z",
+        "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+        "responseSha256": "d011f955d3abe9c5921fd8562b2aee1d5975a0531d6459cee24aa24b50084f6d",
+        "material": "素材: ポリエステルツイル",
+        "facts": [
+          "공식 카테고리가 ポーチ이며 약 H205 × W180 mm, 폴리에스터 트윌(ポリエステルツイル) 소재의 조임끈 주머니입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ポーチ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 599,
+      "identity": {
+        "code": "KLF-0060",
+        "id": 211646,
+        "name": "巾着 Merry KAWAII X'mas ver. ぶーけちゃん",
+        "productUrl": "https://asobisystem.shop/products/KLF-0060"
+      },
+      "status": "mapped",
+      "kind": "drawstring_pouch",
+      "label": "폴리에스터 조임끈 파우치",
+      "reason": "공식 카테고리가 파우치(ポーチ)이며 상세에 H205 × W180 mm 폴리에스터 트윌 소재로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "6",
+        "label": "가방 및 지갑",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "059",
+        "label": "[목록통관] 가방",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A61:C61"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "가방·지갑·생활잡화 중 용도와 소재에 맞는 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0060",
+        "checkedAt": "2026-12-25T01:05:54Z",
+        "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+        "responseSha256": "5177835f1971e43e6eb5690bbd3897a4c6116c0dc06423165d2d872de2b609b7",
+        "material": "素材: ポリエステルツイル",
+        "facts": [
+          "공식 카테고리가 ポーチ이며 약 H205 × W180 mm, 폴리에스터 트윌(ポリエステルツイル) 소재의 조임끈 주머니입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ポーチ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 600,
+      "identity": {
+        "code": "KLF-0061",
+        "id": 211645,
+        "name": "巾着 Merry KAWAII X'mas ver. にゃんすと",
+        "productUrl": "https://asobisystem.shop/products/KLF-0061"
+      },
+      "status": "mapped",
+      "kind": "drawstring_pouch",
+      "label": "폴리에스터 조임끈 파우치",
+      "reason": "공식 카테고리가 파우치(ポーチ)이며 상세에 H205 × W180 mm 폴리에스터 트윌 소재로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "6",
+        "label": "가방 및 지갑",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "059",
+        "label": "[목록통관] 가방",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A61:C61"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "가방·지갑·생활잡화 중 용도와 소재에 맞는 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0061",
+        "checkedAt": "2026-12-25T01:05:55Z",
+        "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+        "responseSha256": "11a64c46fdccc15df05c219842acda66141f43a833419d75c4aa2478221fcf0b",
+        "material": "素材: ポリエステルツイル",
+        "facts": [
+          "공식 카테고리가 ポーチ이며 약 H205 × W180 mm, 폴리에스터 트윌(ポリエステルツイル) 소재의 조임끈 주머니입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ポーチ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 601,
+      "identity": {
+        "code": "KLF-0062",
+        "id": 211644,
+        "name": "巾着 Merry KAWAII X'mas ver. とぅいんくる☆",
+        "productUrl": "https://asobisystem.shop/products/KLF-0062"
+      },
+      "status": "mapped",
+      "kind": "drawstring_pouch",
+      "label": "폴리에스터 조임끈 파우치",
+      "reason": "공식 카테고리가 파우치(ポーチ)이며 상세에 H205 × W180 mm 폴리에스터 트윌 소재로 기재되어 있습니다.",
+      "jimpass": {
+        "code": "6",
+        "label": "가방 및 지갑",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "059",
+        "label": "[목록통관] 가방",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A61:C61"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "가방·지갑·생활잡화 중 용도와 소재에 맞는 항목을 확인해 주세요.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/KLF-0062",
+        "checkedAt": "2026-12-25T01:05:56Z",
+        "descriptionSha256": "d98cd7bc0645cae2dc3a360bcb9514ebb20192e96f165af6e6b422cbd12a0e8e",
+        "responseSha256": "49d715881060e328c49b490d8b30a36c71d517ba106ccbacfe571376295415a1",
+        "material": "素材: ポリエステルツイル",
+        "facts": [
+          "공식 카테고리가 ポーチ이며 약 H205 × W180 mm, 폴리에스터 트윌(ポリエステルツイル) 소재의 조임끈 주머니입니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "KAWAII FRIENDS"
+          },
+          {
+            "name": "グッズ"
+          },
+          {
+            "name": "ポーチ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 602,
+      "identity": {
+        "code": "ASB-LY0044-1",
+        "id": 211223,
+        "name": "推しアピマフラータオル 久保怜音",
+        "productUrl": "https://asobisystem.shop/products/ASB-LY0044-1"
+      },
+      "status": "mapped",
+      "kind": "towel",
+      "label": "타월",
+      "reason": "상품명과 공식 설명에서 W113.5 × H20 cm 머플러 타월 크기의 타월을 확인했습니다.",
+      "jimpass": {
+        "code": "22",
+        "label": "타월",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "069",
+        "label": "[목록통관] 타월/원단",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A71:C71"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "상품 상세에 타월 소재와 직조 방식이 기재되어 있지 않습니다.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-LY0044-1",
+        "checkedAt": "2026-12-25T01:06:34Z",
+        "descriptionSha256": "f03c1b37681fe2465ba9cd35339c4d2c1813237e689cbf1a8dc4f2b8e4ac559d",
+        "responseSha256": "2eda8ca0ff4b653009c67d1200ff863c76b3986b368a9d3928ffe9f7303e4e2d",
+        "material": "",
+        "facts": [
+          "상품명과 공식 설명에서 W113.5 × H20 cm 머플러 타월 크기의 타월을 확인했습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "log you"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 603,
+      "identity": {
+        "code": "ASB-LY0044",
+        "id": 211222,
+        "name": "推しアピマフラータオル",
+        "productUrl": "https://asobisystem.shop/products/ASB-LY0044"
+      },
+      "status": "mapped",
+      "kind": "towel",
+      "label": "타월",
+      "reason": "상품명과 공식 설명에서 W113.5 × H20 cm 머플러 타월 크기의 타월을 확인했습니다.",
+      "jimpass": {
+        "code": "22",
+        "label": "타월",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "069",
+        "label": "[목록통관] 타월/원단",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A71:C71"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "상품 상세에 타월 소재와 직조 방식이 기재되어 있지 않습니다.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-LY0044",
+        "checkedAt": "2026-12-25T01:06:35Z",
+        "descriptionSha256": "23bd201c704ad02bab06067adfe44130a2e0a6e429101864807348e633868c1f",
+        "responseSha256": "271893c776bdf6513279fe9d31a9db563ea24656bda81a94ee1028a03fa65f34",
+        "material": "",
+        "facts": [
+          "상품명과 공식 설명에서 W113.5 × H20 cm 머플러 타월 크기의 타월을 확인했습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "log you"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 604,
+      "identity": {
+        "code": "ASB-LY0008-1",
+        "id": 211215,
+        "name": "Remilandの仲間達タオル",
+        "productUrl": "https://asobisystem.shop/products/ASB-LY0008-1"
+      },
+      "status": "mapped",
+      "kind": "towel",
+      "label": "타월",
+      "reason": "상품명과 공식 설명에서 W83 × H34 cm 타월 크기의 타월을 확인했습니다.",
+      "jimpass": {
+        "code": "22",
+        "label": "타월",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "069",
+        "label": "[목록통관] 타월/원단",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A71:C71"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "상품 상세에 타월 소재와 직조 방식이 기재되어 있지 않습니다.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-LY0008-1",
+        "checkedAt": "2026-12-25T01:06:40Z",
+        "descriptionSha256": "53609c44b07d4d6de182ee8139d0c820e76779f9f53a9d7c1be81b64f809ef0b",
+        "responseSha256": "b65ce99af0ea78cf320ba358cd05aecb0bcec982ccfabf4456509c9e4ccc4787",
+        "material": "",
+        "facts": [
+          "상품명과 공식 설명에서 W83 × H34 cm 타월 크기의 타월을 확인했습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "log you"
+          },
+          {
+            "name": "グッズ"
+          }
+        ]
+      }
+    },
+    {
+      "inventoryPosition": 605,
+      "identity": {
+        "code": "ASB-SS0082",
+        "id": 211301,
+        "name": "SWEET STEADY OSHI API TOWEL ver.2／SSver.",
+        "productUrl": "https://asobisystem.shop/products/ASB-SS0082"
+      },
+      "status": "mapped",
+      "kind": "towel",
+      "label": "타월",
+      "reason": "상품명과 공식 설명에서 약 20 × 110 cm 타월 크기의 타월을 확인했습니다.",
+      "jimpass": {
+        "code": "22",
+        "label": "타월",
+        "source": "https://www.jimpass.com/tool/agencyCategory.php?category=3"
+      },
+      "general": {
+        "code": "069",
+        "label": "[목록통관] 타월/원단",
+        "source": {
+          "file": "General_Excel_Upload.xlsx",
+          "sheet": "카테고리 품목 코드",
+          "range": "A71:C71"
+        }
+      },
+      "requiresReview": true,
+      "reviewReason": "상품 상세에 타월 소재와 직조 방식이 기재되어 있지 않습니다.",
+      "evidence": {
+        "sourceUrl": "https://asobisystem.shop/products/ASB-SS0082",
+        "checkedAt": "2026-12-25T01:07:10Z",
+        "descriptionSha256": "f73dab6211e1f50a19014eba80d954cb0074d90f7f8443f330f078875cf4fbc8",
+        "responseSha256": "9fdb5d2b4567a412593a44e6d1972dda4d553bed968c447f494fb47ed175b232",
+        "material": "",
+        "facts": [
+          "상품명과 공식 설명에서 약 20 × 110 cm 타월 크기의 타월을 확인했습니다."
+        ],
+        "sourceCategories": [
+          {
+            "name": "SWEET STEADY"
+          },
+          {
+            "name": "グッズ"
+          },
           {
             "name": "タオル"
           }
@@ -27053,8 +28384,8 @@
     }
   },
   "reviewScope": {
-    "catalogProducts": 3186,
-    "requestedProducts": 578,
+    "catalogProducts": 3346,
+    "requestedProducts": 605,
     "productIds": [
       205681,
       205873,
@@ -27633,9 +28964,36 @@
       211140,
       210139,
       165161,
-      157456
+      157456,
+      211653,
+      211652,
+      211651,
+      211650,
+      211649,
+      210236,
+      211628,
+      211213,
+      211210,
+      211338,
+      210239,
+      210184,
+      210232,
+      211578,
+      211573,
+      211568,
+      211563,
+      211558,
+      211648,
+      211647,
+      211646,
+      211645,
+      211644,
+      211223,
+      211222,
+      211215,
+      211301
     ],
-    "completedAt": "2026-12-12T05:25:08Z",
+    "completedAt": "2026-12-25T06:13:33Z",
     "timeZone": "Asia/Seoul",
     "batches": [
       {

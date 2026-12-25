@@ -1,4 +1,4 @@
-import {PRODUCT_MATERIALS} from './product-materials.mjs';
+import {PRODUCT_MATERIALS} from './product-materials.mjs?v=2';
 
 const records = new Map(PRODUCT_MATERIALS.map(record => [String(record.identity.id), record]));
 const normalized = value => String(value ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim();

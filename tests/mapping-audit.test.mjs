@@ -122,3 +122,43 @@ test('reviewed merchandise offers specific choices and preserves uncertain conte
     assert.equal(postmallGoodsGuide({...row,classification}),null);
   }
 });
+
+test('December 25 additions classify mugs, pouches, booklets, clear cards, dimensional stickers, and historical items accurately', () => {
+  const byCode = new Map(rows.map(row => [row.product.code, row]));
+  for (const code of ['FZ-00737', 'CT-00390', 'SS-0270', 'CS-0442', 'MS-0058']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.evidence.material, '素材: PP', code);
+    assert.equal(row.hs.code, '491191', code);
+    assert.equal(row.hs.estimated, true, code);
+    assert.equal(row.hs.ruleId, 'printed-pp-portrait-v1', code);
+  }
+  for (const code of ['KLF-0053', 'KLF-0054', 'KLF-0055', 'KLF-0056', 'KLF-0057', 'FZ-00720']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.kind, 'ceramic_mug', code);
+    assert.equal(row.classification.jimpassCode, '180', code);
+    assert.equal(row.classification.generalCode, '131', code);
+    assert.equal(row.hs.code, '691200', code);
+  }
+  for (const code of ['KLF-0058', 'KLF-0059', 'KLF-0060', 'KLF-0061', 'KLF-0062']) {
+    const row = byCode.get(code);
+    assert.equal(row.classification.kind, 'drawstring_pouch', code);
+    assert.equal(row.classification.jimpassCode, '6', code);
+    assert.equal(row.classification.generalCode, '059', code);
+    assert.equal(row.hs.code, '420292', code);
+  }
+  assert.equal(byCode.get('ASB-CT0072').classification.kind, 'printed_book');
+  assert.equal(byCode.get('ASB-CT0072').hs.code, '490199');
+  assert.equal(byCode.get('FZ-00724').classification.kind, 'dimensional_sticker');
+  assert.equal(byCode.get('FZ-00724').hs, null);
+  assert.equal(byCode.get('DAF-0035').classification.kind, 'portable_mirror');
+  assert.equal(byCode.get('DAF-0035').classification.jimpassCode, '197');
+  assert.equal(byCode.get('SS-0258').hs, null);
+  assert.deepEqual(postmallGoodsGuide(byCode.get('SS-0258')).choices.map(([v]) => v), ['711719', '420292', '961511', '392690']);
+  for (const code of ['ASB-LY0044-1', 'ASB-LY0044', 'ASB-LY0008-1', 'ASB-SS0082']) {
+    const row = byCode.get(code);
+    assert.equal(row.hs, null, code);
+    assert.deepEqual(postmallGoodsGuide(row).choices.map(([v]) => v), ['630260', '630291', '630293'], code);
+  }
+  assert.equal(byCode.get('FM-0044').product.historicalOnly, true);
+  assert.equal(byCode.get('ASB-FM0028').product.historicalOnly, true);
+});

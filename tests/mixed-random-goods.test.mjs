@@ -107,7 +107,7 @@ test('reviewed capsules use other toys and other mixed household goods use stati
     assert.ok(!['290', '291'].includes(record.general.code));
     capsule ? capsules++ : household++;
   }
-  assert.equal(capsules, 29); assert.equal(household, 9);
+  assert.equal(capsules, 30); assert.equal(household, 9);
   for (const code of ['FZ-00730', 'CT-00382', 'SS-0263', 'CS-0435', 'MS-00049']) {
     const record = byCode(data, code);
     assert.ok(result.applied.includes(code), code);
@@ -115,6 +115,11 @@ test('reviewed capsules use other toys and other mixed household goods use stati
     assert.equal(record.status, 'needs_review', code);
     assert.match(record.evidence.facts.join(' '), /케이블 밴드.*배지 케이스.*메모지/, code);
   }
+  const ssVer3 = byCode(data, 'SS-0258');
+  assert.ok(result.applied.includes('SS-0258'));
+  assert.equal(ssVer3.general.code, '127');
+  assert.equal(ssVer3.status, 'needs_review');
+  assert.match(ssVer3.evidence.facts.join(' '), /캔 배지.*巾着.*앞머리 클립.*미니 포토 케이스/);
   assert.equal(byCode(data, 'CS-0305').general.code, '127');
   assert.equal(byCode(data, 'AGL-00041').general.code, '105');
   assert.equal(byCode(data, 'KL-0024').general.code, '151');
